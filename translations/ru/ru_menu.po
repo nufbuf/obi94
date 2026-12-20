@@ -1,0 +1,652 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: obi94\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# --- Main Menu ---
+msgid "COMPETITIVE FPV ARENA"
+msgstr "СОРЕВНОВАТЕЛЬНАЯ FPV-АРЕНА"
+
+msgid "PLAY"
+msgstr "ИГРАТЬ"
+
+msgid "MULTIPLAYER"
+msgstr "СЕТЕВАЯ ИГРА"
+
+msgid "WORKSHOP"
+msgstr "МАСТЕРСКАЯ"
+
+msgid "REPLAYS"
+msgstr "ПОВТОРЫ"
+
+msgid "SETTINGS"
+msgstr "НАСТРОЙКИ"
+
+msgid "QUIT"
+msgstr "ВЫЙТИ"
+
+msgid "PILOT"
+msgstr "ПИЛОТ"
+
+msgid "Pilot"
+msgstr "Пилот"
+
+msgid "PROFILE & STATS"
+msgstr "ПРОФИЛЬ И СТАТИСТИКА"
+
+msgid "SELECT GAME MODE"
+msgstr "ВЫБЕРИТЕ РЕЖИМ ИГРЫ"
+
+msgid "DUEL"
+msgstr "ДУЭЛЬ"
+
+msgid "FOOTBALL"
+msgstr "ФУТБОЛ"
+
+msgid "FREEZE TAG"
+msgstr "ЗАМОРОЗКА"
+
+msgid "FREE FLIGHT"
+msgstr "СВОБОДНЫЙ ПОЛЁТ"
+
+msgid "BACK"
+msgstr "НАЗАД"
+
+msgid "LOADING REPLAY"
+msgstr "ЗАГРУЗКА ПОВТОРА"
+
+msgid "Opening replay file..."
+msgstr "Открытие файла записи..."
+
+msgid "QUIT GAME"
+msgstr "ВЫХОД ИЗ ИГРЫ"
+
+msgid "Exit to desktop?"
+msgstr "Выйти на рабочий стол?"
+
+msgid "Connection to host was lost (host closed the room)."
+msgstr "Соединение с хостом разорвано (хост закрыл комнату)."
+
+msgid "LOADING MATCH"
+msgstr "ЗАГРУЗКА МАТЧА"
+
+msgid "Loading arena..."
+msgstr "Загрузка арены..."
+
+msgid "LOADING EDITOR"
+msgstr "ЗАГРУЗКА РЕДАКТОРА"
+
+msgid "Preparing map editor..."
+msgstr "Подготовка редактора карт..."
+
+msgid "LOADING MAP"
+msgstr "ЗАГРУЗКА КАРТЫ"
+
+msgid "Preparing arena..."
+msgstr "Подготовка арены..."
+
+msgid "Loading modules"
+msgstr "Загрузка модулей"
+
+msgid "Loading arena scene"
+msgstr "Загрузка сцены арены"
+
+# --- Pause Menu ---
+msgid "PAUSE"
+msgstr "ПАУЗА"
+
+msgid "⚠ SERIOUS MATCH: leaving early counts as a loss (\"Leave\")"
+msgstr "⚠ СЕРЬЁЗНАЯ ИГРА: выход до конца матча засчитает поражение («Лив»)"
+
+msgid "RESUME"
+msgstr "ПРОДОЛЖИТЬ"
+
+msgid "LOGS & DEBUG"
+msgstr "ЛОГИ И ОТЛАДКА"
+
+msgid "QUIT TO MENU"
+msgstr "ВЫЙТИ В МЕНЮ"
+
+msgid "[ESC] — RESUME GAME"
+msgstr "[ESC] — ПРОДОЛЖИТЬ ИГРУ"
+
+msgid "WARNING! This is a Serious Match.\nYou are the host. Leaving early counts as a LOSS (\"Leave\") for YOU and ends the match (other players receive no penalty).\n\nQuit?"
+msgstr "ВНИМАНИЕ! Идёт Серьёзная игра.\nВы — хост. Досрочный выход засчитает ВАМ поражение («Лив») и завершит матч (остальные игроки штраф не получат).\n\nВыйти?"
+
+msgid "WARNING! This is a Serious Match.\nLeaving early counts as an automatic loss (\"Leave\") in your Serious Match stats.\n\nQuit?"
+msgstr "ВНИМАНИЕ! Идёт Серьёзная игра.\nДосрочный выход засчитает вам автоматическое поражение («Лив») в статистику Серьёзной игры.\n\nВыйти?"
+
+msgid "LEAVE SERIOUS MATCH"
+msgstr "ВЫХОД ИЗ СЕРЬЁЗНОЙ ИГРЫ"
+
+msgid "QUIT (LEAVE)"
+msgstr "ВЫЙТИ (ЛИВ)"
+
+msgid "Return to main menu?\nLeaving a casual match does not affect your stats."
+msgstr "Выйти в главное меню?\nВ обычной игре выход не влияет на статистику."
+
+msgid "\n(The match will end for all players.)"
+msgstr "\n(Матч завершится для всех игроков.)"
+
+msgid "Return to main menu?\nThe match will end for all players."
+msgstr "Выйти в главное меню?\nМатч завершится для всех игроков."
+
+msgid "Return to main menu?"
+msgstr "Выйти в главное меню?"
+
+msgid "EXIT TO MENU"
+msgstr "ВЫХОД В МЕНЮ"
+
+# --- Common Setup & Arena ---
+msgid "Standard Arena (Classic)"
+msgstr "Стандартная арена (Классика)"
+
+msgid "Untitled"
+msgstr "Без названия"
+
+msgid "Match Arena:"
+msgstr "Арена матча:"
+
+msgid "Match Time:"
+msgstr "Время матча:"
+
+msgid " min"
+msgstr " мин"
+
+msgid " s"
+msgstr " с"
+
+msgid " sec"
+msgstr " сек"
+
+msgid "Infinite time"
+msgstr "Бесконечное время"
+
+msgid "Side swap:"
+msgstr "Смена сторон:"
+
+msgid "1 minute"
+msgstr "1 минута"
+
+msgid "2 minutes"
+msgstr "2 минуты"
+
+msgid "3 minutes"
+msgstr "3 минуты"
+
+msgid "5 minutes (default)"
+msgstr "5 минут (стандарт)"
+
+msgid "10 minutes"
+msgstr "10 минут"
+
+msgid "15 minutes"
+msgstr "15 минут"
+
+msgid "Easy"
+msgstr "Слабые"
+
+msgid "Medium"
+msgstr "Средние"
+
+msgid "Pro"
+msgstr "Профи"
+
+msgid "Easy (Duel)"
+msgstr "Лёгкое"
+
+msgid "Medium (Duel)"
+msgstr "Среднее"
+
+msgctxt "duel_diff"
+msgid "Easy"
+msgstr "Лёгкое"
+
+msgctxt "duel_diff"
+msgid "Medium"
+msgstr "Среднее"
+
+msgid "DETAILED MODE RULES  ▼"
+msgstr "ДЕТАЛЬНАЯ ИНФОРМАЦИЯ О ПРАВИЛАХ РЕЖИМА  ▼"
+
+msgid "DETAILED MODE RULES  ▲"
+msgstr "ДЕТАЛЬНАЯ ИНФОРМАЦИЯ О ПРАВИЛАХ РЕЖИМА  ▲"
+
+msgid "FLY"
+msgstr "В ПОЛЁТ"
+
+# --- Solo Football Setup ---
+msgid "SOLO MATCH // FOOTBALL"
+msgstr "ОДИНОЧНАЯ ИГРА // ФУТБОЛ"
+
+msgid "TEAM"
+msgstr "КОМАНДА"
+
+msgid "ORANGE"
+msgstr "ОРАНЖЕВАЯ"
+
+msgid "Play as the Orange team"
+msgstr "Играть за Оранжевую команду"
+
+msgid "BLUE"
+msgstr "СИНЯЯ"
+
+msgid "Play as the Blue team"
+msgstr "Играть за Синюю команду"
+
+msgid "Bots"
+msgstr "Боты"
+
+msgid "Teammates:"
+msgstr "В команде:"
+
+msgid "Opponents:"
+msgstr "У соперника:"
+
+msgid "Exploding ball (explodes carrier if held > 10 s)"
+msgstr "Взрывающийся мяч (подрыв игрока при удержании > 10 с)"
+
+msgid "Ball steal (direct intercept instead of knock-loose)"
+msgstr "Отбирание мяча (прямой перехват вместо выбивания)"
+
+msgid "Goal scoring:"
+msgstr "Способ гола:"
+
+msgid "Drone & throw"
+msgstr "Дроном и броском"
+
+msgid "Drone only"
+msgstr "Только дроном"
+
+msgid "Throw only"
+msgstr "Только броском"
+
+msgid "Goal defense:"
+msgstr "Защита ворот:"
+
+msgid "Match duration:"
+msgstr "Длительность матча:"
+
+msgid "10 minutes (3 min overtime, golden goal)"
+msgstr "10 минут (Овертайм 3 мин до 1-го гола)"
+
+msgid "At minute 5 (or selected interval)"
+msgstr "На 5-й минуте (или по выбранному интервалу)"
+
+msgid "Ball passing:"
+msgstr "Передача мяча:"
+
+msgid "Allowed to teammates"
+msgstr "Разрешена союзникам"
+
+msgid "Carrier slowdown:"
+msgstr "Замедление носителя:"
+
+msgid "-15% max speed"
+msgstr "-15% максимальной скорости"
+
+msgid "Ball hold limit:"
+msgstr "Удержание мяча:"
+
+msgid "Warning at 7 s / Drop (or explode) at 10 s"
+msgstr "Сигнал на 7 с / Выпадение (или взрыв) на 10 с"
+
+msgid "Drone respawn:"
+msgstr "Респавн дрона:"
+
+msgid "3 seconds after crash"
+msgstr "3 секунды после столкновения"
+
+msgid "Goal ring diameter:"
+msgstr "Диаметр кольца ворот:"
+
+msgid "2.8 m (2 drone diameters)"
+msgstr "2.8 м (2 диаметра дрона)"
+
+# --- Freeze Tag Setup ---
+msgid "SOLO MATCH // FREEZE TAG"
+msgstr "ОДИНОЧНАЯ ИГРА // ЗАМОРОЗКА"
+
+msgid "ROUND 1 ROLE"
+msgstr "РОЛЬ В 1-М РАУНДЕ"
+
+msgid "RUNNER"
+msgstr "УБЕГАЮЩИЙ"
+
+msgid "In round 1 you evade and rescue frozen teammates (roles swap after each round)"
+msgstr "В 1-м раунде вы убегаете и спасаете замороженных союзников (далее роли меняются)"
+
+msgid "HUNTER"
+msgstr "ОХОТНИК"
+
+msgid "In round 1 you chase and freeze opponents on touch (roles swap after each round)"
+msgstr "В 1-м раунде вы догоняете и замораживаете соперников касанием (далее роли меняются)"
+
+msgid "ARENA & TEAMS"
+msgstr "АРЕНА И КОМАНДЫ"
+
+msgid "Teams (bots):"
+msgstr "Команды (боты):"
+
+msgid "1v1"
+msgstr "1 на 1"
+
+msgid "2v2"
+msgstr "2 на 2"
+
+msgid "3v3"
+msgstr "3 на 3"
+
+msgid "4v4"
+msgstr "4 на 4"
+
+msgid "Bot difficulty:"
+msgstr "Сложность ботов:"
+
+msgid "ROUND & RESCUE SETTINGS"
+msgstr "ПАРАМЕТРЫ РАУНДА И СПАСЕНИЯ"
+
+msgid "Rounds:"
+msgstr "Число раундов:"
+
+msgid "Round time:"
+msgstr "Время раунда:"
+
+msgid "Unfreeze time:"
+msgstr "Время разморозки:"
+
+msgid "Zone %.1fm • flyby %.1fm (+22%%) • head start %.0fs"
+msgstr "Зона %.1fм • пролёт %.1fм (+22%%) • фора %.0fс"
+
+msgid "Respawn eliminated"
+msgstr "Возрождение выбывших"
+
+msgid "Respawn timer:"
+msgstr "Таймер возрождения:"
+
+msgid "Wall impact damage, slow HP regen; at 0 HP — respawn in %d s (runners max. %d per round)"
+msgstr "Урон от ударов о стены, медленный реген HP; при HP 0 — возрождение через %d с (убегающим макс. %d за раунд)"
+
+msgid "Wall impact damage, slow HP regen; at 0 HP — spectator until round end"
+msgstr "Урон от ударов о стены, медленный реген HP; при HP 0 — зритель до конца раунда"
+
+msgid "Rounds & roles:"
+msgstr "Раунды и роли:"
+
+msgid "%d rounds with role swap after each round (Blue hunts first by default)"
+msgstr "%d раундов со сменой ролей после каждого раунда (Синие начинают охоту по умолчанию)"
+
+msgid "Round duration:"
+msgstr "Длительность раунда:"
+
+msgid "%d sec (runner head start %.0f s)"
+msgstr "%d сек (фора убегающим %.0f с на старте)"
+
+msgid "Freeze:"
+msgstr "Заморозка:"
+
+msgid "Instant on hitbox touch; hunters cannot be frozen"
+msgstr "Мгновенная при касании хитбокса; охотника заморозить нельзя"
+
+msgid "Unfreeze:"
+msgstr "Разморозка:"
+
+msgid "%.1f s (%.1f m, flyby %.1f m), checkpoints 33%% and 66%%, flyby boost +22%% and anti-camping"
+msgstr "%.1f с (%.1f м, пролёт %.1f м), чекпоинты 33%% и 66%%, импульс пролёта +22%% и анти-кемпинг"
+
+msgid "Health & death:"
+msgstr "Здоровье и смерть:"
+
+msgid "Round tie:"
+msgstr "Ничья по раундам:"
+
+msgid "Team with the lower total capture time as hunters wins"
+msgstr "Побеждает команда с меньшим суммарным временем поимки за охотников"
+
+# --- Duel Setup ---
+msgid "1V1 DUEL // HUNT"
+msgstr "ДУЭЛЬ 1 НА 1 // ОХОТА"
+
+msgid "STARTING ROLE"
+msgstr "СТАРТОВАЯ РОЛЬ"
+
+msgid "PREY"
+msgstr "ДОБЫЧА"
+
+msgid "Start as Prey (orange): evade the hunter and earn survival points"
+msgstr "Старт за Добычу (оранжевый): уходи от охотника и набирай очки выживания"
+
+msgid "Start as Hunter (blue): catch and touch the prey to swap roles"
+msgstr "Старт за Охотника (синий): догони и коснись добычи для перехвата роли"
+
+msgid "Duel Map:"
+msgstr "Карта Дуэли:"
+
+msgid "No Duel maps found. Create one in the Workshop."
+msgstr "Нет карт типа «Дуэль». Создайте такую карту в Мастерской."
+
+msgid "Infinite time (practice)"
+msgstr "Бесконечное время (тренировка)"
+
+msgid "Bot opponent"
+msgstr "Бот-соперник"
+
+msgid "Difficulty:"
+msgstr "Сложность:"
+
+msgid "Max prey fatigue:"
+msgstr "Макс. усталость добычи:"
+
+msgid "Maximum prey slowdown from fatigue (0% — fatigue disabled)"
+msgstr "Максимальное замедление добычи от усталости (0% — усталость отключена)"
+
+msgid "0% — fatigue disabled"
+msgstr "0% — усталость отключена"
+
+msgid "Fatigue ramp time:"
+msgstr "Время уставания:"
+
+msgid "Active flight time until max fatigue (recovers 5%/sec after 3 s rest)"
+msgstr "Время активного полёта до максимальной усталости (восстановление 5%/сек после 3 с покоя)"
+
+msgid "Until max slowdown (rest 5%/s)"
+msgstr "До макс. замедления (отдых 5%/с)"
+
+msgid "Explode on touch"
+msgstr "Взрыв при касании"
+
+msgid "When the hunter catches the prey, the prey explodes"
+msgstr "Когда охотник догоняет добычу, добыча взрывается"
+
+msgid "Respawn cooldown:"
+msgstr "КД возрождения:"
+
+msgid "Player respawn delay after death in Duel (1–10 sec)"
+msgstr "Время возрождения игроков после смерти в дуэли (1–10 сек)"
+
+msgid "After death (1–10 s)"
+msgstr "После смерти (1–10 с)"
+
+msgid "START DUEL"
+msgstr "НАЧАТЬ ДУЭЛЬ"
+
+# --- Free Flight Setup ---
+msgid "SOLO MATCH // FREE FLIGHT"
+msgstr "ОДИНОЧНАЯ ИГРА // СВОБОДНЫЙ ПОЛЁТ"
+
+msgid "Free flight on any map with no timer or score"
+msgstr "Свободный полёт на любой карте без таймера и счёта"
+
+msgid "MAP SELECTION"
+msgstr "ВЫБОР КАРТЫ"
+
+msgid "Map:"
+msgstr "Карта:"
+
+msgid "START FLIGHT"
+msgstr "НАЧАТЬ ПОЛЁТ"
+
+# --- Common UI Components ---
+msgid "CONFIRMATION"
+msgstr "ПОДТВЕРЖДЕНИЕ"
+
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+msgid "CONFIRM"
+msgstr "ПОДТВЕРДИТЬ"
+
+msgid "CANCEL"
+msgstr "ОТМЕНА"
+
+msgid "Loading"
+msgstr "Загрузка"
+
+msgid "Loading resources"
+msgstr "Загрузка ресурсов"
+
+msgid "Schematic top-down view: your drone inside the touch sphere"
+msgstr "Схематичный вид сверху: ваш дрон внутри сферы касания"
+
+msgid "Player touch hitbox:"
+msgstr "Хитбокс касания игроков:"
+
+msgid "(default)"
+msgstr "(стандарт)"
+
+msgid "Set by host"
+msgstr "Задаёт хост"
+
+msgid "Drone-to-drone touch radius (ball steal/knock in Football and touch in Duel). Free ball pickup is always 1.5 m."
+msgstr "Радиус касания дрон-дрон (отбор/выбивание мяча в Футболе и касание в Дуэли). Подбор свободного мяча всегда 1.5 м."
+
+msgid "%.1f m"
+msgstr "%.1f м"
+
+msgid "1.5 m (default) • free ball: 1.5 m"
+msgstr "1.5 м (стандарт) • свободный мяч: 1.5 м"
+
+msgid "ADVANCED SETTINGS"
+msgstr "РАСШИРЕННЫЕ НАСТРОЙКИ"
+
+msgid "PARAMETER"
+msgstr "ПАРАМЕТР"
+
+msgid "BUTTON"
+msgstr "КНОПКА"
+
+msgid "Body: -%d° | Camera: +%d° | View: %+d°"
+msgstr "Корпус: -%d° | Камера: +%d° | Взгляд: %+d°"
+
+msgid "Axis 1"
+msgstr "Ось 1"
+
+msgid "Axis 2"
+msgstr "Ось 2"
+
+msgid "Axis 3"
+msgstr "Ось 3"
+
+msgid "Axis 4"
+msgstr "Ось 4"
+
+msgid "Axis 5"
+msgstr "Ось 5"
+
+msgid "Axis 6"
+msgstr "Ось 6"
+
+msgid "LEFT STICK"
+msgstr "ЛЕВЫЙ СТИК"
+
+msgid "RIGHT STICK"
+msgstr "ПРАВЫЙ СТИК"
+
+# --- UI Kit Test ---
+msgid "RESET SETTINGS"
+msgstr "СБРОС НАСТРОЕК"
+
+msgid "Reset all control parameters to default values?"
+msgstr "Вернуть все параметры управления к стандартным значениям?"
+
+msgid "RESET"
+msgstr "СБРОСИТЬ"
+
+msgid "Fine camera angle step and advanced options."
+msgstr "Точный шаг угла камеры и расширенные параметры."
+
+msgid "HINT"
+msgstr "ПОДСКАЗКА"
+
+msgid "Additional options (demo section)."
+msgstr "Дополнительные параметры (демо-секция)."
+
+msgid "BUTTONS & STATES"
+msgstr "КНОПКИ И СОСТОЯНИЯ"
+
+msgid "GARAGE"
+msgstr "ГАРАЖ"
+
+msgid "APPLY"
+msgstr "ПРИМЕНИТЬ"
+
+msgid "DANGER ACTION (OPEN DIALOG)"
+msgstr "ОПАСНОЕ ДЕЙСТВИЕ (ОТКРЫТЬ ОКНО)"
+
+msgid "DISABLED PRIMARY"
+msgstr "ОТКЛ. PRIMARY"
+
+msgid "DISABLED SECONDARY"
+msgstr "ОТКЛ. SECONDARY"
+
+msgid "CONTROLS & HUD"
+msgstr "КОНТРОЛЫ И HUD"
+
+msgid "CAMERA FOV"
+msgstr "УГОЛ КАМЕРЫ (FOV)"
+
+msgid "VERTICAL SYNC"
+msgstr "ВЕРТИКАЛЬНАЯ СИНХРОНИЗАЦИЯ"
+
+msgid "Show goal markers"
+msgstr "Показывать маркеры ворот"
+
+msgid "Enter pilot name..."
+msgstr "Введите имя пилота..."
+
+msgid "Tab 1 example: controller and rate settings."
+msgstr "Пример вкладки 1: настройки пульта и рейтов."
+
+msgid "Tab 2 example: resolution, quality, FPS."
+msgstr "Пример вкладки 2: разрешение, качество, FPS."
+
+# --- Player Drone Scene ---
+msgid "STICK CALIBRATION (LIFTOFF)"
+msgstr "КАЛИБРОВКА СТИКОВ (LIFTOFF)"
+
+msgid "Step 1 of 4: Move LEFT STICK UP"
+msgstr "Шаг 1 из 4: Переведите ЛЕВЫЙ СТИК ВВЕРХ"
+
+msgid "Deflect the stick fully and hold"
+msgstr "Отклоните стик до упора и задержите"
+
+msgid "Waiting for signal..."
+msgstr "Ожидание сигнала..."
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Skip"
+msgstr "Пропустить"
+
+msgid "Start calibration"
+msgstr "Начать калибровку"
+
+msgid "DRONE DESTROYED"
+msgstr "ДРОН РАЗБИТ"
+
+msgid "Respawning in: 5 sec"
+msgstr "Возрождение через: 5 сек"

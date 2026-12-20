@@ -1,0 +1,22 @@
+{
+  "Betaflight (Default)": {
+    "roll": { "rc_rate": 1.00, "super_rate": 0.70, "expo": 0.00 },
+    "pitch": { "rc_rate": 1.00, "super_rate": 0.70, "expo": 0.00 },
+    "yaw": { "rc_rate": 1.00, "super_rate": 0.70, "expo": 0.00 }
+  },
+  "Liftoff Freestyle": {
+    "roll": { "rc_rate": 1.00, "super_rate": 0.70, "expo": 0.15 },
+    "pitch": { "rc_rate": 1.00, "super_rate": 0.70, "expo": 0.15 },
+    "yaw": { "rc_rate": 1.00, "super_rate": 0.65, "expo": 0.15 }
+  },
+  "Race (Fast)": {
+    "roll": { "rc_rate": 1.20, "super_rate": 0.75, "expo": 0.20 },
+    "pitch": { "rc_rate": 1.20, "super_rate": 0.75, "expo": 0.20 },
+    "yaw": { "rc_rate": 1.20, "super_rate": 0.70, "expo": 0.20 }
+  },
+  "Smooth / Cinematic": {
+    "roll": { "rc_rate": 0.80, "super_rate": 0.55, "expo": 0.20 },
+    "pitch": { "rc_rate": 0.80, "super_rate": 0.55, "expo": 0.20 },
+    "yaw": { "rc_rate": 0.80, "super_rate": 0.50, "expo": 0.20 }
+  }
+}

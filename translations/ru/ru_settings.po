@@ -1,0 +1,2161 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: obi94\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " MB"
+msgstr " МБ"
+
+msgid " m"
+msgstr " м"
+
+msgid " obj"
+msgstr " об."
+
+msgid " pcs"
+msgstr " шт"
+
+msgid " | Range captured"
+msgstr " | Range замерен"
+
+msgid "%.1f cm"
+msgstr "%.1f см"
+
+msgid "%.2f s"
+msgstr "%.2f с"
+
+msgid "%d RUNNERS"
+msgstr "%d УБЕГАЮЩИЕ"
+
+msgid "%d m"
+msgstr "%d м"
+
+msgid "%d ms"
+msgstr "%d мс"
+
+msgid "%d × %d (native monitor resolution)"
+msgstr "%d × %d (родное разрешение монитора)"
+
+msgid "%s LEFT (Yaw)"
+msgstr "%s ВЛЕВО (Рыскание / Yaw)"
+
+msgid "%s RIGHT (Roll)"
+msgstr "%s ВПРАВО (Крен / Roll)"
+
+msgid "%s UP (Pitch)"
+msgstr "%s ВВЕРХ (Тангаж / Pitch)"
+
+msgid "%s UP (Throttle)"
+msgstr "%s ВВЕРХ (Газ)"
+
+msgid "Camera & HUD"
+msgstr "Камера и HUD"
+
+msgid "Controls"
+msgstr "Управление"
+
+msgid "Rates"
+msgstr "Рейты"
+
+msgid "Display & Graphics"
+msgstr "Экран и графика"
+
+msgid "Audio"
+msgstr "Звук"
+
+msgid "Gameplay & Profile"
+msgstr "Игра и профиль"
+
+msgid "System & Help"
+msgstr "Система и справка"
+
+msgid "BACK TO MENU"
+msgstr "НАЗАД В МЕНЮ"
+
+msgid "BACK TO PAUSE"
+msgstr "НАЗАД В ПАУЗУ"
+
+msgid "Search settings (FOV, mouse, audio, rates, zone...)"
+msgstr "Поиск настроек (FOV, мышь, звук, рейты, зона...)"
+
+msgid "Close (Esc)"
+msgstr "Закрыть (Esc)"
+
+msgid "Controls: Radio, Gamepad, Mouse & Keyboard"
+msgstr "Управление: Пульт, Геймпад, Мышь и Клавиатура"
+
+msgid "Rates & response curves (Beginner / Pro)"
+msgstr "Рейты и кривые отклика (Для новичков / Для профи)"
+
+msgid "Simple sliders & presets (Smooth / Standard / Fast)"
+msgstr "Простые ползунки и пресеты (Плавный / Стандарт / Быстрый)"
+
+msgid "Exact Roll / Pitch / Yaw rates & presets"
+msgstr "Точные рейты Roll / Pitch / Yaw и пресеты"
+
+msgid "Gyro response (filter)"
+msgstr "Отклик гироскопа (фильтр)"
+
+msgid "Throttle curve (Start, End, Mid, Expo, Idle)"
+msgstr "Кривая газа (Start, End, Mid, Expo, Idle)"
+
+msgid "WARNING: CHANGING SAFETY LIMITS"
+msgstr "ВНИМАНИЕ: ИЗМЕНЕНИЕ ЛИМИТОВ"
+
+msgid "Are you sure you want to change the safety limits?\nThis can heavily impact performance and cause the game to freeze.\n\nIf the game freezes, all limits will automatically reset to defaults on the next restart."
+msgstr "Вы точно хотите изменить защитные лимиты?\nЭто может сильно повлиять на производительность и привести к полному зависанию игры.\n\nЕсли игра зависнет, при следующем перезапуске все лимиты автоматически вернутся к стандартным значениям."
+
+msgid "CONFIRM (%d)"
+msgstr "ПОДТВЕРДИТЬ (%d)"
+
+msgid "New limits saved."
+msgstr "Новые лимиты сохранены."
+
+msgid "No results found for \"%s\""
+msgstr "Ничего не найдено по запросу «%s»"
+
+msgid "RADMIN_GUIDE_BBCODE"
+msgstr "[center][b][color=#4DDDFF][font_size=20]КАК ИГРАТЬ ПО СЕТИ ЧЕРЕЗ RADMIN VPN[/font_size][/color][/b][/center]\n[center][color=#4Daacc]Самый простой способ (работает так же легко, как в Minecraft!)[/color][/center]\n\n[b][color=#44FF88]── ШАГ 1: Установите Radmin VPN (оба игрока) ──[/color][/b]\n\n[color=#ccddee]Radmin VPN объединяет ваши компьютеры в виртуальную сеть без сложной настройки портов.[/color]\n\n[color=#aabbcc]  1.[/color] Скачайте бесплатно с официального сайта: [b]radmin-vpn.com[/b]\n[color=#aabbcc]  2.[/color] Установите и нажмите большую [b]кнопку включения[/b]\n[color=#aabbcc]  3.[/color] В окне Radmin появится ваш персональный IP вида [b]26.x.x.x[/b]\n\n[b][color=#FFB830]── ШАГ 2: Кто будет ХОСТОМ (создаёт сервер) ──[/color][/b]\n\n[color=#aabbcc]  1.[/color] В окне Radmin VPN нажмите вверху: [b]«Сеть»[/b] → [b]«Создать новую сеть»[/b]\n[color=#aabbcc]  2.[/color] Придумайте Имя сети и Пароль, отправьте их другу на ноутбуке\n[color=#aabbcc]  3.[/color] В игре нажмите [b]«СЕТЕВАЯ ИГРА»[/b] → [b]«СОЗДАТЬ СЕРВЕР (ХОСТ)»[/b]\n[color=#aabbcc]  4.[/color] В открывшемся лобби нажмите [b]«Скопировать IP»[/b] (скопируется ваш IP Radmin)\n[color=#aabbcc]  5.[/color] Отправьте этот IP другу и ждите, пока он подключится в лобби\n[color=#aabbcc]  6.[/color] Выберите команды (Синие / Оранжевые) и нажмите [b]«НАЧАТЬ ИГРУ»[/b]\n\n[b][color=#FF8844]── ШАГ 3: Кто подключается (КЛИЕНТ на ноутбуке) ──[/color][/b]\n\n[color=#aabbcc]  1.[/color] В окне Radmin VPN нажмите: [b]«Сеть»[/b] → [b]«Войти в существующую сеть»[/b]\n[color=#aabbcc]  2.[/color] Введите Имя сети и Пароль, которые создал хост на ПК\n[color=#aabbcc]  3.[/color] В игре нажмите [b]«СЕТЕВАЯ ИГРА»[/b] → вставьте IP хоста (26.x.x.x)\n[color=#aabbcc]  4.[/color] Нажмите [b]«Подключиться»[/b] → вы окажетесь в лобби матча!\n[color=#aabbcc]  5.[/color] Выберите команду и нажмите [b]«ГОТОВ»[/b]\n\n[b][color=#AA88FF]── ЕСЛИ НЕ ПОДКЛЮЧАЕТСЯ (ПРОВЕРКА): ──[/color][/b]\n\n[color=#ccddee]  • [b]Брандмауэр Windows:[/b] при первом запуске игры обязательно нажмите «Разрешить доступ» для частных и общественных сетей.\n  • [b]Проверка связи в Radmin:[/b] в списке сети кликните правой кнопкой на имя друга → [b]«Пинговать»[/b]. Если ответы идут — связь 100% есть!\n  • [b]Порт игры:[/b] 7777 UDP (Radmin VPN проводит его автоматически)\n  • [b]Локальный тест на 1 ПК:[/b] можно запустить две копии игры через IP [b]127.0.0.1[/b][/color]"
+
+msgid "DRONE_FACTS_BBCODE"
+msgstr "[center][b][color=#4DDDFF][font_size=20]ИНТЕРЕСНЫЕ ФАКТЫ О ДРОНЕ В ИГРЕ[/font_size][/color][/b][/center]\n\n[b][color=#FFD700]{drone_icon} Прототип физической модели: GEPRC MARK5 6S[/color][/b]\n\n[color=#D8E4F0]За физическую основу полёта дрона в симуляторе obi94 был взят один из самых знаменитых и сбалансированных реальных фристайл-дронов мира — [b]GEPRC Mark5 6S (Wide X)[/b].[/color]\n\n[b][color=#6EE7B7]{clipboard_icon} Реальные технические характеристики прототипа в игре:[/color][/b]\n\n• [b]Рама:[/b] Карбоновая геометрия Wide X с базой между моторами [b]225 мм[/b] (диаметр дрона с пропеллерами ~350 мм).\n• [b]Силовая установка:[/b] 4 бесколлекторных мотора [b]SPEEDX2 2107.5 1960KV[/b], развивающие пиковую тягу до [b]6.8 кгс (66.7 Н)[/b].\n• [b]Питание:[/b] Высоковольтный LiPo аккумулятор [b]6S (22.2–25.2 В)[/b] ёмкостью 1100–1300 мАч.\n• [b]Полётная масса (AUW):[/b] [b]650 грамм[/b] (400 г сухой дрон + 250 г батарея 6S).\n• [b]Тяговооружённость (TWR):[/b] [b]~10.5 : 1[/b] — фантастическое ускорение свыше 102 м/с² (~10.4 G) при максимальном газе!\n• [b]Пропеллеры:[/b] 4-лопастные винты 5.1 дюйма (Gemfan 5136), дающие мощный упор и мгновенный зацеп в воздухе.\n• [b]Скорость:[/b] Максимальная горизонтальная скорость [b]155 км/ч (43 м/с)[/b], а в вертикальном пикировании (дайве) — до [b]180 км/ч (50 м/с)[/b].\n• [b]Отклик управления:[/b] Настоящий Acro-режим (AirMode) с гироскопом ICM42688 и моторным лагом всего 30 мс."
+
+msgid "FPV Camera"
+msgstr "Камера FPV"
+
+msgid "Field of View (FOV):"
+msgstr "Угол обзора (FOV):"
+
+msgid "Field of View (FOV)"
+msgstr "Угол обзора (FOV)"
+
+msgid "FPV camera field of view (60–120°). Updates immediately in menu and pause."
+msgstr "Ширина обзора FPV-камеры (60–120°). Меняется сразу как в меню, так и в паузе."
+
+msgid "Camera Tilt:"
+msgstr "Наклон камеры (Tilt):"
+
+msgid "Camera Tilt"
+msgstr "Наклон камеры (Tilt)"
+
+msgid "FPV camera angle relative to the drone frame (works in menu and pause)."
+msgstr "Угол подъёма FPV-камеры относительно рамы дрона (работает в главном меню и сразу в паузе)."
+
+msgid "Lens:"
+msgstr "Объектив (Lens):"
+
+msgid "Lens"
+msgstr "Объектив (Lens)"
+
+msgid "FPV lens optics: off, clean wide-angle, or vignette with chromatic aberration."
+msgstr "Оптические эффекты FPV-линзы: выключено, чистый широкоугольник или виньетка с хроматикой."
+
+msgid "Lens Strength:"
+msgstr "Сила объектива:"
+
+msgid "Lens Strength"
+msgstr "Сила объектива"
+
+msgid "Intensity of lens distortion, vignette, and chromatic aberration (0–100%)."
+msgstr "Интенсивность искажения, виньетки и хроматической аберрации объектива (0–100%)."
+
+msgid "Spawn Pitch:"
+msgstr "Наклон при старте:"
+
+msgid "Spawn Pitch"
+msgstr "Наклон при старте"
+
+msgid "Forward drone pitch on the spawn pad so you look at the horizon with high Tilt."
+msgstr "Наклон дрона вперёд на стартовой площадке, чтобы сразу смотреть к горизонту при большом Tilt."
+
+msgid "1st-Person View:"
+msgstr "Вид от 1-го лица:"
+
+msgid "Visual preview of the drone sightline on spawn including Tilt, body pitch, and FOV."
+msgstr "Наглядная схема угла взгляда дрона на старте с учётом Tilt, наклона корпуса и FOV."
+
+msgid "Flight Interface (HUD)"
+msgstr "Интерфейс полёта (HUD)"
+
+msgid "HUD Frame:"
+msgstr "Рамка HUD:"
+
+msgid "HUD Frame"
+msgstr "Рамка HUD"
+
+msgid "Decorative Acid Volt tech frame around screen edges in flight."
+msgstr "Декоративная техно-рамка Acid Volt по краям экрана в полёте."
+
+msgid "Show tech frame around screen edges"
+msgstr "Показывать техно-рамку по краям экрана"
+
+msgid "Goal Markers:"
+msgstr "Метки ворот:"
+
+msgid "Goal Markers"
+msgstr "Метки ворот"
+
+msgid "Markers for allied and enemy goals visible through obstacles in Football."
+msgstr "Маркеры своих и вражеских ворот сквозь препятствия в режиме Футбола."
+
+msgid "Ball Arrow:"
+msgstr "Стрелка мяча:"
+
+msgid "Ball Arrow"
+msgstr "Стрелка мяча"
+
+msgid "Points toward the ball near the crosshair when it is off-screen."
+msgstr "Указывает направление на мяч у прицела, если он вышел за край экрана."
+
+msgid "Ball direction arrow near crosshair"
+msgstr "Стрелка направления мяча у прицела"
+
+msgid "Chat:"
+msgstr "Чат:"
+
+msgid "Show chat"
+msgstr "Показывать чат"
+
+msgid "HUD Sizes & Layout:"
+msgstr "Размеры и позиции HUD:"
+
+msgid "Configure size, opacity, and position of chat, kill feed, HP, sticks, and minimap."
+msgstr "Настройка размеров, прозрачности и расположения чата, килл-таба, HP, стиков и миникарты."
+
+msgid "Adjust sizes & positions → HUD Editor"
+msgstr "Настроить размеры и позиции → Редактор HUD"
+
+msgid "Stick Trail:"
+msgstr "След стиков:"
+
+msgid "Shows movement trails on the mini stick overlay at the bottom of the screen."
+msgstr "Показывает хвост движения стиков на мини-индикаторе в нижней части экрана."
+
+msgid "Stick motion trail"
+msgstr "Остаточная траектория стиков"
+
+msgid "Stick Trail Length:"
+msgstr "Длина следа стиков:"
+
+msgid "Replay Transparency:"
+msgstr "Прозрачность в повторе:"
+
+msgid "Makes walls and blocks semi-transparent during replays so drones are easier to see."
+msgstr "Делает стены и блоки полупрозрачными при просмотре повторов (демок), чтобы лучше видеть дроны."
+
+msgid "Obstacle transparency in replays"
+msgstr "Прозрачность препятствий в повторе"
+
+msgid "Crosshair"
+msgstr "Прицел"
+
+msgid "Crosshair settings"
+msgstr "Настройка прицела"
+
+msgid "Duel role ring (crosshair)"
+msgstr "Кольцо роли в Дуэли (прицел)"
+
+msgid "Custom marker & crosshair images"
+msgstr "Свои картинки меток и прицела"
+
+msgid "HUD Editor"
+msgstr "Редактор HUD"
+
+msgid "HUD Editor (element layout)"
+msgstr "Редактор HUD (позиции элементов)"
+
+msgid "Chat, kill feed & HP sizes"
+msgstr "Размеры чата, килл-таба и HP"
+
+msgid "Minimap (Freeze Tag)"
+msgstr "Миникарта (Заморозка)"
+
+msgid "Display & Quality"
+msgstr "Экран и качество"
+
+msgid "Window mode & resolution"
+msgstr "Режим окна и разрешение экрана"
+
+msgid "Graphics Quality:"
+msgstr "Качество графики:"
+
+msgid "Graphics Quality"
+msgstr "Качество графики"
+
+msgid "Preset adjusts render scale, shadows, glow, sky, and draw distance."
+msgstr "Пресет настраивает масштаб рендера, тени, свечение, небо и дальность прорисовки."
+
+msgid "Potato (Max FPS)"
+msgstr "Картошка (Макс. FPS)"
+
+msgid "Esports (Max FPS)"
+msgstr "Киберспорт (Макс FPS)"
+
+msgid "Low (Weak PC / iGPU)"
+msgstr "Низкие (Слабый ПК / Встройка)"
+
+msgid "Balanced"
+msgstr "Баланс"
+
+msgid "High"
+msgstr "Высокие"
+
+msgid "Ultra"
+msgstr "Ультра"
+
+msgid "Custom"
+msgstr "Пользовательские"
+
+msgid "Render Scale (FSR):"
+msgstr "Масштаб рендера (FSR):"
+
+msgid "Render Scale (FSR)"
+msgstr "Масштаб рендера (FSR)"
+
+msgid "3D render resolution (FSR upscaling 50–100%). Lowering greatly boosts FPS on weaker GPUs."
+msgstr "Разрешение 3D-рендера (FSR апскейлинг 50–100%). Снижение заметно повышает FPS на слабых видеокартах."
+
+msgid "Advanced Graphics Settings"
+msgstr "Расширенные настройки графики"
+
+msgid "Anti-Aliasing:"
+msgstr "Сглаживание:"
+
+msgid "Anti-Aliasing"
+msgstr "Сглаживание"
+
+msgid "Smooths jagged edges. FXAA is very light, MSAA 2x gives a sharper image."
+msgstr "Сглаживает лесенки на краях объектов. FXAA почти не нагружает ПК, MSAA 2x даёт чёткую картинку."
+
+msgid "Off (Max FPS)"
+msgstr "Выключено (макс. FPS)"
+
+msgid "FXAA (Fast, for weak PCs)"
+msgstr "FXAA (быстрое, для слабых ПК)"
+
+msgid "MSAA 2x (High quality)"
+msgstr "MSAA 2x (высокое качество)"
+
+msgid "Shadows:"
+msgstr "Тени:"
+
+msgid "Shadows"
+msgstr "Тени"
+
+msgid "Enables sun and light shadows. Turning off greatly speeds up weak GPUs."
+msgstr "Включает тени от солнца и источников света. Отключение заметно ускоряет слабые видеокарты."
+
+msgid "Enable shadows"
+msgstr "Включить тени"
+
+msgid "Glow:"
+msgstr "Свечение (Glow):"
+
+msgid "Glow"
+msgstr "Свечение (Glow)"
+
+msgid "Soft glow effect around bright elements and gates."
+msgstr "Эффект мягкого сияния вокруг ярких элементов и ворот."
+
+msgid "Simple Sky:"
+msgstr "Упрощённое небо:"
+
+msgid "Simple Sky"
+msgstr "Упрощённое небо"
+
+msgid "Simple sky"
+msgstr "Упрощённое небо"
+
+msgid "Disables volumetric clouds, distant mountains, and sky reflections for faster rendering."
+msgstr "Отключает объёмные облака, дальние горы и переотражение неба для ускорения рендера."
+
+msgid "V-Sync:"
+msgstr "Синхронизация (V-Sync):"
+
+msgid "V-Sync"
+msgstr "Синхронизация (V-Sync)"
+
+msgid "Off gives lowest input lag. On removes screen tearing but adds latency."
+msgstr "Выкл — минимальная задержка ввода. Вкл — убирает разрывы кадра, но добавляет задержку."
+
+msgid "FPS Limit:"
+msgstr "Лимит FPS:"
+
+msgid "FPS Limit"
+msgstr "Лимит FPS"
+
+msgid "Caps frame rate to reduce laptop heat or keep stable frame times."
+msgstr "Ограничивает частоту кадров, чтобы снизить нагрев ноутбука или зафиксировать стабильный фреймтайм."
+
+msgid "Camera Latency:"
+msgstr "Отклик камеры:"
+
+msgid "Removes +8.3 ms drone camera interpolation delay (applies immediately)."
+msgstr "Убирает +8.3 мс задержки интерполяции камеры дрона (применяется сразу)."
+
+msgid "Low latency (no camera interpolation)"
+msgstr "Низкая задержка (без интерполяции камеры)"
+
+msgid "Low camera latency"
+msgstr "Низкая задержка камеры"
+
+msgid "General Audio"
+msgstr "Общий звук"
+
+msgid "Flight Audio"
+msgstr "Звук полёта"
+
+msgid "Volume & main audio buses"
+msgstr "Громкость и основные шины звука"
+
+msgid "Per-effect volume levels"
+msgstr "Тонкая громкость отдельных эффектов"
+
+msgid "Flight audio (motors & wind)"
+msgstr "Звук полёта (моторы и ветер)"
+
+msgid "Pilot Profile"
+msgstr "Профиль пилота"
+
+msgid "Player Nickname:"
+msgstr "Ник игрока:"
+
+msgid "Player Nickname"
+msgstr "Ник игрока"
+
+msgid "Display callsign in lobby and matches (editable in the main menu)."
+msgstr "Отображаемый позывной в лобби и в матче (изменяется в главном меню)."
+
+msgid "Pilot avatar & emblem"
+msgstr "Аватар и эмблема пилота"
+
+msgid "Replay Recording"
+msgstr "Запись повторов"
+
+msgid "Auto-record Replays:"
+msgstr "Автозапись повторов:"
+
+msgid "Automatically saves replays of finished matches and test flights."
+msgstr "Автоматически сохраняет реплеи завершённых матчей и тестовых вылетов."
+
+msgid "Automatically save match replays"
+msgstr "Автоматически сохранять реплеи матчей"
+
+msgid "Replay Recording (Demos)"
+msgstr "Запись повторов (демок)"
+
+msgid "Replay Filters:"
+msgstr "Фильтры повторов:"
+
+msgid "Choose which game modes auto-record replays."
+msgstr "Выберите, для каких режимов записывать повторы автоматически."
+
+msgid "Football (solo)"
+msgstr "Футбол (одиночный)"
+
+msgid "Football (online)"
+msgstr "Футбол (сетевой)"
+
+msgid "Duel (solo)"
+msgstr "Дуэль (одиночная)"
+
+msgid "Duel (online)"
+msgstr "Дуэль (сетевая)"
+
+msgid "Freeze Tag (solo)"
+msgstr "Заморозка (одиночная)"
+
+msgid "Freeze Tag (online)"
+msgstr "Заморозка (сетевая)"
+
+msgid "Workshop flight"
+msgstr "Полёт из мастерской"
+
+msgid "Map editor test"
+msgstr "Тест в редакторе карт"
+
+msgid "Replay auto-record filters"
+msgstr "Фильтры автозаписи повторов"
+
+msgid "Arena, Hitboxes & Zone"
+msgstr "Арена, хитбоксы и зона"
+
+msgid "Drone Collision:"
+msgstr "Коллизия дронов:"
+
+msgid "Shows the physical collision hull of other drones and bots."
+msgstr "Показывает физический корпус столкновения других дронов и ботов."
+
+msgid "Show drone collision"
+msgstr "Показ коллизии дронов"
+
+msgid "Touch Hitbox:"
+msgstr "Хитбокс касания:"
+
+msgid "Displays the tag/touch sphere around drones in Duel and Freeze Tag."
+msgstr "Отображает сферу захвата/касания вокруг дронов в Дуэли и Заморозке."
+
+msgid "Show touch hitbox"
+msgstr "Показ хитбокса касания"
+
+msgid "Drone hitbox & collision"
+msgstr "Хитбокс и коллизия дронов"
+
+msgid "Hitbox Color:"
+msgstr "Цвет хитбокса:"
+
+msgid "Color of the touch hitbox sphere for practice visibility."
+msgstr "Цвет сферы хитбокса касания для наглядной тренировки."
+
+msgid "Rescue Rings (Freeze Tag):"
+msgstr "Кольца сфер (Заморозка):"
+
+msgid "Rescue Rings (Freeze Tag)"
+msgstr "Кольца сфер (Заморозка)"
+
+msgid "Thin rings around frozen allies' ice spheres showing the rescue radius."
+msgstr "Тонкие кольца вокруг ледяных сфер замороженных союзников — показывают радиус спасения."
+
+msgid "Show rings around ice spheres"
+msgstr "Показ колец вокруг ледяных сфер"
+
+msgid "Zone Color:"
+msgstr "Цвет зоны:"
+
+msgid "Color of the arena forcefield border and duel zone."
+msgstr "Цвет силовой границы арены и зоны дуэли."
+
+msgid "Zone Opacity:"
+msgstr "Прозрачность зоны:"
+
+msgid "Density of the zone border glow (minimum 15% so the border stays visible)."
+msgstr "Плотность свечения границы зоны (минимум 15%, чтобы граница не терялась)."
+
+msgid "Zone Distance:"
+msgstr "Дальность зоны:"
+
+msgid "Map default"
+msgstr "Как на карте"
+
+msgid "Distance at which the zone border appears (0 = map default)."
+msgstr "Дистанция появления границы зоны (0 = стандарт карты)."
+
+msgid "Zone (color, opacity, distance)"
+msgstr "Зона (цвет, прозрачность, дальность)"
+
+msgid "Zone Always Visible:"
+msgstr "Зона всегда видна:"
+
+msgid "Keeps a subtle border outline visible even far from the arena edge."
+msgstr "Оставляет лёгкий контур границы даже далеко от края арены."
+
+msgid "Subtle outline at distance"
+msgstr "Облегчённый контур вдалеке"
+
+msgid "World Map (Main Menu)"
+msgstr "Карта мира (Главное меню)"
+
+msgid "Privacy:"
+msgstr "Приватность:"
+
+msgid "Hides your online presence marker from other players on the world map."
+msgstr "Скрывает ваш маркер онлайн-присутствия от других игроков на карте мира."
+
+msgid "Hide me on the world map"
+msgstr "Не показывать меня на карте мира"
+
+msgid "Map Outlines:"
+msgstr "Контуры карты:"
+
+msgid "Land Brightness:"
+msgstr "Яркость суши:"
+
+msgid "Overall Map Brightness:"
+msgstr "Общая яркость карты:"
+
+msgid "Country Borders:"
+msgstr "Разметка государств:"
+
+msgid "Show country borders"
+msgstr "Показывать границы стран"
+
+msgid "WORLD MAP PREVIEW"
+msgstr "ПРЕДПРОСМОТР КАРТЫ МИРА"
+
+msgid "World Map (brightness & borders)"
+msgstr "Карта мира (яркость и границы)"
+
+msgid "Training (Solo Only)"
+msgstr "Тренировка (только одиночная игра)"
+
+msgid "Works only in solo play. Automatically disabled in online matches."
+msgstr "Работает только в одиночной игре. В сетевом матче отключается автоматически."
+
+msgid "Infinite HP:"
+msgstr "Бесконечный HP:"
+
+msgid "Disables collision and attack damage in solo mode or against bots."
+msgstr "Отключает урон от столкновений и атак в одиночном режиме или с ботами."
+
+msgid "Drone invulnerability"
+msgstr "Неуязвимость дрона"
+
+msgid "Training: Infinite HP"
+msgstr "Тренировка: Бесконечный HP"
+
+msgid "Logs & Debug"
+msgstr "Логи и отладка"
+
+msgid "Workshop & Replay Safety Limits"
+msgstr "Защитные лимиты Мастерской и Повторов"
+
+msgid "RESET ALL SETTINGS"
+msgstr "СБРОСИТЬ ВСЕ НАСТРОЙКИ"
+
+msgid "Reset all game and control settings to defaults?\n\nYour saved config (graphics, audio, controls, world map, and limits) will be removed."
+msgstr "Сбросить все настройки игры и управления к значениям по умолчанию?\n\nСохранённая конфигурация (графика, звук, управление, карта мира и лимиты) будет удалена."
+
+msgid "Reset all settings"
+msgstr "Сбросить все настройки"
+
+msgid "Base Drone"
+msgstr "Базовый дрон"
+
+msgid "Base Drone (GEPRC Mark5 6S)"
+msgstr "Базовый дрон (GEPRC Mark5 6S)"
+
+msgid "Wide X · 5\" 6S Freestyle\nPhysics model reference"
+msgstr "Wide X · 5\" 6S Freestyle\nЭталон физической модели"
+
+msgid "obi94 physics model prototype"
+msgstr "Прототип физической модели obi94"
+
+msgid "All flight physics (thrust, inertia, drag, 30 ms motor lag, and Acro AirMode) are tuned after the real GEPRC Mark5 6S (Wide X) freestyle drone."
+msgstr "Вся физика полёта (тяга, инерция, сопротивление воздуха, моторный лаг 30 мс и режим Acro AirMode) настроена по характеристикам реального фристайл-дрона GEPRC Mark5 6S (Wide X)."
+
+msgid "Frame"
+msgstr "Рама"
+
+msgid "Carbon Wide X, 225 mm wheelbase (~350 mm with props)"
+msgstr "Карбон Wide X, база 225 мм (~350 мм с винтами)"
+
+msgid "Motors"
+msgstr "Моторы"
+
+msgid "4 × SPEEDX2 2107.5 1960KV, peak thrust up to 6.8 kgf (66.7 N)"
+msgstr "4 × SPEEDX2 2107.5 1960KV, тяга до 6.8 кгс (66.7 Н)"
+
+msgid "Battery"
+msgstr "Аккумулятор"
+
+msgid "LiPo 6S (22.2–25.2 V), 1100–1300 mAh"
+msgstr "LiPo 6S (22.2–25.2 В), 1100–1300 мАч"
+
+msgid "All-Up Weight (AUW)"
+msgstr "Полётная масса (AUW)"
+
+msgid "650 g (400 g drone + 250 g 6S battery)"
+msgstr "650 г (400 г дрон + 250 г батарея 6S)"
+
+msgid "Thrust-to-Weight (TWR)"
+msgstr "Тяговооружённость (TWR)"
+
+msgid "~10.5 : 1 (acceleration over 102 m/s² / ~10.4 G)"
+msgstr "~10.5 : 1 (ускорение свыше 102 м/с² / ~10.4 G)"
+
+msgid "Propellers"
+msgstr "Пропеллеры"
+
+msgid "4-blade 5.1\" (Gemfan 5136)"
+msgstr "4-лопастные 5.1\" (Gemfan 5136)"
+
+msgid "Top Speed"
+msgstr "Макс. скорость"
+
+msgid "155 km/h (43 m/s) level · up to 180 km/h (50 m/s) in a dive"
+msgstr "155 км/ч (43 м/с) по прямой · до 180 км/ч (50 м/с) в дайве"
+
+msgid "Flight Controller"
+msgstr "Полётный контроллер"
+
+msgid "Acro (AirMode), ICM42688 gyro, 30 ms motor lag"
+msgstr "Acro (AirMode), гироскоп ICM42688, лаг моторов 30 мс"
+
+msgid "Game Help"
+msgstr "Справка по игре"
+
+msgid "Game Modes"
+msgstr "Режимы игры"
+
+msgid "Football (1v1 — 5v5)"
+msgstr "Футбол (1v1 — 5v5)"
+
+msgid "Score the ball into the enemy goal with your drone, pass to allies, and watch the possession timer (anti-stall)."
+msgstr "Забей мяч в ворота соперника дроном, делай пасы союзникам и следи за таймером владения (анти-бус)."
+
+msgid "Duel (Hunter / Prey)"
+msgstr "Дуэль (Охотник / Добыча)"
+
+msgid "One pilot is the Hunter, the other is the Prey. Touching flips the score or earns hold-streak points."
+msgstr "Один пилот — Охотник, другой — Добыча. Касание меняет счёт или приносит очки за серию удержания."
+
+msgid "Freeze Tag"
+msgstr "Заморозка (Freeze Tag)"
+
+msgid "Hunters freeze runners into ice spheres; free runners can rescue allies by touching the ring around the sphere."
+msgstr "Охотники замораживают бегунов в ледяные сферы; свободные бегуны могут спасти союзников, коснувшись кольца вокруг сферы."
+
+msgid "Free Flight & Workshop"
+msgstr "Свободный полёт и Мастерская"
+
+msgid "Practice tracks without scoring, fly custom maps (.obimap), and test builds from the editor."
+msgstr "Тренировка трасс без счёта, полёт на своих и чужих картах (.obimap) и тест построек из редактора."
+
+msgid "Help: Game Modes (Football, Duel, Freeze Tag)"
+msgstr "Справка: Режимы игры (Футбол, Дуэль, Заморозка)"
+
+msgid "Controls, Radio & Rates"
+msgstr "Управление, пульт и рейты"
+
+msgid "• Supports FPV radios (Betaflight/Radiomaster/TBS over USB HID), standard gamepads, and keyboard + mouse.\n• If the drone drifts or throttle only kicks in at mid-stick, run the 3-step calibration in Controls.\n• In Rates you can use Beginner mode (simple responsiveness and smoothness) or Pro mode (RC Rate, Super Rate, Expo)."
+msgstr "• Поддерживаются FPV-пульты (Betaflight/Radiomaster/TBS по USB HID), обычные геймпады и клавиатура + мышь.\n• Если дрон уводит или газ срабатывает только с середины — пройдите 3-шаговую калибровку в разделе «Управление».\n• В разделе «Рейты» доступен простой режим «Для новичков» (понятная отзывчивость и плавность) и режим «Для профи» (RC Rate, Super Rate, Expo)."
+
+msgid "Help: Controls, Radio & Rates"
+msgstr "Справка: Управление, пульт и рейты"
+
+msgid "Online Play & Radmin VPN"
+msgstr "Сетевая игра и Radmin VPN"
+
+msgid "Game Help & Radmin VPN"
+msgstr "Справка по игре и Radmin VPN"
+
+msgid "Limits"
+msgstr "Лимиты"
+
+msgid "Workshop and Replay safety limits prevent the game from freezing on huge files. If the game freezes after raising limits, they automatically reset to defaults on the next launch."
+msgstr "Защитные лимиты Мастерской и Повторов предотвращают зависание игры на огромных файлах. Если после повышения лимитов игра зависнет, при следующем запуске они автоматически сбросятся к стандартным."
+
+msgid "Changing safety limits requires a 10-second confirmation. On a crash, limits reset automatically."
+msgstr "Изменение защитных лимитов требует 10-секундного подтверждения. При аварийном выходе лимиты сбрасываются автоматически."
+
+msgid "Safety Limits"
+msgstr "Защитные лимиты"
+
+msgid "Max maps in Workshop (default: 500)"
+msgstr "Макс. карт в Мастерской (стандарт: 500)"
+
+msgid "Max map size for auto-render (default: 15 MB)"
+msgstr "Макс. вес карты для авто-рендера (стандарт: 15 МБ)"
+
+msgid "Max map objects for auto-render (default: 25,000)"
+msgstr "Макс. объектов карты для авто-рендера (стандарт: 25 000)"
+
+msgid "Max replays (default: 500, oldest → trash)"
+msgstr "Макс. повторов (стандарт: 500, старые → в корзину)"
+
+msgid "Max replay file size (default: 50 MB)"
+msgstr "Макс. вес файла демки (стандарт: 50 МБ)"
+
+msgid "APPLY LIMITS"
+msgstr "ИЗМЕНИТЬ ЛИМИТЫ"
+
+msgid "RESET TO DEFAULTS"
+msgstr "СБРОСИТЬ СТАНДАРТНЫЕ"
+
+msgid "Limits reset to default values."
+msgstr "Лимиты сброшены к стандартным значениям."
+
+msgid "Health Bar (HP)"
+msgstr "Шкала здоровья (HP)"
+
+msgid "Stick Indicators"
+msgstr "Индикаторы стиков"
+
+msgid "Speedometer"
+msgstr "Спидометр"
+
+msgid "Football Scoreboard"
+msgstr "Табло футбола"
+
+msgid "Duel: your score"
+msgstr "Дуэль: ваш счёт"
+
+msgid "Duel: enemy score"
+msgstr "Дуэль: счёт врага"
+
+msgid "Duel: timer"
+msgstr "Дуэль: таймер"
+
+msgid "Duel: bounty"
+msgstr "Дуэль: бонус"
+
+msgid "Duel: slowdown bar"
+msgstr "Дуэль: шкала замедления"
+
+msgid "Chat"
+msgstr "Чат"
+
+msgid "Event Feed (KillFeed)"
+msgstr "Лента событий (KillFeed)"
+
+msgid "ALL"
+msgstr "ВСЕ"
+
+msgid "BASIC"
+msgstr "БАЗОВОЕ"
+
+msgid "Master HUD Opacity"
+msgstr "Общая прозрачность HUD"
+
+msgid "Quick layout presets"
+msgstr "Быстрые пресеты раскладки"
+
+msgid "Standard"
+msgstr "Стандарт"
+
+msgid "Compact"
+msgstr "Компакт"
+
+msgid "Minimal"
+msgstr "Минимум"
+
+msgid "Magnetic snap 8 px (Alt — off)"
+msgstr "Магнитная привязка 8 px (Alt — выкл)"
+
+msgid "Reset All HUD"
+msgstr "Сбросить весь HUD"
+
+msgid "SELECTED ELEMENT"
+msgstr "ВЫБРАННЫЙ ЭЛЕМЕНТ"
+
+msgid "Element Scale"
+msgstr "Масштаб элемента"
+
+msgid "Element Opacity"
+msgstr "Прозрачность элемента"
+
+msgid "EXACT POSITION X / Y"
+msgstr "ТОЧНАЯ ПОЗИЦИЯ X / Y"
+
+msgid "Offset X (px)"
+msgstr "Смещение X (px)"
+
+msgid "Offset Y (px)"
+msgstr "Смещение Y (px)"
+
+msgid "Reset Element"
+msgstr "Сбросить элемент"
+
+msgid "MINIMAP (FREEZE TAG)"
+msgstr "МИНИКАРТА (ЗАМОРОЗКА)"
+
+msgid "Shape"
+msgstr "Форма"
+
+msgid "Round"
+msgstr "Круглая"
+
+msgid "Square"
+msgstr "Квадратная"
+
+msgid "Orientation"
+msgstr "Ориентация"
+
+msgid "Rotate with player"
+msgstr "Вокруг игрока"
+
+msgid "Static map"
+msgstr "Статичная карта"
+
+msgid "Map Range (m)"
+msgstr "Масштаб карты (м)"
+
+msgid "Click — select • Drag — move • Corners — scale • Alt — no snap"
+msgstr "Клик — выбрать • Перетащить — сдвинуть • Углы — масштаб • Alt — без привязки"
+
+msgid "HUNTERS %d"
+msgstr "ОХОТНИКИ %d"
+
+msgid "Pass to the goal!"
+msgstr "Пасуй на ворота!"
+
+msgid "Going for the ball"
+msgstr "Лечу за мячом"
+
+msgid "GOAL"
+msgstr "ГОЛ"
+
+msgid "TAG"
+msgstr "СБИЛ"
+
+msgid "RESET ALL HUD"
+msgstr "СБРОС ВСЕГО HUD"
+
+msgid "Restore default positions, scale, and opacity for all HUD elements?"
+msgstr "Вернуть стандартные позиции, масштаб и прозрачность всех элементов HUD?"
+
+msgid "PREVIEW"
+msgstr "ПРЕДПРОСМОТР"
+
+msgid "BACKGROUND COLOR"
+msgstr "ЦВЕТОВАЯ ГАММА"
+
+msgid "Crosshair Color"
+msgstr "Цвет прицела"
+
+msgid "Line Length"
+msgstr "Длина линий"
+
+msgid "Center Gap"
+msgstr "Зазор от центра"
+
+msgid "Thickness"
+msgstr "Толщина"
+
+msgid "Center Dot"
+msgstr "Точка в центре"
+
+msgid "Opacity"
+msgstr "Прозрачность"
+
+msgid "T-shape (no top line)"
+msgstr "T-образный (без верхней линии)"
+
+msgid "Advanced crosshair & marker settings"
+msgstr "Расширенные настройки прицела и меток"
+
+msgid "Outline"
+msgstr "Обводка"
+
+msgid "Custom crosshair image size"
+msgstr "Размер картинки прицела"
+
+msgid "Marker: free ball"
+msgstr "Метка: мяч ничей"
+
+msgid "Marker: enemy ball"
+msgstr "Метка: мяч врага"
+
+msgid "Marker: team ball"
+msgstr "Метка: мяч тимейта"
+
+msgid "Adaptive marker opacity (by distance)"
+msgstr "Адаптивная прозрачность меток (от расстояния)"
+
+msgid "Static marker opacity"
+msgstr "Прозрачность статичных меток"
+
+msgid "Duel role ring (prey / hunter)"
+msgstr "Кольцо роли в Дуэли (добыча / охотник)"
+
+msgid "Ring diameter (Duel)"
+msgstr "Диаметр кольца (Дуэль)"
+
+msgid "Ring thickness (Duel)"
+msgstr "Толщина кольца (Дуэль)"
+
+msgid "Black ring outline (Duel)"
+msgstr "Чёрная обводка кольца (Дуэль)"
+
+msgid "Ring outline thickness (Duel)"
+msgstr "Толщина обводки кольца (Дуэль)"
+
+msgid "RESET CROSSHAIR"
+msgstr "СБРОСИТЬ ПРИЦЕЛ"
+
+msgid "Custom marker images (PNG, JPG, JPEG, WEBP • up to 512 KB • 16×16..512×512 px):"
+msgstr "Свои картинки меток (PNG, JPG, JPEG, WEBP • до 512 КБ • 16×16..512×512 px):"
+
+msgid "Free ball"
+msgstr "Мяч ничей"
+
+msgid "Enemy ball"
+msgstr "Мяч врага"
+
+msgid "Team ball"
+msgstr "Мяч тимейта"
+
+msgid "LOAD"
+msgstr "ЗАГРУЗИТЬ"
+
+msgid "Select image"
+msgstr "Выберите изображение"
+
+msgid "Images (PNG, JPG, WEBP)"
+msgstr "Изображения (PNG, JPG, WEBP)"
+
+msgid "Custom image"
+msgstr "Своя картинка"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "Soft Hum"
+msgstr "Мягкий гул"
+
+msgid "Classic FPV"
+msgstr "Классический FPV"
+
+msgid "Heavy Quad"
+msgstr "Тяжёлый дрон"
+
+msgid "Light Quad"
+msgstr "Лёгкий дрон"
+
+msgid "Scout"
+msgstr "Разведчик"
+
+msgid "Quiet"
+msgstr "Тихий"
+
+msgid "Warm, easy on the ears for long matches"
+msgstr "Тёплый, ничего не режет слух, для долгих матчей"
+
+msgid "Growling, like a real racing drone"
+msgstr "Рычащий, как настоящий гоночный дрон"
+
+msgid "Low and bassy"
+msgstr "Низкий и басистый"
+
+msgid "Light and high-pitched without harsh whine"
+msgstr "Тонкий и высокий, но без писка"
+
+msgid "Crisp sound for 4v4: drones are easy to distinguish"
+msgstr "Чёткий звук для 4 на 4: дроны отлично различимы"
+
+msgid "Minimal sound, just enough to hear nearby drones"
+msgstr "Минимум звука, только чтобы понимать, где дроны"
+
+msgid "FLIGHT SOUND PREVIEW"
+msgstr "ПРОВЕРКА ЗВУКА ПОЛЁТА"
+
+msgid "TEST MANEUVER / FLYBY"
+msgstr "ТЕСТ МАНЁВРА / ПРОЛЁТА"
+
+msgid "START TEST"
+msgstr "ВКЛЮЧИТЬ ТЕСТ"
+
+msgid "STOP TEST"
+msgstr "ОСТАНОВИТЬ ТЕСТ"
+
+msgid "STOP FLYBY"
+msgstr "ОСТАНОВИТЬ ПРОЛЁТ"
+
+msgid "Test Throttle"
+msgstr "Тестовый газ"
+
+msgid "SOUND CHARACTER (6 PRESETS)"
+msgstr "ХАРАКТЕР ЗВУКА (6 ПРЕСЕТОВ)"
+
+msgid "BASIC PARAMETERS"
+msgstr "БАЗОВЫЕ ПАРАМЕТРЫ"
+
+msgid "Motor Volume"
+msgstr "Громкость моторов"
+
+msgid "Wind Volume"
+msgstr "Громкость ветра"
+
+msgid "Motor Pitch"
+msgstr "Высота тона моторов"
+
+msgid "Sound Softness"
+msgstr "Мягкость звука"
+
+msgid "Hearing Distance"
+msgstr "Дальность слышимости"
+
+msgid "Distance Muffle"
+msgstr "Затухание на расстоянии"
+
+msgid "Motor sound"
+msgstr "Звук моторов"
+
+msgid "Wind sound"
+msgstr "Звук ветра"
+
+msgid "Volume limiter (anti-clipping)"
+msgstr "Лимитер громкости (защита от перегруза)"
+
+msgid "Custom settings"
+msgstr "Пользовательские настройки"
+
+msgid "MAIN VOLUME BUSES"
+msgstr "ОСНОВНЫЕ ШИНЫ ГРОМКОСТИ"
+
+msgid "DRONE BALANCE IN FLIGHT"
+msgstr "БАЛАНС ДРОНОВ В ПОЛЁТЕ"
+
+msgid "Individual effect volumes"
+msgstr "Тонкая громкость эффектов"
+
+msgid "MATCH & BALL"
+msgstr "МАТЧ И МЯЧ"
+
+msgid "DRONE & COLLISIONS"
+msgstr "ДРОН И СТОЛКНОВЕНИЯ"
+
+msgid "DOORS & ARENA"
+msgstr "ДВЕРИ И АРЕНА"
+
+msgid "INTERFACE (UI)"
+msgstr "ИНТЕРФЕЙС (UI)"
+
+msgid "Lobby chat message sound"
+msgstr "Звук сообщений в чате лобби"
+
+msgid "Match chat message sound"
+msgstr "Звук сообщений в чате матча"
+
+msgid "Master Volume"
+msgstr "Общая громкость (Master)"
+
+msgid "Match & Arena Effects (SFX)"
+msgstr "Эффекты матча и арены (SFX)"
+
+msgid "Interface & Notifications (UI)"
+msgstr "Интерфейс и уведомления (UI)"
+
+msgid "Motors & Flybys"
+msgstr "Моторы и пролёты (Motors)"
+
+msgid "Music"
+msgstr "Музыка (Music)"
+
+msgid "Own drone"
+msgstr "Свой дрон"
+
+msgid "Ally drones"
+msgstr "Дроны союзников"
+
+msgid "Enemy drones"
+msgstr "Дроны соперников"
+
+msgid "▶ Test"
+msgstr "▶ Тест"
+
+msgid "Stop"
+msgstr "Стоп"
+
+msgid "System & FPS (SYS)"
+msgstr "Система и FPS (SYS)"
+
+msgid "Network & Sync (NET)"
+msgstr "Сеть и синхронизация (NET)"
+
+msgid "Match, Ball & Bots (MATCH)"
+msgstr "Матч, мяч и боты (MATCH)"
+
+msgid "Flight & Physics (FLIGHT)"
+msgstr "Полёт и физика (FLIGHT)"
+
+msgid "Radio & Calibration (INPUT)"
+msgstr "Пульт и калибровка (INPUT)"
+
+msgid "Maps & Editor (MAP)"
+msgstr "Карты и редактор (MAP)"
+
+msgid "Audio & Interface (AUDIO_UI)"
+msgstr "Звук и интерфейс (AUDIO_UI)"
+
+msgid "Logs are stored only on your PC (user://logs/) and never sent anywhere. They help diagnose disconnects, crashes, and physics bugs with no FPS impact."
+msgstr "Логи хранятся только на вашем компьютере (user://logs/) и никуда не отправляются. Они помогают быстро находить причины сетевых разрывов, вылетов и багов физики без влияния на FPS."
+
+msgid "Log verbosity:"
+msgstr "Режим подробности логов:"
+
+msgid "Off"
+msgstr "Выкл"
+
+msgid "Normal (recommended)"
+msgstr "Обычный (рекомендуется)"
+
+msgid "Verbose (for debugging)"
+msgstr "Подробный (для отладки)"
+
+msgid "Active log categories:"
+msgstr "Активные темы логов:"
+
+msgid "Export compact report for AI (.txt):"
+msgstr "Экспорт компактного отчёта для ИИ (.txt):"
+
+msgid "Topic: All (full report)"
+msgstr "Тема: Всё (полный отчёт)"
+
+msgid "Topic: Network (NET + SYS)"
+msgstr "Тема: Сеть (NET + SYS)"
+
+msgid "Topic: Match (MATCH + NET + SYS)"
+msgstr "Тема: Матч (MATCH + NET + SYS)"
+
+msgid "Topic: Flight (FLIGHT + INPUT + SYS)"
+msgstr "Тема: Полёт (FLIGHT + INPUT + SYS)"
+
+msgid "EXPORT FOR AI"
+msgstr "ЭКСПОРТ ДЛЯ ИИ"
+
+msgid "OPEN LOGS FOLDER"
+msgstr "ОТКРЫТЬ ПАПКУ ЛОГОВ"
+
+msgid "CLEAR LOGS"
+msgstr "ОЧИСТИТЬ ЛОГИ"
+
+msgid "Logging mode updated."
+msgstr "Режим логирования обновлён."
+
+msgid "Opened folder: %s"
+msgstr "Открыта папка: %s"
+
+msgid "All old logs and reports cleared."
+msgstr "Все старые логи и отчёты очищены."
+
+msgid "Failed to create report (check permissions for user://logs/)."
+msgstr "Не удалось создать отчёт (проверьте права на user://logs/)."
+
+msgid "Report saved (path copied to clipboard): %s"
+msgstr "Отчёт сохранён (путь скопирован в буфер): %s"
+
+msgid "AVATAR & OVERHEAD DISPLAY"
+msgstr "АВАТАРКА И ОТОБРАЖЕНИЕ НАД ДРОНАМИ"
+
+msgid "Choose avatar..."
+msgstr "Выбрать аватарку..."
+
+msgid "Remove / Reset"
+msgstr "Удалить / Сбросить"
+
+msgid "PNG, JPG, WEBP • up to 2 MB • 32×32..4096×4096 • square crop area"
+msgstr "PNG, JPG, WEBP • до 2 МБ • 32×32..4096×4096 • выбор области обрезки в квадрат"
+
+msgid "Above allies:"
+msgstr "Над союзниками:"
+
+msgid "Nickname & avatar"
+msgstr "Ник и аватарка"
+
+msgid "Avatar only"
+msgstr "Только аватарка"
+
+msgid "Nickname only"
+msgstr "Только ник"
+
+msgid "Hidden"
+msgstr "Скрыть"
+
+msgid "Above enemies:"
+msgstr "Над врагами:"
+
+msgid "Show enemy avatar (no nickname)"
+msgstr "Показывать аватарку врага (без ника)"
+
+msgid "Overhead scale:"
+msgstr "Масштаб над дроном:"
+
+msgid "Ball carrier icon:"
+msgstr "Значок несущего мяч:"
+
+msgid "Select avatar"
+msgstr "Выберите аватарку"
+
+msgid "Custom avatar loaded (net: %.1f KB)"
+msgstr "Загружена своя аватарка (сеть: %.1f КБ)"
+
+msgid "Using default pilot icon"
+msgstr "Используется стандартная иконка пилота"
+
+msgid "CROP AVATAR"
+msgstr "ОБРЕЗКА АВАТАРКИ"
+
+msgid "Zoom:"
+msgstr "Масштаб:"
+
+msgid "LMB + drag — pan image\nMouse wheel / slider — zoom"
+msgstr "ЛКМ + движение — сдвиг картинки\nКолесо мыши / ползунок — приближение"
+
+msgid "RESET VIEW"
+msgstr "СБРОСИТЬ ВИД"
+
+msgid "Source: %d×%d px\nCrop: %d×%d px"
+msgstr "Исходник: %d×%d px\nОбласть: %d×%d px"
+
+msgid "Window Mode:"
+msgstr "Режим окна:"
+
+msgid "Toggle windowed ↔ fullscreen anytime: Alt+Enter."
+msgstr "Переключение окно ↔ полный экран в любой момент: Alt+Enter."
+
+msgid "Screen Resolution:"
+msgstr "Разрешение экрана:"
+
+msgid "Window size in windowed mode (resolutions up to monitor size). Quick toggle: Alt+Enter."
+msgstr "Размер окна в оконном режиме (доступны разрешения не больше монитора). Быстрое переключение: Alt+Enter."
+
+msgid "Available resolutions fit your monitor (%d×%d). Alt+Enter — windowed ↔ fullscreen."
+msgstr "Доступны разрешения не больше монитора (%d×%d). Alt+Enter — окно ↔ полный экран."
+
+msgid "Fullscreen and Borderless modes use native monitor resolution. Use Render Scale (FSR) below to boost FPS."
+msgstr "В режимах «Полноэкранный» и «Без рамок» используется родное разрешение монитора. Для повышения FPS используйте «Масштаб рендера (FSR)» ниже."
+
+msgid "Using native monitor resolution (%d×%d). Adjust Render Scale (FSR) below for more FPS. Alt+Enter — toggle window."
+msgstr "Используется родное разрешение монитора (%d×%d). Для повышения FPS регулируйте «Масштаб рендера (FSR)» ниже. Alt+Enter — переключить окно."
+
+msgid "Standard (12 ms)"
+msgstr "Стандарт (12 мс)"
+
+msgid "Fast (3 ms)"
+msgstr "Быстрый (3 мс)"
+
+msgid "Direct (0 ms)"
+msgstr "Прямой (0 мс)"
+
+msgid "Clean fisheye"
+msgstr "Чистый рыбий глаз"
+
+msgid "Fisheye + vignette & chromatic aberration"
+msgstr "Рыбий глаз + виньетка и хроматика"
+
+msgid "Windowed"
+msgstr "В окне (Windowed)"
+
+msgid "Fullscreen"
+msgstr "Полноэкранный (Fullscreen)"
+
+msgid "Borderless"
+msgstr "Без рамок (Borderless)"
+
+msgid "Off (lowest latency — recommended)"
+msgstr "Выкл (мин. задержка — рекомендуется)"
+
+msgid "Fast / Mailbox (if supported by GPU)"
+msgstr "Быстрый / Mailbox (если поддерживает GPU)"
+
+msgid "On (standard, +16..33 ms at 60 Hz)"
+msgstr "Вкл (обычный, +16..33 мс на 60 Гц)"
+
+msgid "Unlimited (max FPS)"
+msgstr "Без лимита (макс. FPS)"
+
+msgid "Unassigned"
+msgstr "Не назначено"
+
+msgid "Key %d"
+msgstr "Клавиша %d"
+
+msgid "Mouse: LMB"
+msgstr "Мышь: ЛКМ"
+
+msgid "Mouse: RMB"
+msgstr "Мышь: ПКМ"
+
+msgid "Mouse: MMB"
+msgstr "Мышь: СКМ"
+
+msgid "Mouse: Button %d"
+msgstr "Мышь: Кнопка %d"
+
+msgid "Radio Button %d"
+msgstr "Кнопка пульта %d"
+
+msgid "Axis %d (+)"
+msgstr "Ось %d (+)"
+
+msgid "Axis %d (-)"
+msgstr "Ось %d (-)"
+
+msgid "File not found."
+msgstr "Файл не найден."
+
+msgid "Invalid format (.%s). Only PNG, JPG, JPEG, WEBP are allowed."
+msgstr "Недопустимый формат (.%s). Разрешены только PNG, JPG, JPEG, WEBP."
+
+msgid "Failed to open file."
+msgstr "Не удалось открыть файл."
+
+msgid "File is empty."
+msgstr "Файл пустой."
+
+msgid "File is too large (%d KB). Maximum is 512 KB."
+msgstr "Файл слишком большой (%d КБ). Максимум 512 КБ."
+
+msgid "Failed to read image. Make sure the file is not corrupted."
+msgstr "Не удалось прочитать изображение. Проверьте, что файл не повреждён."
+
+msgid "Image is too small (%dx%d). Minimum is 16x16 px."
+msgstr "Изображение слишком маленькое (%dx%d). Минимум 16x16 px."
+
+msgid "Image is too large (%dx%d). Maximum is 512x512 px."
+msgstr "Изображение слишком большое (%dx%d). Максимум 512x512 px."
+
+msgid "Failed to save image to profile."
+msgstr "Не удалось сохранить изображение в профиль."
+
+msgid "Mode 1 (Throttle right)"
+msgstr "Mode 1 (Газ справа)"
+
+msgid "Roll / Throttle"
+msgstr "Roll / Газ"
+
+msgid "Mode 2 (FPV standard, throttle left)"
+msgstr "Mode 2 (Стандарт FPV, газ слева)"
+
+msgid "Yaw / Throttle"
+msgstr "Yaw / Газ"
+
+msgid "Mode 3 (Throttle right, mirrored)"
+msgstr "Mode 3 (Газ справа, зеркально)"
+
+msgid "Mode 4 (Throttle left, Pitch/Roll split)"
+msgstr "Mode 4 (Газ слева, Pitch/Roll раздельно)"
+
+msgid "Not calibrated"
+msgstr "Не откалиброван"
+
+msgid "Different device (calibration required)"
+msgstr "Другое устройство (нужна калибровка)"
+
+msgid "Calibrated"
+msgstr "Откалиброван"
+
+msgid "Keyboard + Mouse (no radio connected)"
+msgstr "Клавиатура + мышь (пульт не подключён)"
+
+msgid "Not connected"
+msgstr "Не подключён"
+
+msgid "Controller (gamepad) not detected"
+msgstr "Контроллер (геймпад) не обнаружен"
+
+msgid "Connected controller"
+msgstr "Подключённый контроллер"
+
+msgid "Connected: %s (%s)"
+msgstr "Подключено: %s (%s)"
+
+msgid "Connected"
+msgstr "Подключён"
+
+msgid "Connected: %s"
+msgstr "Подключено: %s"
+
+msgid "LIVE VIEW: FPV RADIO"
+msgstr "ЖИВАЯ СХЕМА: FPV-ПУЛЬТ"
+
+msgid "LIVE VIEW: CONTROLLER"
+msgstr "ЖИВАЯ СХЕМА: КОНТРОЛЛЕР"
+
+msgid "LIVE VIEW: KEYBOARD & MOUSE"
+msgstr "ЖИВАЯ СХЕМА: КЛАВИАТУРА И МЫШЬ"
+
+msgid "KB + MOUSE"
+msgstr "КЛАВА + МЫШЬ"
+
+msgid "For keyboard & mouse, use the square measurement below"
+msgstr "Для клавиатуры и мыши используйте замер квадрата ниже"
+
+msgid "Start step-by-step stick & range calibration wizard"
+msgstr "Запустить пошаговый мастер калибровки стиков и пределов"
+
+msgid "CONTROLS, RADIO & RATES"
+msgstr "УПРАВЛЕНИЕ, ПУЛЬТ И РЕЙТЫ"
+
+msgid "Searching for device..."
+msgstr "Поиск устройства..."
+
+msgid "Auto (Radio / KBM)"
+msgstr "Авто (Пульт / КБМ)"
+
+msgid "Keyboard & Mouse only"
+msgstr "Только Клава+Мышь"
+
+msgid "Radio / Gamepad only"
+msgstr "Только Пульт/Пад"
+
+msgid "CALIBRATE"
+msgstr "КАЛИБРОВКА"
+
+msgid "FPV Radio"
+msgstr "FPV-пульт"
+
+msgid "Controller (Gamepad)"
+msgstr "Контроллер (геймпад)"
+
+msgid "Keyboard & Mouse"
+msgstr "Клавиатура и мышь"
+
+msgid "✔ All radio, keyboard/mouse, and rate settings save automatically."
+msgstr "✔ Все настройки пульта, клавомыши и рейтов сохраняются автоматически."
+
+msgid "Stick layout (Mode 1–4):"
+msgstr "Раскладка стиков (Mode 1–4):"
+
+msgid "CONTROLLER / GAMEPAD (STANDARD INPUT)"
+msgstr "КОНТРОЛЛЕР / ГЕЙМПАД (СТАНДАРТНЫЙ ВВОД)"
+
+msgid "Searching for gamepad..."
+msgstr "Поиск геймпада..."
+
+msgid "Direct standard input: throttle and sticks are read directly. Inversion and deadzone are configured in the LIVE INPUT bar above."
+msgstr "Прямой стандартный ввод: газ и стики читаются напрямую. Инверсия и мёртвая зона настраиваются в панели LIVE INPUT выше."
+
+msgid "MEASURE LIMITS (RANGE)"
+msgstr "ЗАМЕР ПРЕДЕЛОВ (RANGE)"
+
+msgid "STICK LAYOUT & AXES (FPV RADIO)"
+msgstr "РАСКЛАДКА СТИКОВ И ОСИ (FPV-ПУЛЬТ)"
+
+msgid "Axis inversion and deadzone are in the LIVE INPUT bar above; the calibration wizard is in the header."
+msgstr "Инверсия осей и мёртвая зона находятся в блоке LIVE INPUT выше, а мастер калибровки — в шапке экрана."
+
+msgid "ADVANCED: AXIS CHANNELS, RANGE & HALF-RANGE THROTTLE"
+msgstr "РАСШИРЕННЫЕ: КАНАЛЫ ОСЕЙ, RANGE И ПОЛУДИАПАЗОН ГАЗА"
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "Physical Axis"
+msgstr "Физическая ось"
+
+msgid "Throttle"
+msgstr "Газ"
+
+msgid "Axis -"
+msgstr "Ось -"
+
+msgid "Yaw"
+msgstr "Рыскание (Yaw)"
+
+msgid "Pitch"
+msgstr "Тангаж (Pitch)"
+
+msgid "Roll"
+msgstr "Крен (Roll)"
+
+msgid "Half-range throttle 0..1 (Linux / FPV)"
+msgstr "Полудиапазон газа 0..1 (Linux / FPV)"
+
+msgid "Enable if your throttle stick reports 0..1 (e.g., on Linux) instead of -1..+1"
+msgstr "Включите, если стик газа выдаёт от 0 до 1 (например, на Linux), а не от -1 до +1"
+
+msgid "On some FPV radios (especially on Linux or via USB ExpressLRS / Betaflight), the bottom of the throttle stick reports 0.0 instead of -1.0. If your drone takes off at 50% thrust with throttle down, enable this option."
+msgstr "На некоторых FPV-пультах (особенно в Linux или через USB ExpressLRS / Betaflight) стик газа в самом низу отдаёт 0.0 вместо -1.0. Если при газе внизу дрон летит на 50% тяги — включите эту опцию."
+
+msgid "Half-range throttle 0..1"
+msgstr "Полудиапазон газа 0..1"
+
+msgid "ACTION BUTTONS"
+msgstr "КНОПКИ ДЕЙСТВИЙ"
+
+msgid "Throw ball:"
+msgstr "Бросок мяча:"
+
+msgid "Slot %d:"
+msgstr "Слот %d:"
+
+msgid "Assign"
+msgstr "Назначить"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Pass to ally:"
+msgstr "Пас союзнику:"
+
+msgid "Pass %d:"
+msgstr "Пас %d:"
+
+msgid "Request pass:"
+msgstr "Запрос паса:"
+
+msgid "Click \"Assign\" to bind a button, switch, or key."
+msgstr "Нажмите «Назначить», чтобы привязать кнопку, тумблер или клавишу."
+
+msgid "Axis %d"
+msgstr "Ось %d"
+
+msgid "Linux setting"
+msgstr "Настройка для Linux"
+
+msgid "Yes, enable"
+msgstr "Да, включить"
+
+msgid "No, keep disabled"
+msgstr "Нет, оставить выключенной"
+
+msgid "You are running %s, not Linux.\n\n\"Half-range throttle 0..1\" is normally only needed on Linux. On %s, enabling it disables the lower half of the throttle stick on most radios.\n\nEnable this setting anyway?"
+msgstr "У тебя другая операционная система: сейчас используется %s, а не Linux.\n\nРежим «Полудиапазон газа 0..1» обычно нужен только на Linux. На %s при его включении у большинства пультов перестаёт работать нижняя половина стика газа.\n\nТочно включить эту настройку?"
+
+msgid "RADIO CALIBRATION WIZARD"
+msgstr "МАСТЕР КАЛИБРОВКИ ПУЛЬТА"
+
+msgid "1. STICKS"
+msgstr "1. СТИКИ"
+
+msgid "2. LIMITS (RANGE)"
+msgstr "2. ПРЕДЕЛЫ (RANGE)"
+
+msgid "2. LIMITS (SKIP)"
+msgstr "2. ПРЕДЕЛЫ (ПРОПУСК)"
+
+msgid "3. VERIFY (CHECK)"
+msgstr "3. ПРОВЕРКА (CHECK)"
+
+msgid "Preparing calibration"
+msgstr "Подготовка к калибровке"
+
+msgid "Follow the on-screen instructions"
+msgstr "Следуйте указаниям на экране"
+
+msgid "Throttle (Thr)"
+msgstr "Газ (Thr)"
+
+msgid "Waiting..."
+msgstr "Ожидание..."
+
+msgid "Start Calibration"
+msgstr "Начать калибровку"
+
+msgid "Radio connected: %s"
+msgstr "Подключен пульт: %s"
+
+msgid "Radio disconnected! Connect a device."
+msgstr "Пульт отключен! Подключите устройство."
+
+msgid "left stick"
+msgstr "левый стик"
+
+msgid "right stick"
+msgstr "правый стик"
+
+msgid "Push the %s UP all the way and hold"
+msgstr "Поднимите %s ВВЕРХ до упора и удерживайте"
+
+msgid "Move the %s LEFT all the way and hold"
+msgstr "Переведите %s ВЛЕВО до упора и удерживайте"
+
+msgid "Move the %s RIGHT all the way and hold"
+msgstr "Переведите %s ВПРАВО до упора и удерживайте"
+
+msgid "Preparing calibration (Mode %d)"
+msgstr "Подготовка к калибровке (Mode %d)"
+
+msgid "Keep both sticks still, then click \"Start Calibration\"."
+msgstr "Зафиксируйте стики в неподвижном положении, затем нажмите «Начать калибровку»."
+
+msgid "Radio ready. Hold sticks still."
+msgstr "Пульт готов. Удерживайте стики неподвижно."
+
+msgid "Radio not detected. Connect a device."
+msgstr "Пульт не обнаружен. Подключите устройство."
+
+msgid "Radio not connected! Cannot start."
+msgstr "Пульт не подключен! Невозможно начать."
+
+msgid "Travel range too small on one axis! Move both sticks to full limits."
+msgstr "Слишком малый ход по одной из осей! Покрутите оба стика до упора."
+
+msgid "Step %d of %d: %s"
+msgstr "Шаг %d из %d: %s"
+
+msgid "Apply & Save"
+msgstr "Применить и Сохранить"
+
+msgid "Finish Range"
+msgstr "Завершить замер"
+
+msgid "Stick Limits (Range)"
+msgstr "Пределы стиков (Range)"
+
+msgid "Step 5 of 5: Stick Limits (Range)"
+msgstr "Шаг 5 из 5: Пределы стиков (Range)"
+
+msgid "Move both sticks around all outer corners/edges, then return them to center."
+msgstr "Покрутите оба стика по всем крайним углам/границам и отпустите в центр."
+
+msgid "Measuring limits... Circle both sticks to their full endpoints."
+msgstr "Замер пределов... Покрутите оба стика до упора по кругу/квадрату."
+
+msgid "Step 3: Verify Sticks (Check)"
+msgstr "Шаг 3: Проверка стиков (Check)"
+
+msgid "Limits: Thr [%.2f..%.2f] | Yaw [%.2f..%.2f] | Pitch [%.2f..%.2f] | Roll [%.2f..%.2f]"
+msgstr "Пределы: Газ [%.2f..%.2f] | Yaw [%.2f..%.2f] | Pitch [%.2f..%.2f] | Roll [%.2f..%.2f]"
+
+msgid "Thr: Axis %d (Inv: %s) | Yaw: Axis %d (Inv: %s) | Pitch: Axis %d (Inv: %s) | Roll: Axis %d (Inv: %s)"
+msgstr "Газ: Ось %d (Инв: %s) | Yaw: Ось %d (Инв: %s) | Pitch: Ось %d (Инв: %s) | Roll: Ось %d (Инв: %s)"
+
+msgid "Move both sticks to verify directions, then click \"Apply & Save\"."
+msgstr "Подёргайте оба стика и проверьте направления, затем нажмите «Применить и Сохранить»."
+
+msgid "Waiting for stick movement..."
+msgstr "Ожидание отклонения стика..."
+
+msgid "Axis %d was already assigned on a previous step!"
+msgstr "Ось %d уже задействована на предыдущем шаге!"
+
+msgid "Axis %d (delta: %+.2f) — Hold... %d%%"
+msgstr "Ось %d (дельта: %+.2f) — Удерживайте... %d%%"
+
+msgid "All 4 axes captured! Center your sticks and click \"Finish Range\"."
+msgstr "Все 4 оси замерены! Отпустите стики в центр и нажмите «Завершить замер»."
+
+msgid "Thr[%.2f..%.2f] Yaw[%.2f..%.2f] Pitch[%.2f..%.2f] Roll[%.2f..%.2f]"
+msgstr "Газ[%.2f..%.2f] Yaw[%.2f..%.2f] Pitch[%.2f..%.2f] Roll[%.2f..%.2f]"
+
+msgid "Reset drone (energy loss)"
+msgstr "Сбросить дрон (потеря энергии)"
+
+msgid "Main Menu"
+msgstr "В главное меню"
+
+msgid "Stick neutral captured (Mode %d)"
+msgstr "Нейтраль стиков зафиксирована (Mode %d)"
+
+msgid "Make sure sticks are centered, then click Start"
+msgstr "Убедитесь, что стики по центру, затем нажмите Начать"
+
+msgid "Step %d of 5: %s"
+msgstr "Шаг %d из 5: %s"
+
+msgid "Calibration complete!"
+msgstr "Калибровка завершена!"
+
+msgid "Thr: Axis %d (Inv: %s) | Yaw: Axis %d | Pitch: Axis %d | Roll: Axis %d"
+msgstr "Газ: Ось %d (Инв: %s) | Yaw: Ось %d | Pitch: Ось %d | Roll: Ось %d"
+
+msgid "Click \"Apply & Save\" to confirm"
+msgstr "Нажмите «Применить и Сохранить» для подтверждения"
+
+msgid "Joystick/radio not connected!"
+msgstr "Джойстик/пульт не подключён!"
+
+msgid "Axis %d is already assigned! Use another axis."
+msgstr "Ось %d уже назначена! Используйте другую ось."
+
+msgid "Detected Axis %d (delta: %+.2f) — Hold... %d%%"
+msgstr "Обнаружена Ось %d (дельта: %+.2f) — Удерживайте... %d%%"
+
+msgid "Throttle: Axis %d (Inv: %s)"
+msgstr "Газ: Ось %d (Инв: %s)"
+
+msgid "Yaw: Axis %d (Inv: %s)"
+msgstr "Рыскание: Ось %d (Инв: %s)"
+
+msgid "Pitch: Axis %d (Inv: %s)"
+msgstr "Тангаж: Ось %d (Инв: %s)"
+
+msgid "Roll: Axis %d (Inv: %s)"
+msgstr "Крен: Ось %d (Инв: %s)"
+
+msgid "Move both sticks around to their full limits..."
+msgstr "Покрутите оба стика по краям до упора..."
+
+msgid "Smooth"
+msgstr "Плавный"
+
+msgid "Fast"
+msgstr "Быстрый"
+
+msgid "Pro: Betaflight"
+msgstr "Профи: Betaflight"
+
+msgid "Pro: Actual"
+msgstr "Профи: Actual"
+
+msgid "Beginner (Simple Mode)"
+msgstr "Новичок (Простой режим)"
+
+msgid "Rate Setup Level"
+msgstr "Уровень настройки рейтов"
+
+msgid "BEGINNER"
+msgstr "ДЛЯ НОВИЧКОВ"
+
+msgid "PRO"
+msgstr "ДЛЯ ПРОФИ"
+
+msgid "\"Beginner\" — ready presets and 3 simple sliders (rotation speed, center softness, and throttle feel).\n\"Pro\" — exact Betaflight / Actual parameters, axis linking, throttle curve, and gyro response."
+msgstr "«Для новичков» — готовые пресеты и 3 понятных ползунка (скорость, мягкость в центре и газ).\n«Для профи» — точные параметры Betaflight / Actual, связка осей, кривая газа и отклик гироскопа."
+
+msgid "Start with simple sliders or open exact Betaflight / Actual curves."
+msgstr "Начните с простых ползунков или откройте точные кривые Betaflight / Actual."
+
+msgid "Response Curve (-100% .. +100%)"
+msgstr "График отклика (-100% .. +100%)"
+
+msgid "Shows angular speed (°/s) as the stick moves left/down (-100%) and right/up (+100%)."
+msgstr "Показывает угловую скорость (°/s) при отклонении стика влево/вниз (-100%) и вправо/вверх (+100%)."
+
+msgid "Quick Setup for Beginners"
+msgstr "Быстрая настройка для новичков"
+
+msgid "Flight style presets:"
+msgstr "Готовые стили полёта:"
+
+msgid "Calm drone for first flights and filming (low speed, soft center)."
+msgstr "Спокойный дрон для первых полётов и съёмки (низкая скорость, мягкий центр)."
+
+msgid "Balanced rates for practice and freestyle."
+msgstr "Сбалансированные рейты для тренировок и фристайла."
+
+msgid "Sharp acrobatic response and punchy throttle."
+msgstr "Резкий акробатический отклик и динамичный газ."
+
+msgid "Rotation Speed:"
+msgstr "Скорость вращения:"
+
+msgid "How fast the drone flips and rolls at full stick deflection (250–950 °/s)."
+msgstr "Определяет, как быстро дрон делает флипы и роллы при полном отклонении стика (250–950 °/с)."
+
+msgid "Center Softness:"
+msgstr "Мягкость в центре:"
+
+msgid "Makes the center stick calmer and more precise for holding lines and hitting gates."
+msgstr "Делает середину стика спокойнее и точнее для аккуратного удержания курса и захода в ворота."
+
+msgid "Throttle Feel:"
+msgstr "Ощущение газа:"
+
+msgid "Tunes the throttle midpoint: lower is calmer hover, higher is punchier lift."
+msgstr "Настраивает середину кривой газа: меньше — спокойнее висение, больше — резче подрыв вверх."
+
+msgid "Exact Rates (Betaflight / Actual)"
+msgstr "Точные рейты (Betaflight / Actual)"
+
+msgid "Formula:"
+msgstr "Формула:"
+
+msgid "Betaflight — classic formula (RC Rate, Super Rate, RC Expo).\nActual — modern Betaflight 4.3+ formula (Center °/s, Max °/s, Expo) where max rotation speed is set directly."
+msgstr "Betaflight — классическая формула (RC Rate, Super Rate, RC Expo).\nActual — современная формула Betaflight 4.3+ (Center °/s, Max °/s, Expo), где максимум вращения задаётся напрямую."
+
+msgid "Rate Formula"
+msgstr "Формула расчёта рейтов"
+
+msgid "Profile:"
+msgstr "Профиль:"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Save…"
+msgstr "Сохранить…"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Link Roll & Pitch (identical values)"
+msgstr "Связать Roll и Pitch (одинаковые параметры)"
+
+msgid "When enabled, changes to Roll are automatically copied to Pitch and vice versa."
+msgstr "Когда включено, изменение Крена (Roll) автоматически копируется на Тангаж (Pitch) и наоборот."
+
+msgid "Link Roll & Pitch"
+msgstr "Связь Roll и Pitch"
+
+msgid "Axis"
+msgstr "Ось"
+
+msgid "Max"
+msgstr "Макс."
+
+msgid "Gyro Response:"
+msgstr "Отклик гироскопа:"
+
+msgid "Gyro filter smoothing in the control loop.\nStandard (12 ms) — smooth flight.\nFast (3 ms) — minimal latency.\nDirect (0 ms) — instant unfiltered response."
+msgstr "Сглаживание гирофильтра в контуре управления.\nСтандарт (12 мс) — плавный полёт.\nБыстрый (3 мс) — минимальная задержка.\nПрямой (0 мс) — мгновенный отклик без фильтра."
+
+msgid "Gyro Response"
+msgstr "Отклик гироскопа"
+
+msgid "Throttle Curve"
+msgstr "Кривая газа (Throttle Curve)"
+
+msgid "Throttle Start:"
+msgstr "Старт газа (Start):"
+
+msgid "Starting throttle level at the bottom of the stick (0–50%)."
+msgstr "Начальный уровень газа в самом низу стика (0–50%)."
+
+msgid "Throttle End:"
+msgstr "Потолок газа (End):"
+
+msgid "Maximum throttle at the top of the stick (50–100%)."
+msgstr "Максимальный газ в верхнем положении стика (50–100%)."
+
+msgid "Hover Midpoint (Mid):"
+msgstr "Точка висения (Mid):"
+
+msgid "Throttle level at mid-stick (where the drone hovers)."
+msgstr "Уровень газа в середине хода стика (где дрон зависает)."
+
+msgid "Throttle Expo:"
+msgstr "Плавность газа (Expo):"
+
+msgid "Reduces throttle sensitivity around Mid for finer altitude control."
+msgstr "Уменьшает чувствительность газа вокруг точки Mid для точного контроля высоты."
+
+msgid "Idle Thrust:"
+msgstr "Холостой ход (Idle):"
+
+msgid "Minimum motor speed at zero throttle."
+msgstr "Минимальные обороты моторов при нулевом газе."
+
+msgid "SAVE RATE PROFILE"
+msgstr "СОХРАНЕНИЕ ПРОФИЛЯ РЕЙТОВ"
+
+msgid "Enter a name for the new profile:"
+msgstr "Введите имя нового профиля:"
+
+msgid "My Profile"
+msgstr "Мой профиль"
+
+msgid "SAVE"
+msgstr "СОХРАНИТЬ"
+
+msgid "Save measurement (click / Enter)"
+msgstr "Зафиксировать замер (клик / Enter)"
+
+msgid "Move your hand across the square from edge to edge, then click LMB or press Enter (Esc to cancel)."
+msgstr "Проведите рукой от края до края квадрата, затем нажмите ЛКМ или Enter (Esc — отмена)."
+
+msgid "Measure square with mouse"
+msgstr "Замерить квадрат мышью"
+
+msgid "Measurement cancelled."
+msgstr "Замер отменён."
+
+msgid "Movement too short (<40 px), please try again."
+msgstr "Слишком короткий ход (<40 px), попробуйте ещё раз."
+
+msgid "Measured: %d px (≈ %.1f cm at %d DPI)"
+msgstr "Замерено: %d px (≈ %.1f см при %d DPI)"
+
+msgid "Current travel: %d px (≈ %.1f cm) — click or Enter to save"
+msgstr "Текущий ход: %d px (≈ %.1f см) — клик или Enter для сохранения"
+
+msgid "ADVANCED MOUSE, ASDF & INVERSION SETTINGS"
+msgstr "ТОНКИЕ ПАРАМЕТРЫ МЫШИ, ASDF И ИНВЕРСИИ"
+
+msgid "BASIC KEYBOARD & MOUSE SETTINGS"
+msgstr "ОСНОВНЫЕ НАСТРОЙКИ КЛАВОМЫШИ"
+
+msgid "Scheme:"
+msgstr "Схема:"
+
+msgid "Square + ASDF + Scroll Wheel (Recommended)"
+msgstr "Квадрат + ASDF + Колёсико (Рекомендуется)"
+
+msgid "Virtual stick with auto-center"
+msgstr "Виртуальный стик с автовозвратом"
+
+msgid "FPS impulse (direct response)"
+msgstr "FPS-импульс (прямой отклик)"
+
+msgid "Reset"
+msgstr "Сброс"
+
+msgid "Reset keyboard & mouse settings to defaults"
+msgstr "Сбросить настройки клавомыши к стандартным"
+
+msgid "Keyboard/mouse settings and Space / ASDF keys reset to defaults."
+msgstr "Настройки клавомыши и клавиши Space / ASDF сброшены к стандартным."
+
+msgid "Square size (cm):"
+msgstr "Размер квадрата (см):"
+
+msgid "Sets mouse travel from center to the edge of the virtual square (Pitch and Roll). Fewer cm means sharper response."
+msgstr "Определяет ход мыши от центра до края виртуального квадрата (управление Pitch и Roll). Чем меньше сантиметров, тем резче отклик."
+
+msgid "Mouse Square"
+msgstr "Квадрат мыши"
+
+msgid "Calculated from cm & DPI"
+msgstr "Расчёт по см и DPI"
+
+msgid "Show mouse square & dot in HUD"
+msgstr "Показывать квадрат и точку мыши в HUD"
+
+msgid "FLIGHT KEYS (KEYBOARD & MOUSE)"
+msgstr "КЛАВИШИ ПОЛЁТА (КЛАВОМЫШЬ)"
+
+msgid "Click \"Assign\" to rebind a key (Esc to cancel)."
+msgstr "Нажмите «Назначить», чтобы переназначить клавишу (Esc — отмена)."
+
+msgid "Mouse & axis inversion:"
+msgstr "Мышь и инверсии осей:"
+
+msgid "Mouse DPI:"
+msgstr "DPI мыши:"
+
+msgid "Center deadzone:"
+msgstr "Мёртвая зона центра:"
+
+msgid "Auto-center (for preset 2):"
+msgstr "Автовозврат (для пресета 2):"
+
+msgid "Invert Pitch"
+msgstr "Инверт Pitch"
+
+msgid "Invert Roll"
+msgstr "Инверт Roll"
+
+msgid "Invert Yaw"
+msgstr "Инверт Yaw"
+
+msgid "Invert Throttle"
+msgstr "Инверт газа"
+
+msgid "ASDF Yaw & throttle wheel:"
+msgstr "ASDF Yaw и колёсико газа:"
+
+msgid "Strong Yaw (S / D):"
+msgstr "Сильный Yaw (S / D):"
+
+msgid "Weak Yaw (A / F):"
+msgstr "Слабый Yaw (A / F):"
+
+msgid "Yaw response / return:"
+msgstr "Отклик / возврат Yaw:"
+
+msgid "Scroll wheel steps (0–100%):"
+msgstr "Щелчков колёсика (0–100%):"
+
+msgid "Throttle smoothing (ms):"
+msgstr "Сглаживание тяги (мс):"
+
+msgid "Measured: %d px (≈ %.1f cm)"
+msgstr "Замер: %d px (≈ %.1f см)"
+
+msgid "Estimated by formula: ≈ %d px (%d DPI, %.1f cm)"
+msgstr "Расчёт по формуле: ≈ %d px (%d DPI, %.1f см)"
+
+msgid "Recenter mouse"
+msgstr "Центр мыши"
+
+msgid "Yaw left (strong)"
+msgstr "Yaw влево (сильный)"
+
+msgid "Yaw right (strong)"
+msgstr "Yaw вправо (сильный)"
+
+msgid "Yaw left (weak)"
+msgstr "Yaw влево (слабый)"
+
+msgid "Yaw right (weak)"
+msgstr "Yaw вправо (слабый)"
+
+msgid "Throttle up"
+msgstr "Газ вверх"
+
+msgid "Throttle down"
+msgstr "Газ вниз"
+
+msgid "Throttle cut (0%)"
+msgstr "Сброс газа в 0%"
+
+msgid "This key is already in use!"
+msgstr "Эта клавиша занята!"
+
+msgid "Throw ball"
+msgstr "Бросок мяча"
+
+msgid "Pass"
+msgstr "Пас"
+
+msgid "Request pass"
+msgstr "Запрос паса"
+
+msgid "This is a system key and cannot be rebound!"
+msgstr "Эта клавиша системная и запрещена для переназначения!"
+
+msgid "Assigned (%s), but conflicts with: %s"
+msgstr "Назначено (%s), но пересекается с: %s"
+
+msgid "Key %s assigned to \"%s\"."
+msgstr "Клавиша %s назначена на «%s»."
+
+msgid "Press a button or switch… (Esc to cancel)"
+msgstr "Нажмите кнопку или тумблер… (Esc — отмена)"
+
+msgid "Press a button or key… (Esc to cancel)"
+msgstr "Нажмите кнопку или клавишу… (Esc — отмена)"
+
+msgid "Press a key… (Esc)"
+msgstr "Нажмите клавишу… (Esc)"
+
+msgid "pass request"
+msgstr "запроса паса"
+
+msgid "pass slot %d"
+msgstr "слота паса %d"
+
+msgid "throw slot %d"
+msgstr "слота броска %d"
+
+msgid "Waiting for input for %s (Esc to cancel)..."
+msgstr "Ожидание ввода для %s (Esc для отмены)..."
+
+msgid "Press a new key for \"%s\" (Esc to cancel)..."
+msgstr "Нажмите новую клавишу для «%s» (Esc — отмена)..."
+
+msgid "No signal"
+msgstr "Нет сигнала"
+
+msgid "Invert throttle (multiply by -1)"
+msgstr "Инвертировать газ (умножить на -1)"
+
+msgid "Invert roll (multiply by -1)"
+msgstr "Инвертировать крен (умножить на -1)"
+
+msgid "Invert pitch (multiply by -1)"
+msgstr "Инвертировать тангаж (умножить на -1)"
+
+msgid "Invert yaw (multiply by -1)"
+msgstr "Инвертировать рыскание (умножить на -1)"
+
+msgid "Deadzone:"
+msgstr "Мёртвая зона:"
+
+msgid "Deadzone"
+msgstr "Мёртвая зона"
+
+msgid "Zone around stick center (or mouse square center) where small noise and jitter are ignored. Increase slightly if the drone drifts with sticks released."
+msgstr "Зона вокруг центра стика (или центра квадрата мыши), в которой мелкий шум и дрожание игнорируются. Если дрон самопроизвольно тянет при отпущенных стиках — немного увеличьте значение."
+
+msgid "Inv"
+msgstr "Инв"
+
+msgid "Mouse deadzone:"
+msgstr "Мёртвая зона мыши:"
+
+msgid "Gamepad"
+msgstr "Геймпад"
+
+msgid "Thr+"
+msgstr "Газ+"
+
+msgid "Thr-"
+msgstr "Газ-"
+
+msgid "idle"
+msgstr "покой"
+
+msgid "LEFT"
+msgstr "ЛЕВЫЙ"
+
+msgid "RIGHT"
+msgstr "ПРАВЫЙ"
+
+msgid "THR +"
+msgstr "ГАЗ +"
+
+msgid "THR -"
+msgstr "ГАЗ -"
+
+msgid "THR 0%"
+msgstr "ГАЗ 0%"
+
+msgid "CENTER MOUSE"
+msgstr "ЦЕНТР МЫШИ"

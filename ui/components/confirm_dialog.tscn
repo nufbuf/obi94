@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/components/confirm_dialog.gd" id="1_cd"]
+[ext_resource type="PackedScene" path="res://ui/components/menu_button.tscn" id="2_mb"]
+
+[node name="ConfirmDialog" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cd")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.65)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="WindowPanel" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(560, 0)
+layout_mode = 2
+theme_type_variation = &"PanelWindow"
+
+[node name="VBox" type="VBoxContainer" parent="Center/WindowPanel"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Header" type="HBoxContainer" parent="Center/WindowPanel/VBox"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="Center/WindowPanel/VBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"LabelSection"
+text = "CONFIRMATION"
+horizontal_alignment = 1
+
+[node name="CloseButton" type="Button" parent="Center/WindowPanel/VBox/Header"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_type_variation = &"ButtonIcon"
+text = "✕"
+
+[node name="BodyLabel" type="Label" parent="Center/WindowPanel/VBox"]
+layout_mode = 2
+text = "Are you sure?"
+autowrap_mode = 3
+
+[node name="Buttons" type="HBoxContainer" parent="Center/WindowPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="CancelButton" parent="Center/WindowPanel/VBox/Buttons" instance=ExtResource("2_mb")]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CANCEL"
+variant = 1
+
+[node name="ConfirmButton" parent="Center/WindowPanel/VBox/Buttons" instance=ExtResource("2_mb")]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"ButtonDanger"
+text = "CONFIRM"
+variant = 2

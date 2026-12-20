@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bgGradOrange" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#4A2306"/>
+      <stop offset="65%" stop-color="#181514"/>
+      <stop offset="100%" stop-color="#0E0F13"/>
+    </radialGradient>
+  </defs>
+  <!-- Основной круглый щит -->
+  <circle cx="64" cy="64" r="60" fill="url(#bgGradOrange)"/>
+  <circle cx="64" cy="64" r="57" fill="none" stroke="#FF8C1A" stroke-width="4.5"/>
+  <circle cx="64" cy="64" r="49" fill="none" stroke="#FFC46B" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="16 6"/>
+
+  <!-- Спортивные метки по сторонам света -->
+  <polygon points="64,6 68,14 60,14" fill="#FFC46B"/>
+  <polygon points="64,122 68,114 60,114" fill="#FFC46B"/>
+  <polygon points="6,64 14,60 14,68" fill="#FFC46B"/>
+  <polygon points="122,64 114,60 114,68" fill="#FFC46B"/>
+
+  <!-- Симметричная X-рама FPV-дрона -->
+  <g stroke-linecap="round">
+    <line x1="34" y1="34" x2="94" y2="94" stroke="#0B0C10" stroke-width="10"/>
+    <line x1="94" y1="34" x2="34" y2="94" stroke="#0B0C10" stroke-width="10"/>
+    <line x1="34" y1="34" x2="94" y2="94" stroke="#FF8C1A" stroke-width="4.5"/>
+    <line x1="94" y1="34" x2="34" y2="94" stroke="#FF8C1A" stroke-width="4.5"/>
+  </g>
+
+  <!-- Моторы / винты -->
+  <g>
+    <circle cx="34" cy="34" r="11.5" fill="#14151A" stroke="#FF8C1A" stroke-width="3"/>
+    <circle cx="34" cy="34" r="4.5" fill="#FFC46B"/>
+    <circle cx="94" cy="34" r="11.5" fill="#14151A" stroke="#FF8C1A" stroke-width="3"/>
+    <circle cx="94" cy="34" r="4.5" fill="#FFC46B"/>
+    <circle cx="34" cy="94" r="11.5" fill="#14151A" stroke="#FF8C1A" stroke-width="3"/>
+    <circle cx="34" cy="94" r="4.5" fill="#FFC46B"/>
+    <circle cx="94" cy="94" r="11.5" fill="#14151A" stroke="#FF8C1A" stroke-width="3"/>
+    <circle cx="94" cy="94" r="4.5" fill="#FFC46B"/>
+  </g>
+
+  <!-- Центральный спортивный восьмигранник и футбольный мяч -->
+  <polygon points="52,38 76,38 90,52 90,76 76,90 52,90 38,76 38,52" fill="#111217" stroke="#FFC46B" stroke-width="3"/>
+  <circle cx="64" cy="64" r="17" fill="#181A20" stroke="#FF8C1A" stroke-width="2.5"/>
+  <polygon points="64,53 74.5,60.6 70.5,73 57.5,73 53.5,60.6" fill="#F7F7F2"/>
+  <g stroke="#FF8C1A" stroke-width="2.2" stroke-linecap="round">
+    <line x1="64" y1="47" x2="64" y2="53"/>
+    <line x1="80" y1="59" x2="74.5" y2="60.6"/>
+    <line x1="74" y1="77.5" x2="70.5" y2="73"/>
+    <line x1="54" y1="77.5" x2="57.5" y2="73"/>
+    <line x1="48" y1="59" x2="53.5" y2="60.6"/>
+  </g>
+</svg>

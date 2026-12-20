@@ -1,0 +1,47 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+# Сборки и экспорт
+/build/
+/export/
+*.exe
+*.pck
+*.apk
+*.aab
+*.dmg
+# Архивы
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+# Временное и бэкапы
+*.tmp
+*.bak
+*.old
+*.log
+*~
+# Редакторы и ОС
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+# Секреты
+export_credentials.cfg
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+.env
+config.local.cfg
+# Служебные выгрузки кода
+/codebase_contexts/
+codebase_context*.txt
+# Временные файлы и кэш инструментов
+scratch/
+tools/__pycache__/
+.obi_cache/
+
+# Исходные AI-картинки для бренда (не нужны в публичном репо)
+/фотки/

@@ -1,0 +1,134 @@
+# ZONE-tests (tests/, 130 файлов)
+- `tests/bench_baseline.gd` — эталонный бенчмарк П0 для 4 сценариев (S1–S4: арена, плотная карта `Основная карта.obimap`, матч с 9 ботами, редактор; работает в `--headless` и с GPU, пишет в `user://bench_baseline_last.log`); `custom_map_io.gd`, `game_rules.gd`, `opt2_prof.gd`, `test_arena/map.tscn`, `custom_map_play.tscn`, `map_editor.tscn`
+- `tests/run_all.gd` — запускает все `test_*.gd` из `tests/` в headless-режиме; `tests/*.gd`
+- `tests/test_airlock_door.gd` — логику квадратных и круглых дверей-шлюзов; `custom_map_io.gd`, `airlock_door.gd`
+- `tests/test_arena_obstacles.gd` — шейдеры арены и наличие узла `Obstacles` на карте; `game_rules.gd`, `MAP_PATH`, шейдеры
+- `tests/test_arming.gd` — армирование пульта и клавиатуры; `input_router.gd`, `game_rules.gd`, `MAP_PATH`
+- `tests/test_author_crypto.gd` — криптоподпись автора и верификацию контейнера; `author_crypto.gd`, `obi_container.gd`
+- `tests/test_bot_brain_advanced.gd` — уровни сложности, `door_sense`, `panic_time` и границы; `bot_brain.gd`
+- `tests/test_bots_simulation_5v5.gd` — заглушка `[ОТЛОЖЕНО]` симуляции 5v5 с ботами; нет зависимостей
+- `tests/test_bounds_zone_math.gd` — формат 3D-зоны `bounds` (обратная совместимость, авто-миграция `duel_zone_box` в `shrink_r0`/`shrink_r_min`/`pos`), точную 3D-математику 3 форм (box/sphere/cylinder), глобальную активную зону и построение плазмы/физики/превью-каркаса/оболочки в `map.gd` (включая отсутствие второй зоны в игре при `duel shrink`); `custom_map_io.gd`, `maps/test_arena/map.gd`
+- `tests/test_calibration_wizard_stability.gd` — стабильность мастера калибровки пульта; `input_router.gd`, `calibration_wizard.gd`
+- `tests/test_controller_and_spawn.gd` — опрос контроллера и ориентацию спавна синей комнаты; `game_rules.gd`, `MAP_PATH`
+- `tests/test_controller_panel.gd` — панель пульта, пресеты рейтов, газ и solo-таймер; `controller_panel.gd`, `rate_profile.gd`
+- `tests/test_controls_cleanup.gd` — очистку и переработку управления (ТЗ v0.7); `game_rules.gd`, `MAP_PATH`
+- `tests/test_damage_screen_effects.gd` — шейдер экранных эффектов урона и тряску камеры; `damage_screen_fx.gdshader`, `MAP_PATH`
+- `tests/test_deep_phantom.gd` — инспекцию фантомного объекта в `phantom_test.obimap`; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_demo_chat.gd` — запись и чтение сообщений чата в демках; `demo_format.gd`, `demo_recorder.gd`, `demo_hud.gd`
+- `tests/test_demo_system.gd` — квантование кватернионов, стиков, формат демок, коды карт/авторов и автодополнение метаданных; `demo_format.gd`, `custom_map_io.gd`, `author_crypto.gd`
+- `tests/test_demos_screen_confirm.gd` — подтверждение удаления демки на экране демок; `demos_screen.gd`
+- `tests/test_drone_control_profile.gd` — профиль управления и фактор сложности от энергии; `drone_flight_stats.gd`, `drone_control_profile.gd`
+- `tests/test_drone_damage.gd` — HP дрона, урон, смерть и респавн; `game_rules.gd`, `MAP_PATH`
+- `tests/test_drone_dummy.gd` — спавн манекена дрона и его коллайдеры в редакторе; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_drone_features.gd` — плоскую коллизию дрона (`ConvexPolygonShape3D`, 48 вершин), след и выбор команды; `game_rules.gd`, `MAP_PATH`
+- `tests/test_drone_model_builder.gd` — масштабы, цвета, эмблемы и сборку модели дрона; `drone_model_builder.gd`
+- `tests/test_duel_slowdown.gd` — усталость, отдых, замедление добычи и `Bounty` в дуэли (клампинг, `step_duel_fatigue`, гистерезис скорости, 3с задержка, восстановление 5%/с до 0%, запрет отдыха вне зоны, независимость `Bounty` от отдыха, обнуление `Bounty` при смерти охотника до 15с и после 15с + повторный набор с 0 + регрессия мёртвого нового охотника при смене ролей, комбинированная физика FlightModel на 0/25/50/60%, пауза при смерти охотника, сброс при смерти добычи и смене ролей, отключение при 0%, сетевая синхронизация хост→клиент `rpc_sync_duel_fatigue_state` / `rpc_sync_duel_bounty_state` и множители бота); `game_rules.gd`, `flight_model.gd`, `team_score_manager.gd`, `network_manager.gd`, `drone_state_sync.gd`
+- `tests/test_editor_scripts_compile.gd` — загрузку и компиляцию всех скриптов редактора карт; `scripts/maps/editor/*.gd`, `map_editor.gd`
+- `tests/test_find_phantom.gd` — поиск лишних `MeshInstance` и дочерних узлов редактора; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_flat_drone_collision.gd` — плоскую коллизию `0.32×0.064 м`, пролёт в щели `0.16 м` горизонтально/боком и блокировку поперёк, вращение внутри щели без застревания/урона, наклон с пола, сеть `DroneStateSync` и производительность `< 0.05 мс/тик`; `game_rules.gd`, `drone_collision_hull.gd`, `drone_model_builder.gd`, `damage_model.gd`, `drone_state_sync.gd`
+- `tests/test_flight_model.gd` — Betaflight-физику, кривую газа, лаг моторов и drag; `flight_model.gd`, `damage_model.gd`, `game_rules.gd`
+- `tests/test_flight_sound.gd` — синтез звука полёта и панель его настроек; `settings_service.gd`, `drone_sound.gd`, `flight_sound_settings_panel.gd`
+- `tests/test_flight_time_benchmark.gd` — бенчмарк времени полёта дрона по ТЗ; `flight_model.gd`, `game_rules.gd`
+- `tests/test_football_mechanics.gd` — футбольные механики, состояние игрока и мяч; `game_rules.gd`, `player_state.gd`, `ball_controller.gd`
+- `tests/test_fpv_sound_and_mechanics_v11.gd` — константы, звук, взрыв мяча и настройки v0.11; `game_rules.gd`
+- `tests/test_game_log.gd` — запись логов, фоновый flush, blackbox, ротация, дедупликация и экспорт для ИИ; `scripts/autoload/game_log.gd`
+- `tests/test_gate_markers.gd` — позиции маркеров ворот на карте; `game_rules.gd`, `base_waypoint_markers.gd`, `MAP_PATH`
+- `tests/test_geprc_mark5_physics.gd` — проверку физики под реальный дрон GEPRC MARK5 6S; `flight_model.gd`, `game_rules.gd`
+- `tests/test_goal_pocket.gd` — симметрию и размеры карманов ворот в коде; `game_rules.gd`, `drone.gd`, `ball_controller.gd`
+- `tests/test_goal_sequence_solo.gd` — последовательность гола в одиночной игре (ТЗ v12); `game_rules.gd`, `ball_controller.gd`, `MAP_PATH`
+- `tests/test_heaviness_visuals.gd` — шейдер и оверлей визуального перегруза; `game_rules.gd`, `heaviness_overlay.gdshader`, `MAP_PATH`
+- `tests/test_hole_stretched_object.gd` — сквозные отверстия на сильно растянутых объектах (`disc` 80×2.6×18 м с 20 отверстиями, `stick` до 470 м, `block` 50×50×1 м, шаблон `inst` с масштабом на `MeshInstance3D`), живой/замороженный `_obj_world_aabb_by_idx` и `backface_collision` в `_opt_shape_for`; `custom_map_io.gd`, `editor_sel.gd`, `editor_xf.gd`, `part_lib.gd`
+- `tests/test_impact_damage.gd` — расчёт урона от скорости столкновения; `game_rules.gd`
+- `tests/test_input_router.gd` — маршрутизацию ввода и выбор контроллера; `input_router.gd`
+- `tests/test_inspect_all_maps.gd` — диагностический дамп объектов всех карт `custom_maps/`; `custom_map_io.gd`
+- `tests/test_inspect_build_object.gd` — инспекцию запечённого объекта №100 карты `тест столбов.obimap`; `custom_map_io.gd`, `pixel_painter.gd`
+- `tests/test_inspect_editor_load.gd` — загрузку `тест столбов.obimap` в редактор и узлы; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_inspect_main_map.gd` — диагностический дамп объектов карты; `custom_map_io.gd`
+- `tests/test_inspect_map.gd` — инспекцию объектов и покраски карты; `custom_map_io.gd`
+- `tests/test_inspect_new_maps.gd` — диагностический дамп новых карт и параметров покраски; `custom_map_io.gd`
+- `tests/test_inspect_o0_phantom.gd` — инспекцию первого объекта `phantom_test.obimap`; `custom_map_io.gd`
+- `tests/test_inspect_recent_maps.gd` — инспекцию последних карт, деталей и покраски; `custom_map_io.gd`
+- `tests/test_inspect_repro.gd` — инспекцию объектов карты `phantom_repro.obimap`; `custom_map_io.gd`
+- `tests/test_inspect_stolby.gd` — подсчёт и вывод объектов `тест столбов.obimap`; `custom_map_io.gd`
+- `tests/test_inspect_templates.gd` — инспекцию шаблонов из `res://templates/`; `custom_map_io.gd`
+- `tests/test_kill_feed.gd` — события убийств/смертей, лимит и флаг локального игрока; `kill_feed.gd`
+- `tests/test_main_menu_flow.gd` — структуру главного меню и сетевого диалога; `main_menu.gd`
+- `tests/test_map_protection.gd` — опциональную криптозащиту пользовательских карт; `custom_map_io.gd`, `author_crypto.gd`
+- `tests/test_map_solo_play.gd` — играбельность `test_arena` в одиночном режиме; `game_rules.gd`, `MAP_PATH`
+- `tests/test_match_end_and_reconnect.gd` — заглушка `[ОТЛОЖЕНО]` конца матча, овертайма и реконнекта; нет зависимостей
+- `tests/test_match_flow_phases.gd` — жизненный цикл и фазы сетевого матча (ТЗ v12); `game_rules.gd`, `network_manager.gd`, `player_info.gd`, `match_manager.gd`
+- `tests/test_match_manager.gd` — фазы матча, таймеры, голы и Golden Goal; `game_rules.gd`, `match_manager.gd`
+- `tests/test_multiplayer_5v5.gd` — лобби 5v5, автобаланс и переполнение команд; `network_manager.gd`, `player_info.gd`, `game_rules.gd`
+- `tests/test_no_invalid_tween_calls.gd` — скан всех скриптов на отсутствие вызова `tween_delay`; `res://`
+- `tests/test_o100_breakdown.gd` — разбор меша и AABB объекта №100; `custom_map_io.gd`, `pixel_painter.gd`
+- `tests/test_obj_100_details.gd` — вывод ключей и полей объекта №100 `тест столбов.obimap`; `custom_map_io.gd`
+- `tests/test_oneway_door.gd` — механику односторонних фиолетовых дверей; `custom_map_io.gd`, `oneway_door.gd`
+- `tests/test_overlay_and_freeze_fixes.gd` — быстрое дублирование, заморозку, кэш мешей и развёртку постера; `editor_sel.gd`, `custom_map_io.gd`
+- `tests/test_overlay_projection.gd` — проекционное наложение и обёртывание фото (PROJECTION/WRAP), мипы, отступы атласа, окклюзию, плавные нормали, вырезание/отверстия и эластичную деформацию покраски; `pixel_painter.gd`, `pixel_mesh_unwrap.gd`, `custom_map_io.gd`, `editor_sel.gd`, `cage_deform.gd`, `sculpt_mesh.gd`
+- `tests/test_overlay_wrap_5shapes.gd` — наложение картинок (WRAP) на 5 базовых фигур (куб, колонна, шар, конус, тонкая стена); `pixel_painter.gd`
+- `tests/test_own_goal_ignored.gd` — игнорирование автогола (ТЗ v0.7); `game_rules.gd`, `ball_controller.gd`, `MAP_PATH`
+- `tests/test_paint_shop_stage1.gd` — фундамент «Цеха покраски» (Этап 1): умный авто-холст 256/512/1024, WebP lossy/lossless с мипмапами, совместимость `paint_png`, единый шейдер `object_paint_layered.gdshader`, смена основы под краской, `MultiMesh`-батчинг 50× `inst`/`baked`, iGPU `use_anti_pattern`, `calc_media_budget` и ужатие фото ≤ 512px WebP; `custom_map_io.gd`, `texture_lib.gd`, `part_lib.gd`, `arena_themes.gd`, `pixel_mesh_unwrap.gd`, `settings_service.gd`, `object_paint_layered.gdshader`
+- `tests/test_paint_shop_stage2.gd` — инструменты свободного рисования и Неон-краска «Цеха покраски» (Этап 2): Маркер, Спрей, Заливка (Flood Fill) и Градиент, Фигуры (Линия с 15°/45°, Прямоугольник, Круг) с превью/отменой, Ластик (краска + неон), переключатель «Гладкий / Пиксель-арт», Симметрия X/Y/Z, Неон-маска ¼ R8 (`paint_glow_webp`), кэш, бюджет, roundtrip `.obimap`, память объекта между заходами (`_session_history` + `clear_session_history()`); `pixel_painter.gd`, `pixel_brush_engine.gd`, `pixel_brush_math.gd`, `custom_map_io.gd`, `object_paint_layered.gdshader`
+- `tests/test_paint_shop_stage3.gd` — система наклеек на базе `Decal` и стартовый пак «FPV-арена» (Этап 3): 15 стикеров пака `DecalPackLib` (0 Б в `.obimap`), общая библиотека стикеров `TextureLib` + `user://stickers`, защита FPS на iGPU (лимит `<= 64`, `distance_fade`, глубина, `cull_mask`), изоляция визуальных слоёв дронов (`layers = 4`), «Вживить в стену» (`albedo_mix` + прозрачность), неон и отражение наклеек, `.obimap` roundtrip, бюджет и `MultiMesh`-батчинг стен, интеграция `PixelPainter` (3D-рамка, дубликат, «Впечь в краску» с переносом неона и Undo, сигнал `decals_applied`); `decal_pack_lib.gd`, `custom_map_io.gd`, `texture_lib.gd`, `pixel_painter.gd`, `pixel_painter_ui.gd`, `drone_model_builder.gd`, `drone_mesh_model.gd`
+- `tests/test_paint_shop_stage4.gd` — продакшн-редизайн «Цеха покраски» в стиле Acid Volt и финальная проверка (Этап 4): адаптация компоновки 1366×768 и 1920×1080, отсутствие устаревшей галочки «Сетка на объекте» при сохранении совместимости `keep_grid`, кнопка «Разметка», индикатор «Вес арены», шаги Undo/Redo, пресеты света, защита фокуса, HEX/недавние цвета, вкладка «Основа» с сохранностью краски и сигналом `base_materials_applied`, мульти-покраска и регрессия старых карт (`paint_png` + iGPU 1-pass профиль); `pixel_painter.gd`, `pixel_painter_ui.gd`, `custom_map_io.gd`, `texture_lib.gd`, `object_paint_layered.gdshader`
+- `tests/test_paint_shop_stage5.gd` — исправление рендера покраски и угол поворота текстуры «Основы» (Этап 5): гладкие нормали `SphereMesh` и `column` (`unwrap_mesh_charts`, `create_unwrapped_complex_mesh`, `can_reuse_uv`), `dilate_uv_padding` и `bleed_transparent_rgb`, параметры `paint_roughness`/`base_specular`/`paint_specular`, полный цикл `tex_rot` 0°–360° (шейдеры, `TextureLib`, `MultiMesh`, `.obimap` roundtrip, `bp_pack`, `PixelPainter`); `pixel_mesh_unwrap.gd`, `pixel_painter.gd`, `custom_map_io.gd`, `texture_lib.gd`, `object_paint_layered.gdshader`, `object_seamless_tex.gdshader`
+- `tests/test_part_protection.gd` — криптозащиту деталей и паков редактора; `part_lib.gd`, `part_store.gd`, `author_crypto.gd`, `obi_container.gd`
+- `tests/test_pattern_door.gd` — механику паттерновых дверей, рамок и линий пути; `custom_map_io.gd`, `pattern_gate.gd`, `pattern_frame.gd`, `smart_path_line.gd`
+- `tests/test_pattern_multi_gate.gd` — скрытие рамок других паттерновых дверей; `custom_map_io.gd`, `pattern_gate.gd`, `pattern_frame.gd`
+- `tests/test_pause_menu.gd` — структуру, открытие/закрытие PauseMenu и SoloSetupScreen; `pause_menu.gd`
+- `tests/test_pedestal_visuals.gd` — визуалы пьедестала и маску света (ТЗ v0.7); `game_rules.gd`, `MAP_PATH`
+- `tests/test_phantom_shot.gd` — рендер скриншота и рейкаст фантомного объекта в редакторе; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_pillar_unit.gd` — AABB базового и масштабированного меша столба; `custom_map_io.gd`
+- `tests/test_pixel_fixed_size.gd` — фиксированный размер пикселя и мозаичный тайлинг покраски; `game_rules.gd`, `pixel_painter.gd`, `pixel_mesh_unwrap.gd`
+- `tests/test_player_stats_calculator.gd` — расчёт 6-угольников, трендов, карт и архетипа игрока; `player_stats_store.gd`, `player_stats_calculator.gd`
+- `tests/test_player_stats_store.gd` — хранение статистики: подпись, `.bak` и бакеты; `player_stats_store.gd`, `author_crypto.gd`
+- `tests/test_post_goal_flow.gd` — поток и тайминги после гола (ТЗ v0.7); `game_rules.gd`, `ball_controller.gd`, `match_manager.gd`, `MAP_PATH`
+- `tests/test_proxy_ball_authority.gd` — мяч у гостя: смерть, горячий мяч, перехват (ТЗ v12); `game_rules.gd`, `ball_controller.gd`, `remote_drone_proxy.gd`
+- `tests/test_rate_math.gd` — математику Betaflight-рейтов; `settings_service.gd`
+- `tests/test_reproduce_exact_bug.gd` — воспроизведение сжатия и масштаба объекта в редакторе; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_reproduce_phantom.gd` — проверку дочерних узлов редактора при чистом старте; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_run_editor_phantom.gd` — вывод иерархии узлов в редакторе карт; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_run_phantom_editor.gd` — загрузку `phantom_test.obimap` в редактор и инспекцию узлов; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_run_repro.gd` — инспекцию `MeshInstance` и `StaticBody3D` около проблемной точки; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_run_stolby_editor.gd` — загрузку `тест столбов.obimap` и статистику замороженных узлов; `custom_map_io.gd`, `map_editor.tscn`
+- `tests/test_search_all_maps.gd` — поиск параметров объектов по всем `custom_maps/`; `custom_map_io.gd`
+- `tests/test_settings_migration.gd` — версионирование и миграцию `settings.cfg` (`v0 -> v1`, запись `schema_version = 1`, безопасная загрузка версии `999` без перезаписи); `settings_service.gd`
+- `tests/test_signal_door.gd` — механику сигнальных дверей и рамок; `custom_map_io.gd`, `signal_gate.gd`, `signal_frame.gd`
+- `tests/test_stage1_floor_overhaul.gd` — оптимизацию пола плоского мира, шейдер `floor_stochastic.gdshader`, анизотропную фильтрацию, загрузку картинок пола и возврат стандартного пола (Этап 1); `map.gd`, `arena_themes.gd`, `arena_texture_gen.gd`, `floor_stochastic.gdshader`, `flat_world_ground.gdshader`, `arena_grid.gdshader`
+- `tests/test_stage1_serious_mode.gd` — режим «Обычная / Серьёзная игра» (Этап 1): хелперы `mode_key`, блокировка ботов, техпобеда, раздельная статистика с совместимостью `mp`, правила лива и защиты клиентов при выходе хоста; `network_manager.gd`, `stats_service.gd`, `player_stats_store.gd`, `player_stats_calculator.gd`, `game_rules.gd`, `player_info.gd`
+- `tests/test_stage2_room_browser.gd` — экономный авто-опрос списка комнат (Этап 2): активность вкладки/фокуса окна, адаптивный интервал 4–12 с, `rooms_unchanged` и совместимость со старым воркером, UI-fingerprint без мерцания и cooldown 1.5 с; `online_dispatcher_client.gd`, `net_connect_dialog.gd`
+- `tests/test_stage2_selection_overhaul.gd` — плазменный шейдер выделения в стиле зоны с `MODEL_NORMAL_MATRIX`, `_mark_sel` на всех типах и глубинах узлов, настройки цвета/масштаба выделения, куба 2+ объектов (`_sel_zone`) и рамки `H` (`_bs_mesh`), компактный `ColorPicker`, сохранение/загрузку настроек и кнопки сброса в `map_editor.tscn` (Этап 2); `editor_base.gd`, `editor_sel.gd`, `editor_ui_misc.gd`, `editor_xf.gd`, `editor_ui_build.gd`, `map_editor.gd`
+- `tests/test_stage3_open_env.gd` — окружение плоского мира (Этап 3): схема `open_env` и round-trip в `.obimap`, палитры времени суток (совместимость 38° со стандартом), кэшированная 256×256 RGBA текстура шума облаков/гор, шейдер `flat_world_sky.gdshader`, live-обновление `TestArena`, сумерки, ночной режим, `fast_sky` и хелперы редактора; `custom_map_io.gd`, `maps/test_arena/map.gd`, `shaders/flat_world_sky.gdshader`, `editor_base.gd`, `editor_ui_misc.gd`, `editor_ui_build.gd`
+- `tests/test_stage3_ping.gd` — замер RTT пинга с EMA-сглаживанием (Этап 3), `rpc_sync_pings`, точечное обновление меток пинга в `lobby_screen.gd` (Футбол и Дуэль) и колонка `ПИНГ` с live-обновлением в `net_scoreboard.gd`; `network_manager.gd`, `lobby_screen.gd`, `net_scoreboard.gd`, `player_info.gd`, `game_rules.gd`
+- `tests/test_stage4_avatars.gd` — система аватарок игроков (Этап 4): валидация и обрезка в `AvatarService`, сетевой лимит 16 КБ и кэш по хэшу, сохранение настроек в `SettingsService`, обмен в `NetworkManager`, отображение в `AvatarSettingsPanel`/`LobbyScreen`/`NetScoreboard`/`PlayerCardScreen`, 3D-спрайты над дронами в `RemoteDroneProxy`; `avatar_service.gd`, `settings_service.gd`, `network_manager.gd`, `player_info.gd`, `avatar_settings_panel.gd`, `lobby_screen.gd`, `net_scoreboard.gd`, `player_card_screen.gd`, `remote_drone_proxy.gd`
+- `tests/test_stage4_ruler_and_bounds.gd` — инструмент «Линейка» (`TOOL.RULER`: отрезки, ориентированные габариты объектов, привязка к углам/центрам, очистка 3D-узлов) и тумблер скрытия контура плазменной границы в редакторе с сохранением преференса и видимости границы в игре (Этап 4); `map_editor.gd`, `editor_base.gd`, `editor_ui_misc.gd`, `editor_giz.gd`, `editor_ui_build.gd`, `tool_icon.gd`, `maps/test_arena/map.gd`
+- `tests/test_stage4_zone_gameplay.gd` — поведение 3D-зоны в игре (Этап 4): барьер плазмы и мяч/спасение в Футболе, дуэль «Стена-зона» в обычном и бесконечном времени, «Классический сужающийся шар» и ИИ бота; `game_rules.gd`, `custom_map_io.gd`, `map.gd`, `ball_controller.gd`, `ball_rescue_system.gd`, `team_score_manager.gd`, `bot_brain.gd`
+- `tests/test_stage5_avatar_crop.gd` — интерактивное кадрирование аватарок (Этап 5): математика `compute_crop_rect` и `clamp_crop_center_uv`, вырезка выбранной/зумленной области и защита границ в `AvatarService`, пан/зум/сброс/отмена/применение в `AvatarCropDialog` и интеграция с `AvatarSettingsPanel`; `avatar_service.gd`, `avatar_crop_dialog.gd`, `avatar_settings_panel.gd`, `settings_service.gd`
+- `tests/test_stage5_simple_flight_hud.gd` — упрощённый HUD полёта (Этап 5): скрытие матчевых элементов в футболе и дуэли, сохранение прицела/спидометра/стиков и плашки выхода, динамическое переключение, проброс через `TestArena` и стандартный HUD в обычных матчах; `drone.gd`, `drone_hud_debug.gd`, `maps/test_arena/map.gd`, `custom_map_io.gd`, `main_menu.gd`
+- `tests/test_stage6_network_ui_redesign.gd` — редизайн сетевого интерфейса (Этап 6): композиция/вкладки/карточки/фильтрация/отклик копирования IP/Radmin-инструкция в `NetConnectDialog`, Футбол/Дуэль/хост/клиент/код-IP/in-place пинг и аватарки/чат в `LobbyScreen` и проверка отсутствия скруглённых `StyleBoxFlat`; `net_connect_dialog.gd`, `lobby_screen.gd`, `network_manager.gd`, `player_info.gd`, `game_rules.gd`, `avatar_service.gd`
+- `tests/test_stage6_textures.gd` — механика текстур (Этап 6): `ObiContainer` `tex` + подписи `AuthorCrypto`, `TextureLib` (ресайз, `make_image_seamless`, коды, кэш, варианты шейдера, `use_anti_pattern`, `prune_unused`), `TextureStore` (`.obitex`), единые паки `.obipack` в `PartStore` (legacy/combo/tex-only + `install_card_all`), `.obimap` дедупликация/JSON roundtrip/батчинг `MultiMeshInstance3D` (в т.ч. раздельно по `tex_random`), `TextureSpherePreview` (генерация и дисковый кэш), `ArenaThemes.load_library_floor_material` и `set_floor_anti_pattern`, `CustomMapIO.is_obj_painted` и `tex_override_paint` на раскрашенных `block`/`baked`/`inst`; `obi_container.gd`, `texture_lib.gd`, `texture_store.gd`, `texture_sphere_preview.gd`, `part_store.gd`, `custom_map_io.gd`, `arena_themes.gd`
+- `tests/test_stage7_pixel_painter_perf.gd` — Мастерская покраски: GPU-превью и производительность (Этап 7): компиляция 6 модулей `painter/` и `pixel_overlay_preview.gdshader`, баг-регрессия `grid_mat.shader` на всех таргетах `setup_multi`, цикл GPU-превью + `PROJECTION`/`WRAP` без изменения CPU `Image`, запекание + Undo/Redo, `PixelOverlayGizmo` (привязка 15°, `hit_test`, «Вписать по грани», сброс), батчинг кисти `tex_dirty`/`flush_dirty_textures`, `pick_uv_fast` O(1) и Copy-on-Write Undo/Redo; `pixel_painter.gd`, `scripts/maps/painter/*`, `shaders/pixel_overlay_preview.gdshader`
+- `tests/test_stats_service.gd` — автолоад статистики: стики, матч и запись; `stats_service.gd`, `demo_format.gd`
+- `tests/test_stolby_first_objs.gd` — вывод первых 20 объектов `тест столбов.obimap`; `custom_map_io.gd`
+- `tests/test_system_panel.gd` — системную панель по клавише H (ТЗ v0.7); `game_rules.gd`, `MAP_PATH`
+- `tests/test_task_6_fov.gd` — слайдер FOV, клампинг и синхронизацию камеры дрона; `settings_service.gd`, `player_drone.tscn`, `pause_menu.gd`
+- `tests/test_team_outline.gd` — шейдер и применение командного контура на дрон; `team_outline.gdshader`, `drone_model_builder.gd`
+- `tests/test_teammate_nametags.gd` — масштаб шрифта и xray-поведение никнеймов тиммейтов; `remote_drone_proxy.gd`
+- `tests/test_template_and_multi_paint.gd` — шаблоны с текстурами и мульти-покраску; `custom_map_io.gd`, `pixel_painter.gd`, `pixel_mesh_unwrap.gd`
+- `tests/test_test_arena_contract.gd` — контракт маркеров и геометрии `test_arena`; `map_def.gd`, `game_rules.gd`, `test_arena/map.tscn`
+- `tests/test_throttle_half_range_guard.gd` — защиту от авто-включения и диалог подтверждения `throttle_half_range` на не-Linux ОС; `calibration_wizard.gd`, `controller_panel.gd`, `settings_service.gd`
+- `tests/test_throw_binding.gd` — биндинги клавиш/мыши для броска мяча; `settings_service.gd`
+- `tests/test_timer_and_proxy_sync.gd` — синхронизацию таймера и прокси удалённых дронов; `remote_drone_proxy.gd`, `drone_mesh_model.gd`, `network_manager.gd`, `team_score_manager.gd`
+- `tests/test_trust_store.gd` — базу доверия авторам при первом контакте; `trust_store.gd`, `author_crypto.gd`
+- `tests/test_tz_new_features.gd` — владение мячом у ботов, 5v5 и перерыв; `game_rules.gd`, `team_score_manager.gd`
+- `tests/test_tz_v08_features.gd` — комплексный тест ТЗ v0.8 (геометрия, HUD, лобби, прокси); `game_rules.gd`, `remote_drone_proxy.gd`, `drone_trail.gd`, `network_manager.gd`, `ball_controller.gd`
+- `tests/test_tz_v09_features.gd` — комплексный тест ТЗ v0.9 (режимы таймера, ассисты, прокси, мяч); `game_rules.gd`, `player_info.gd`, `remote_drone_proxy.gd`, `drone_model_builder.gd`, `network_manager.gd`, `ball_controller.gd`
+- `tests/test_tz_v10_features.gd` — комплексный тест ТЗ v0.10 (кулдауны паса/броска/перехвата, гости); `game_rules.gd`, `player_state.gd`, `ball_controller.gd`, `network_manager.gd`, `pause_menu.gd`
+- `tests/test_tz_v11_features.gd` — комплексный тест ТЗ v0.11; `player_info.gd`
+- `tests/test_tz_v3_features.gd` — заглушка `[ОТЛОЖЕНО]` старых задач ТЗ v3; нет зависимостей
+- `tests/test_waypoint_edge.gd` — видимость и таргетинг маркера `pattern_cp`; `base_waypoint_markers.gd`
+- `tests/test_wizard_yaw_inversion.gd` — инверсию рыскания в мастере калибровки; `input_router.gd`, `calibration_wizard.gd`
+- `tests/test_workshop_preview.gd` — кастомное превью, единый ключ `content_sha`, кэш 5 ракурсов, подхват старого кэша, ленивая подгрузка на плитках, режим `preview_only` / `build_all_preview_async` и быстрый парсер JSON-шапки; `workshop_screen.gd`, `preview_trash_helper.gd`, `custom_map_io.gd`
+
+## Неясное
+- Ряд диагностических скриптов (`test_inspect_*`, `test_reproduce_*`, `test_run_*`, `test_deep_phantom.gd`, `test_find_phantom.gd`, `test_o100_breakdown.gd`, `test_obj_100_details.gd`, `test_phantom_shot.gd`, `test_search_all_maps.gd`, `test_stolby_first_objs.gd`) не содержат `assert` и являются одноразовыми отладочными скриптами для редактора/карт (`tests/run_all.gd` запускает все файлы `test_*.gd` без фильтрации).

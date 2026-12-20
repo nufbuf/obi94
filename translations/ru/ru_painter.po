@@ -1,0 +1,1353 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: obi94\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "\nFPV-Arena starter pack (0 B in map)"
+msgstr "\nСтартовый пак «FPV-арена» (0 Б в карте)"
+
+msgid "\nReused without duplicating VRAM"
+msgstr "\nПереиспользуется без дублирования VRAM"
+
+msgid " [Neon]"
+msgstr " [Неон]"
+
+msgid "%.2f× (%.2f×%.2f m)"
+msgstr "%.2f× (%.2f×%.2f м)"
+
+msgid "%dx%d • Code: %s"
+msgstr "%dx%d • Код: %s"
+
+msgid "%s\nCode: %s"
+msgstr "%s\nКод: %s"
+
+msgid "%s (%.1f×%.1f m)%s"
+msgstr "%s (%.1f×%.1f м)%s"
+
+msgid "%s (%dx%d) • 1 px = %.1f cm"
+msgstr "%s (%dx%d) • 1 px = %.1f см"
+
+msgid "%s — author: %s | %s"
+msgstr "%s — автор: %s | %s"
+
+msgid "*.* ; All files (*.*)"
+msgstr "*.* ; Все файлы (*.*)"
+
+msgid "+ Import"
+msgstr "+ Импорт"
+
+msgid "+ Load photo / PNG from PC"
+msgstr "+ Загрузить фото / PNG с ПК"
+
+msgid "0 B (FPV pack)"
+msgstr "0 Б (пак FPV)"
+
+msgid "2nd color"
+msgstr "2-й цвет"
+
+msgid "Add English or Russian text directly on the object (key T)"
+msgstr "Добавить надпись на русском или английском прямо на объект (клавиша T)"
+
+msgid "Add neon glow when baking the stamp into paint"
+msgstr "Добавить неоновое свечение при впекании штампа в краску"
+
+msgid "Add this image to the \"My Stickers\" library"
+msgstr "Добавить это изображение в библиотеку «Мои стикеры»"
+
+msgid "Advanced (Symmetry, Pattern, Edge)"
+msgstr "Дополнительно (Симметрия, Фактура, Край)"
+
+msgid "Airlock (circle)"
+msgstr "Шлюз (круг)"
+
+msgid "Airlock (square)"
+msgstr "Шлюз (квадрат)"
+
+msgid "Apply photo"
+msgstr "Наложить фото"
+
+msgid "Arctic Ice"
+msgstr "Арктический Лёд"
+
+msgid "Arctic research base 4v4: team platforms, central ice ring on A-frames, 4 modules, and arched flanks."
+msgstr "Арктическая исследовательская база 4v4: командные платформы, центральное ледяное кольцо на А-опорах, 4 модуля и арочные фланги."
+
+msgid "Arctic Station"
+msgstr "Арктическая Станция"
+
+msgid "Arena budget (target ≤ %.0f MB for fast network transfer):\n• Materials & stickers: %.2f MB\n• Object paint: %.2f MB\n• Live decals: %d / %d"
+msgstr "Бюджет арены (ориентир ≤ %.0f МБ для быстрой передачи в сети):\n• Материалы и стикеры: %.2f МБ\n• Краска на объектах: %.2f МБ\n• Живые наклейки: %d / %d"
+
+msgid "Arena weight: %.1f / %.0f MB • Decals: %d / %d"
+msgstr "Вес арены: %.1f / %.0f МБ • Наклейки: %d / %d"
+
+msgid "Arena weight: 0.0 / 8 MB • Decals: 0 / 64"
+msgstr "Вес арены: 0.0 / 8 МБ • Наклейки: 0 / 64"
+
+msgid "Bake to paint"
+msgstr "Впечь в краску"
+
+msgid "Baked template"
+msgstr "Запечённый шаблон"
+
+msgid "Baking chunks (%d / %d)..."
+msgstr "Запекание чанков (%d / %d)..."
+
+msgid "Basalt Canyon"
+msgstr "Базальтовый Каньон"
+
+msgid "Base"
+msgstr "Основа"
+
+msgid "Base texture rotation angle (0°–360°). Works in both normal and randomized modes"
+msgstr "Угол поворота текстуры основы (0°–360°). Работает и в обычном режиме, и со случайным порядком"
+
+msgid "Beam"
+msgstr "Балка"
+
+msgid "Blend into wall: base relief and lighting show through the decal"
+msgstr "Вживить в стену: сквозь наклейку проступает рельеф и свет основы"
+
+msgid "Blend:"
+msgstr "Вживить:"
+
+msgid "Block"
+msgstr "Блок"
+
+msgid "Blue Sky with Clouds"
+msgstr "Голубое Небо с Облаками"
+
+msgid "BLUE SPAWN (4)"
+msgstr "СПАВН СИНИХ (4)"
+
+msgid "Blueprint"
+msgstr "Блюпринт"
+
+msgid "Boost chevron"
+msgstr "Шеврон ускорения"
+
+msgid "Brick"
+msgstr "Кирпич"
+
+msgid "Brick Block Red"
+msgstr "Лего Красный Блок"
+
+msgid "Brick Block Yellow"
+msgstr "Лего Жёлтый Блок"
+
+msgid "Bright"
+msgstr "Яркий"
+
+msgid "Brush can paint with a built-in pattern instead of solid color"
+msgstr "Кисть может рисовать не сплошным цветом, а встроенным узором"
+
+msgid "Brush pattern scale (larger or smaller cells)"
+msgstr "Масштаб узора кисти (крупнее или мельче ячейки)"
+
+msgid "Brush pattern:"
+msgstr "Узор кисти:"
+
+msgid "Brushes, fill, shapes, symmetry, and neon (key 2)"
+msgstr "Кисти, заливка, фигуры, симметрия и неон (клавиша 2)"
+
+msgid "Building geometry (%d / %d)..."
+msgstr "Сборка геометрии (%d / %d)..."
+
+msgid "Building physics (%d / %d)..."
+msgstr "Сборка физики (%d / %d)..."
+
+msgid "Building textures and paint..."
+msgstr "Сборка текстур и покраски..."
+
+msgctxt "paint_cancel"
+msgid "Cancel"
+msgstr "Отменить"
+
+msgid "Capsule"
+msgstr "Капсула"
+
+msgid "Carbon"
+msgstr "Карбон"
+
+msgid "Carved object"
+msgstr "Вырезанный объект"
+
+msgctxt "paint_align"
+msgid "Center"
+msgstr "Центр"
+
+msgid "Checker"
+msgstr "Шахматы"
+
+msgid "Checkerboard"
+msgstr "Шахматка"
+
+msgid "Checkered Steel"
+msgstr "Рифлёная Сталь"
+
+msgid "Checking map parts..."
+msgstr "Проверка деталей карты..."
+
+msgid "Circle brush"
+msgstr "Круглая кисть"
+
+msgid "Clear paint"
+msgstr "Очистить краску"
+
+msgid "Click a sticker on the left or upload a photo to place on the object • RMB: orbit • MMB / Ctrl+LMB: pan • Wheel: zoom"
+msgstr "Нажмите на стикер слева или загрузите фото, чтобы наклеить на объект • ПКМ: вращать • СКМ / Ctrl+ЛКМ: сдвиг • Колёсико: зум"
+
+msgid "Click on the object to pick a color from the surface."
+msgstr "Кликните по объекту, чтобы взять цвет с поверхности."
+
+msgid "COLOR & PALETTE"
+msgstr "ЦВЕТ И ПАЛИТРА"
+
+msgid "Color:"
+msgstr "Цвет:"
+
+msgid "Column"
+msgstr "Колонна"
+
+msgid "Concrete"
+msgstr "Бетон"
+
+msgid "CONTROLS & APPEARANCE"
+msgstr "УПРАВЛЕНИЕ И ВИД"
+
+msgid "CONTROLS & SHARPNESS"
+msgstr "УПРАВЛЕНИЕ И ЧЁТКОСТЬ"
+
+msgid "Corrupted file body"
+msgstr "Повреждено тело файла"
+
+msgid "Corrupted metadata"
+msgstr "Повреждены метаданные"
+
+msgid "CURRENT BASE MATERIAL"
+msgstr "ТЕКУЩИЙ МАТЕРИАЛ ОСНОВЫ"
+
+msgid "Custom map"
+msgstr "Пользовательская карта"
+
+msgid "Cyber-Arena Stadium"
+msgstr "Стадион Кибер-Арена"
+
+msgid "Cycle in parts: %s"
+msgstr "Цикл в деталях: %s"
+
+msgid "Dark Carbon / Graphite"
+msgstr "Тёмный Карбон / Графит"
+
+msgid "DECAL"
+msgstr "НАКЛЕЙКА"
+
+msgid "DECALS & STICKERS"
+msgstr "НАКЛЕЙКИ И СТИКЕРЫ"
+
+msgid "Decals (%d)"
+msgstr "Наклейки (%d)"
+
+msgid "Decals (0)"
+msgstr "Наклейки (0)"
+
+msgid "Decals: %d / %d"
+msgstr "Наклейки: %d / %d"
+
+msgid "Decals: 0 / 64"
+msgstr "Наклейки: 0 / 64"
+
+msgid "Deep Space"
+msgstr "Глубокий Космос"
+
+msgid "Default floor"
+msgstr "Стандартный пол (по умолчанию)"
+
+msgid "Delete decal"
+msgstr "Удалить наклейку"
+
+msgid "Depth:"
+msgstr "Глубина:"
+
+msgid "Diamond brush"
+msgstr "Ромбовидная кисть"
+
+msgid "Direct projection without seams (works for any shape)"
+msgstr "Прямая проекция без разрывов (подходит для любых фигур)"
+
+msgid "Disc"
+msgstr "Диск"
+
+msgid "Done (keep as decal)"
+msgstr "Готово (оставить наклейкой)"
+
+msgid "Dots"
+msgstr "Точки"
+
+msgctxt "tex_name"
+msgid "Dots"
+msgstr "Точки"
+
+msgid "Drag along the wall or frame handles • Shift: 15° snap • Alt+Wheel: scale • Ctrl+Wheel: angle • Esc: done"
+msgstr "Тяните по стене или за ручки рамки • Shift: шаг 15° • Alt+Колёсико: масштаб • Ctrl+Колёсико: угол • Esc: готово"
+
+msgid "Drag decal by the spot you clicked (no jumping center to cursor)"
+msgstr "Перетаскивать наклейку за то место, где нажали (без прыжка центра к курсору)"
+
+msgid "Drag from click point"
+msgstr "Тянуть за точку клика"
+
+msgid "Drag on the object • Pull frame and rotation ring (Shift: 15°)"
+msgstr "Двигайте по объекту • Тяните за рамку и круг поворота (Shift: 15°)"
+
+msgid "Drag photo by the spot you clicked (no jumping center to cursor)"
+msgstr "Перетаскивать фото за то место, где нажали (без прыжка центра к курсору)"
+
+msgid "Drag photo on the object or frame handles • T: tile • Alt+Wheel: scale • Ctrl+Wheel: angle • Esc: cancel"
+msgstr "Тяните фото по объекту или за ручки рамки • T: плитка • Alt+Колёсико: масштаб • Ctrl+Колёсико: угол • Esc: отмена"
+
+msgid "Drag photo with mouse • Pull frame and rotation ring (Shift: 15°)"
+msgstr "Двигайте фото мышью • Тяните за рамку и круг поворота (Shift: 15°)"
+
+msgid "Drag text on the object or frame handles • Click 3D to unfocus input • Alt+Wheel: scale • Esc: cancel"
+msgstr "Тяните текст по объекту или за ручки рамки • Клик по 3D снимает фокус с поля • Alt+Колёсико: масштаб • Esc: отмена"
+
+msgid "Drone (bounds)"
+msgstr "Дрон (габарит)"
+
+msgid "Duplicate this decal nearby"
+msgstr "Создать копию этой наклейки рядом"
+
+msgid "Edge: Pixel"
+msgstr "Край: Пиксели"
+
+msgid "Edge: Smooth"
+msgstr "Край: Гладкий"
+
+msgid "Empty contents"
+msgstr "Пустое содержимое"
+
+msgid "Empty image"
+msgstr "Пустое изображение"
+
+msgid "Empty — upload your photo using the button above."
+msgstr "Пока пусто — загрузите своё фото кнопкой выше."
+
+msgid "Enter a number or hold LMB and drag left/right"
+msgstr "Введите число или зажмите ЛКМ и двигайте мышь влево-вправо"
+
+msgid "Enter text (Ctrl+Enter or Enter for new line)..."
+msgstr "Введите текст (Ctrl+Enter или Enter — новая строка)..."
+
+msgid "Enter text below • Drag on the object and rotate using handles (Shift: 15°)"
+msgstr "Введите текст ниже • Тяните по объекту и крутите за ручки (Shift: 15°)"
+
+msgid "Enter text in the field below"
+msgstr "Введите текст в поле ниже"
+
+msgid "Eraser (E)"
+msgstr "Ластик (E)"
+
+msgid "Extra camera and scroll wheel speed settings"
+msgstr "Доп. настройки камеры и скорости колёсика"
+
+msgid "Eyedropper (I)"
+msgstr "Пипетка (I)"
+
+msgid "Failed to compress image"
+msgstr "Не удалось сжать изображение"
+
+msgid "Failed to decompress data"
+msgstr "Не удалось распаковать данные"
+
+msgid "Failed to expand nested parts. "
+msgstr "Не удалось раскрыть вложенные детали. "
+
+msgid "Failed to import material."
+msgstr "Не удалось импортировать материал."
+
+msgid "Failed to load or process image"
+msgstr "Не удалось загрузить или обработать изображение"
+
+msgid "Failed to open file for reading."
+msgstr "Не удалось открыть файл для чтения."
+
+msgid "Failed to prepare sticker from image."
+msgstr "Не удалось подготовить стикер из изображения."
+
+msgid "Failed to read file or it is too large"
+msgstr "Не удалось прочитать файл или он слишком большой"
+
+msgid "Failed to read image"
+msgstr "Не удалось прочитать изображение"
+
+msgid "Failed to read image: unsupported format."
+msgstr "Не удалось прочитать изображение: неподдерживаемый формат."
+
+msgid "Failed to read material data"
+msgstr "Не удалось прочитать данные материала"
+
+msgid "Failed to save content to library"
+msgstr "Не удалось сохранить содержимое в библиотеку"
+
+msgid "Failed to save key to game profile"
+msgstr "Не удалось сохранить ключ в профиль игры"
+
+msgid "Failed to save to library"
+msgstr "Ошибка сохранения в библиотеку"
+
+msgid "File contains no parts"
+msgstr "В файле нет деталей"
+
+msgid "File is corrupted"
+msgstr "Файл повреждён"
+
+msgid "File is corrupted or not a key"
+msgstr "Файл повреждён или не является ключом"
+
+msgid "File is corrupted or not a map"
+msgstr "Файл повреждён или не является картой"
+
+msgid "File is corrupted or not a part"
+msgstr "Файл повреждён или не является деталью"
+
+msgid "File is corrupted or not a texture"
+msgstr "Файл повреждён или не является текстурой"
+
+msgid "File is corrupted or not an OBI2 texture"
+msgstr "Файл повреждён или не является текстурой OBI2"
+
+msgid "File is too large"
+msgstr "Файл слишком большой"
+
+msgid "File is too short"
+msgstr "Файл слишком короткий"
+
+msgid "File size exceeds 50 MB (%d MB). Choose a smaller file."
+msgstr "Размер файла превышает 50 МБ (%d МБ). Выберите файл меньшего размера."
+
+msgid "File: -"
+msgstr "Файл: -"
+
+msgid "Fill"
+msgstr "Заливка"
+
+msgid "Fill (G)"
+msgstr "Заливка (G)"
+
+msgid "Fill shape"
+msgstr "Залить фигуру"
+
+msgid "Fine tune (numbers & tiling)"
+msgstr "Точная подстройка (цифры и плитка)"
+
+msgid "Fine tune (size, angle, depth)"
+msgstr "Точная подстройка (размер, угол, глубина)"
+
+msgid "Fit face"
+msgstr "По грани"
+
+msgid "Fit photo tightly to the current object face"
+msgstr "Вписать фото ровно по текущей грани объекта"
+
+msgid "Fix the photo into the object's paint layer"
+msgstr "Зафиксировать фото в слое краски объекта"
+
+msgid "Flat world, 240×240 m desert proving ground: 10-gate course, 3 dive towers, slalom, and freestyle park."
+msgstr "Плоский мир, пустынный полигон 240×240 м: 10-воротная трасса, 3 башни дайвинга, слалом и фристайл-парк."
+
+msgid "Flat world, arctic theme, 4v4 team bases, open rescue center, and flanking arches."
+msgstr "Плоский мир, арктическая тема, командные базы 4v4, открытый центр спасения и фланговые арки."
+
+msgid "Flat world, industrial theme, cylindrical shrinking zone (r=46→7 m), role doors, and cover."
+msgstr "Плоский мир, индустриальная тема, цилиндрическая зона сужения (r=46→7 м), ролевые двери и укрытия."
+
+msgid "Flip horizontally"
+msgstr "Отразить по горизонтали"
+
+msgid "Flip vertically"
+msgstr "Отразить по вертикали"
+
+msgid "Flip X"
+msgstr "Зерк. X"
+
+msgid "Flip Y"
+msgstr "Зерк. Y"
+
+msgid "Forest Moss / Nature"
+msgstr "Лесной Мох / Природа"
+
+msgid "FPV crosshair"
+msgstr "Прицел FPV"
+
+msgid "FPV-Arena starter pack, my stickers, and photos (key 3)"
+msgstr "Стартовый пак «FPV-арена», мои стикеры и фото (клавиша 3)"
+
+msgid "Frustum"
+msgstr "Усечённый конус"
+
+msgid "Gate 01"
+msgstr "Ворота 01"
+
+msgid "Gate 02"
+msgstr "Ворота 02"
+
+msgid "Gate 03"
+msgstr "Ворота 03"
+
+msgid "Gate 04"
+msgstr "Ворота 04"
+
+msgid "Gate 05"
+msgstr "Ворота 05"
+
+msgid "Gate 06"
+msgstr "Ворота 06"
+
+msgid "Gate 07"
+msgstr "Ворота 07"
+
+msgid "Gate 08"
+msgstr "Ворота 08"
+
+msgid "Gate 09"
+msgstr "Ворота 09"
+
+msgid "Gem"
+msgstr "Бриллиант"
+
+msgid "Geometry ready"
+msgstr "Геометрия готова"
+
+msgid "Gloss"
+msgstr "Глянец"
+
+msgid "Gloss (specular)"
+msgstr "Глянец (блики)"
+
+msgctxt "opt2_name"
+msgid "Glow"
+msgstr "Свечение"
+
+msgid "GOAL sign"
+msgstr "Табличка GOAL"
+
+msgid "Golden Amber"
+msgstr "Золотой Янтарь"
+
+msgid "Golden Dunes / Desert"
+msgstr "Золотые Дюны / Пустыня"
+
+msgid "Golden Proving Ground"
+msgstr "Золотой Полигон"
+
+msgid "Gradient"
+msgstr "Градиент"
+
+msgid "Grid"
+msgstr "Сетка"
+
+msgid "Guides"
+msgstr "Разметка"
+
+msgid "Hazard stripes"
+msgstr "Сигнальные полосы"
+
+msgid "Height:"
+msgstr "Высота:"
+
+msgid "Hemisphere"
+msgstr "Полусфера"
+
+msgid "HEX color code (e.g. #C8FF1A) + Enter"
+msgstr "HEX-код цвета (например #C8FF1A) + Enter"
+
+msgctxt "map_type"
+msgid "Hexagon"
+msgstr "Шестигранник"
+
+msgid "Hi-Tech White Lab"
+msgstr "Хай-тек Белая Лаборатория"
+
+msgid "Honeycomb"
+msgstr "Соты"
+
+msgctxt "tex_name"
+msgid "Honeycomb"
+msgstr "Соты"
+
+msgid "Image resolution exceeds 16K (max 16384x16384)."
+msgstr "Разрешение изображения превышает 16K (максимум 16384x16384)."
+
+msgid "In library"
+msgstr "В библиотеке"
+
+msgid "Increase canvas resolution to 1024 px so the photo stays crisp when baked"
+msgstr "Повысить разрешение холста до 1024 px, чтобы фото не размыливалось при впекании"
+
+msgid "Increase canvas resolution to 1024 px when clicking \"Bake to paint\""
+msgstr "При нажатии «Впечь в краску» повысить разрешение холста до 1024 px"
+
+msgid "Industrial Concrete"
+msgstr "Индустриальный Бетон"
+
+msgid "Intensity:"
+msgstr "Яркость:"
+
+msgid "Invalid data length"
+msgstr "Неверная длина данных"
+
+msgid "Invalid header"
+msgstr "Неверный заголовок"
+
+msgid "Invalid part id: %s"
+msgstr "Неверный id детали: %s"
+
+msgid "Italic"
+msgstr "Наклон"
+
+msgid "Key file not found"
+msgstr "Файл ключа не найден"
+
+msgid "Lamp"
+msgstr "Лампа"
+
+msgid "Lamps (%d) were excluded from the part. "
+msgstr "Лампы (%d) не вошли в деталь. "
+
+msgctxt "paint_align"
+msgid "Left"
+msgstr "Слева"
+
+msgid "Light"
+msgstr "Свет"
+
+msgid "Light: %s"
+msgstr "Свет: %s"
+
+msgid "Light: Studio"
+msgstr "Свет: Студия"
+
+msgid "Limit reached: max %d decals per map."
+msgstr "Достигнут лимит: максимум %d наклеек на карту."
+
+msgid "Limit reached: max %d decals per map. Bake unused decals into paint or delete them."
+msgstr "Достигнут лимит: максимум %d наклеек на карту. Впеките ненужные наклейки в краску или удалите их."
+
+msgid "Line"
+msgstr "Линия"
+
+msgid "Line brush"
+msgstr "Линейная кисть"
+
+msgid "Live decal (%d / %d)"
+msgstr "Живая наклейка (%d / %d)"
+
+msgid "Live decal (0 / 64)"
+msgstr "Живая наклейка (0 / 64)"
+
+msgid "Live decal (limit %d) — great for neon, seams across objects, and editing later."
+msgstr "Живая наклейка (лимит %d) — подходит для неона, стыков между объектами и правок позже."
+
+msgid "Live decal above the object (limit 64) — for neon, seams across objects, and editing later"
+msgstr "Живая наклейка поверх объекта (лимит 64) — для неона, стыков между объектами и правок позже"
+
+msgid "LMB: paint • RMB (or R+LMB): orbit • MMB / Ctrl+LMB: pan • Alt+Wheel: brush size • Wheel: zoom • Ctrl+Z/Y: undo/redo"
+msgstr "ЛКМ: рисовать • ПКМ (или R+LКМ): вращать • СКМ / Ctrl+ЛКМ: сдвиг • Alt+Колёсико: размер кисти • Колёсико: зум • Ctrl+Z/Y: отмена/повтор"
+
+msgid "Load a photo from PC and apply directly to the object's paint layer"
+msgstr "Загрузить фото с ПК и нанести прямо в слой краски объекта"
+
+msgid "Load an image from PC and make a seamless material"
+msgstr "Загрузить картинку с ПК и сделать бесшовный материал"
+
+msgid "Load PNG/JPG/WebP and stamp into texture (option to save to \"My Stickers\")"
+msgstr "Загрузить PNG/JPG/WebP и впечатать в текстуру (с возможностью сохранить в «Мои стикеры»)"
+
+msgid "Load PNG/JPG/WebP as a live decal (≤ 512 px)"
+msgstr "Загрузить PNG/JPG/WebP как живую наклейку (≤ 512 px)"
+
+msgid "LOADING ARENA"
+msgstr "ЗАГРУЗКА АРЕНЫ"
+
+msgid "main contributor: %s ×%d"
+msgstr "главный вклад: %s ×%d"
+
+msgid "Make the surface smooth and glossy so light reflects off it"
+msgstr "Сделать поверхность гладкой и глянцевой, чтобы на ней отражался свет"
+
+msgid "Mannequin (180 cm)"
+msgstr "Манекен (180 см)"
+
+msgid "Map rejected: too many part instances (limit %d)"
+msgstr "Карта отклонена: слишком много размещений деталей (лимит %d)"
+
+msgid "Marker (B)"
+msgstr "Маркер (B)"
+
+msgid "Material"
+msgstr "Материал"
+
+msgid "Material \"%s\" added to library"
+msgstr "Материал «%s» добавлен в библиотеку"
+
+msgid "Material \"%s\" saved to library"
+msgstr "Материал «%s» сохранён в библиотеку"
+
+msgid "MATERIAL LIBRARY"
+msgstr "БИБЛИОТЕКА МАТЕРИАЛОВ"
+
+msgid "Material not found in library"
+msgstr "Материал не найден в библиотеке"
+
+msgid "Matrix (Emerald)"
+msgstr "Матрица (Изумруд)"
+
+msgid "Matte (grain)"
+msgstr "Матовая (зерно)"
+
+msgid "Max (m):"
+msgstr "Макс. (м):"
+
+msgid "Metal"
+msgstr "Металл"
+
+msgid "Mirror depth (front ↔ back)"
+msgstr "Зеркало по глубине (перед ↔ зад)"
+
+msgid "Mirror height (top ↔ bottom)"
+msgstr "Зеркало по высоте (верх ↔ низ)"
+
+msgid "Mirror width (left ↔ right)"
+msgstr "Зеркало по ширине (лево ↔ право)"
+
+msgid "Mirrors strokes simultaneously on the opposite side of the object"
+msgstr "Рисует сразу зеркально с противоположной стороны объекта"
+
+msgid "Missing nested part"
+msgstr "Не хватает вложенной детали"
+
+msgid "Mode:"
+msgstr "Режим:"
+
+msgid "Move into paint layer (frees a slot and lets the eraser edit it)"
+msgstr "Перенести в слой краски (освободит слот и позволит стирать ластиком)"
+
+msgid "MY STICKERS (SHARED LIBRARY)"
+msgstr "МОИ СТИКЕРЫ (ОБЩАЯ БИБЛИОТЕКА)"
+
+msgid "Neon (N): Off"
+msgstr "Неон (N): Выкл"
+
+msgid "Neon (N): ON"
+msgstr "Неон (N): ВКЛ"
+
+msgid "Neon Cyberpunk (Blue)"
+msgstr "Неоновый Киберпанк (Синий)"
+
+msgid "Neon glow: OFF"
+msgstr "Неон-свечение: ВЫКЛ"
+
+msgid "Neon glow: ON"
+msgstr "Неон-свечение: ВКЛ"
+
+msgid "Nested part is corrupted"
+msgstr "Вложенная деталь повреждена"
+
+msgid "Night"
+msgstr "Ночь"
+
+msgid "No base texture"
+msgstr "Без текстуры основы"
+
+msgid "No decals yet — pick a sticker below."
+msgstr "Пока нет наклеек — выберите стикер ниже."
+
+msgid "No materials"
+msgstr "Нет материалов"
+
+msgid "No texture"
+msgstr "Без текстуры"
+
+msgid "Not an OBI2 file"
+msgstr "Это не файл OBI2"
+
+msgid "Nothing found"
+msgstr "Ничего не найдено"
+
+msgid "Object color:"
+msgstr "Цвет объекта:"
+
+msgid "OBJECTS"
+msgstr "ОБЪЕКТЫ В РАБОТЕ"
+
+msgid "Octahedron"
+msgstr "Октаэдр"
+
+msgid "Offset X:"
+msgstr "Сдвиг X:"
+
+msgid "Offset Y:"
+msgstr "Сдвиг Y:"
+
+msgid "On map: %d / %d"
+msgstr "На карте: %d / %d"
+
+msgid "On map: 0 / 64"
+msgstr "На карте: 0 / 64"
+
+msgid "ON THIS OBJECT (CLICK TO DRAG)"
+msgstr "НА ЭТОМ ОБЪЕКТЕ (КЛИК — ДВИГАТЬ)"
+
+msgid "One-way door (circle)"
+msgstr "Одностор. дверь (круг)"
+
+msgid "One-way door (sq)"
+msgstr "Одностор. дверь (кв)"
+
+msgid "Opacity:"
+msgstr "Прозр.:"
+
+msgid "Open cyber-stadium in a flat world with multi-level obstacles up to the ceiling, steel trusses, and neon markings."
+msgstr "Открытый кибер-стадион в плоском мире с многоуровневыми препятствиями до потолка, стальными фермами и неоновой разметкой."
+
+msgid "Open cyber-stadium in a flat world with neon markings, clear goal corridors, and side boards."
+msgstr "Открытый кибер-стадион в плоском мире с неоновой разметкой, чистыми коридорами к воротам и бортиками."
+
+msgid "Open simple color canvas"
+msgstr "Открыть простое полотно выбора цвета"
+
+msgid "ORANGE SPAWN (4)"
+msgstr "СПАВН ОРАНЖЕВЫХ (4)"
+
+msgid "Outl. col.:"
+msgstr "Цвет обв.:"
+
+msgid "Outline:"
+msgstr "Обводка:"
+
+msgid "Pack contains no parts or textures"
+msgstr "В наборе нет деталей и текстур"
+
+msgctxt "paint_tab"
+msgid "Paint"
+msgstr "Краска"
+
+msgid "PAINT SHOP"
+msgstr "ЦЕХ ПОКРАСКИ"
+
+msgid "Paint with glowing Neon paint (key N)"
+msgstr "Рисовать светящейся Неон-краской (клавиша N)"
+
+msgid "Panel"
+msgstr "Панель"
+
+msgid "Part %s is too large after expansion"
+msgstr "Деталь %s слишком велика после раскрытия"
+
+msgid "Part %s: %d objects (max %d)"
+msgstr "Деталь %s: объектов %d (макс. %d)"
+
+msgid "Part %s: id does not match key"
+msgstr "Деталь %s: id не совпадает с ключом"
+
+msgid "Part %s: invalid collision mode"
+msgstr "Деталь %s: неверный режим коллизии"
+
+msgid "Part %s: invalid cost"
+msgstr "Деталь %s: неверная стоимость"
+
+msgid "Part %s: invalid format"
+msgstr "Деталь %s: неверный формат"
+
+msgid "Part %s: invalid numbers in object %d"
+msgstr "Деталь %s: неверные числа в объекте %d"
+
+msgid "Part %s: missing object list"
+msgstr "Деталь %s: нет списка объектов"
+
+msgid "Part %s: name is too long"
+msgstr "Деталь %s: слишком длинное имя"
+
+msgid "Part %s: object %d has invalid format"
+msgstr "Деталь %s: объект %d неверного формата"
+
+msgid "Part %s: reference to unknown part"
+msgstr "Деталь %s: ссылка на неизвестную деталь"
+
+msgid "Part %s: unsupported type \"%s\""
+msgstr "Деталь %s: недопустимый тип «%s»"
+
+msgid "Part is corrupted"
+msgstr "Деталь повреждена"
+
+msgid "Part nesting exceeds %d"
+msgstr "Вложенность деталей больше %d"
+
+msgid "Parts"
+msgstr "Детали"
+
+msgid "Parts block corrupted: parts not loaded"
+msgstr "Блок деталей повреждён: детали не загружены"
+
+msgid "Parts not loaded: "
+msgstr "Детали не загружены: "
+
+msgid "Pattern door (circle)"
+msgstr "Паттерн дверь (круг)"
+
+msgid "Pattern door (sq)"
+msgstr "Паттерн дверь (кв)"
+
+msgid "Pattern frame (circle)"
+msgstr "Паттерн рамка (круг)"
+
+msgid "Pattern frame (sq)"
+msgstr "Паттерн рамка (кв)"
+
+msgid "Pattern scale: %dx"
+msgstr "Размер узора: %dx"
+
+msgid "Pentagon"
+msgstr "Пятигранник"
+
+msgid "PHOTO OVERLAY"
+msgstr "НАЛОЖЕНИЕ ФОТО"
+
+msgid "Pick"
+msgstr "Выбор"
+
+msgid "Pick object color on a simple canvas"
+msgstr "Выбрать цвет объекта на простом полотне"
+
+msgid "Pillar"
+msgstr "Столб"
+
+msgid "Pipe"
+msgstr "Труба"
+
+msgid "PLACEMENT"
+msgstr "РАЗМЕЩЕНИЕ"
+
+msgid "Placing decals..."
+msgstr "Размещение декалей..."
+
+msgid "PLAYER 1 SPAWN"
+msgstr "СПАВН ИГРОКА 1"
+
+msgid "PLAYER 2 SPAWN"
+msgstr "СПАВН ИГРОКА 2"
+
+msgid "Preparing ball"
+msgstr "Подготовка мяча"
+
+msgid "Preparing standard arena..."
+msgstr "Подготовка стандартной арены..."
+
+msgid "Preparing standard map..."
+msgstr "Подготовка стандартной карты..."
+
+msgid "Prism"
+msgstr "Призма"
+
+msgid "Projection"
+msgstr "Проекция"
+
+msgid "Projection depth over corners (lower values spill less onto adjacent faces)"
+msgstr "Глубина наложения на угол (меньше — меньше заходит на соседнюю грань)"
+
+msgid "Purple Neon"
+msgstr "Пурпурный Неон"
+
+msgid "Pyramid"
+msgstr "Пирамида"
+
+msgid "Ramp"
+msgstr "Рампа"
+
+msgid "Random cell rotation and offset to hide seams and repeats on large walls (disabled on low presets in match for FPS)"
+msgstr "Случайный поворот и сдвиг ячеек, чтобы скрыть повторы и стыки на крупных стенах (в матче на низких пресетах отключается для FPS)"
+
+msgid "Ready!"
+msgstr "Готово!"
+
+msgctxt "paint_recent"
+msgid "Recent:"
+msgstr "Недавние:"
+
+msgid "Recenter"
+msgstr "Центр"
+
+msgid "Rect"
+msgstr "Прям."
+
+msgid "Redo (%d)"
+msgstr "Повтор (%d)"
+
+msgid "Redo undone step (Ctrl+Y)"
+msgstr "Повторить отменённый шаг (Ctrl+Y)"
+
+msgid "Remove base material (paint on top is preserved)"
+msgstr "Убрать материал основы (краска сверху сохранится)"
+
+msgid "Repeat image across the entire surface (key T)"
+msgstr "Повторять картинку по всей поверхности (клавиша T)"
+
+msgid "Requires a .obipart or .obipack file"
+msgstr "Нужен файл .obipart или .obipack"
+
+msgid "Requires an .obitex file"
+msgstr "Нужен файл .obitex"
+
+msgid "Reset camera to initial position"
+msgstr "Вернуть камеру в исходное положение"
+
+msgid "Reset offset, rotation, and scale"
+msgstr "Сбросить сдвиг, поворот и масштаб"
+
+msgid "Reset scale 1:1 to original size"
+msgstr "Сбросить масштаб 1:1 к исходному размеру"
+
+msgid "Retrowave / Synthwave"
+msgstr "Ретровейв / Синтвейв"
+
+msgctxt "paint_align"
+msgid "Right"
+msgstr "Справа"
+
+msgid "Ring Gate"
+msgstr "Кольцо-ворота"
+
+msgid "Role door blue (circle)"
+msgstr "Ролевая синяя (круг)"
+
+msgid "Role door blue (sq)"
+msgstr "Ролевая синяя (кв)"
+
+msgid "Role door orange (circle)"
+msgstr "Ролевая оранж. (круг)"
+
+msgid "Role door orange (sq)"
+msgstr "Ролевая оранж. (кв)"
+
+msgid "Roof"
+msgstr "Крыша"
+
+msgid "Rotate 90°"
+msgstr "Повернуть на 90°"
+
+msgid "Rotation:"
+msgstr "Поворот:"
+
+msgid "Round industrial reactor arena (r=46→7 m): 4 housings with fly-through tunnels, catwalks, energy ring, and 4 role doors."
+msgstr "Круглая индустриальная арена-реактор (r=46→7 м): 4 корпуса со сквозными туннелями, эстакады, энергокольцо и 4 ролевые двери."
+
+msgid "Sand"
+msgstr "Песок"
+
+msgid "Save the current map material to your library for other maps"
+msgstr "Сохранить текущий материал карты в вашу библиотеку для других карт"
+
+msgid "Save to \"My Stickers\""
+msgstr "Сохранить в «Мои стикеры»"
+
+msgid "Saved to \"My Stickers\""
+msgstr "Сохранено в «Мои стикеры»"
+
+msgid "Saved to \"My Stickers\" ✓"
+msgstr "Сохранено в «Мои стикеры» ✓"
+
+msgid "Scale:"
+msgstr "Масштаб:"
+
+msgid "Scuff / impact mark"
+msgstr "Скол / след удара"
+
+msgid "Search material..."
+msgstr "Поиск материала..."
+
+msgid "Select a material on the left — paint on top is preserved • RMB (or R+LMB): orbit • MMB / Ctrl+LMB: pan • Wheel: zoom"
+msgstr "Выберите материал слева — рисунок краски сверху сохранится • ПКМ (или R+ЛКМ): вращать • СКМ / Ctrl+ЛКМ: сдвиг • Колёсико: зум"
+
+msgid "Selected file does not exist."
+msgstr "Выбранный файл не существует."
+
+msgid "Sens.:"
+msgstr "Чувств.:"
+
+msgid "Shapes (U)"
+msgstr "Фигуры (U)"
+
+msgid "Sharp bake (HD 1024)"
+msgstr "Чёткое впекание (HD 1024)"
+
+msgid "Sharp photo (HD)"
+msgstr "Чёткое фото (HD)"
+
+msgid "Sharp text (HD)"
+msgstr "Чёткий текст (HD)"
+
+msgid "Shift: 15° snap or exact square"
+msgstr "Shift: шаг 15° или ровный квадрат"
+
+msgid "Show or hide guides on the object surface"
+msgstr "Показать или скрыть разметку на поверхности объекта"
+
+msgid "Shrink Zone (box)"
+msgstr "Зона сужения (бокс)"
+
+msgid "SHRINK ZONE SPHERE"
+msgstr "ЗОНА СУЖЕНИЯ СФЕРЫ"
+
+msgid "Signal door (circle)"
+msgstr "Сигн. дверь (круг)"
+
+msgid "Signal door (sq)"
+msgstr "Сигн. дверь (кв)"
+
+msgid "Signal frame (circle)"
+msgstr "Сигн. рамка (круг)"
+
+msgid "Signal frame (sq)"
+msgstr "Сигн. рамка (кв)"
+
+msgid "SIGNATURE INVALID! | Code: %s"
+msgstr "ПОДПИСЬ НАРУШЕНА! | Код: %s"
+
+msgid "Signature OK (ID: %s) | Code: %s"
+msgstr "Подпись OK (ID: %s) | Код: %s"
+
+msgid "Size: %d px"
+msgstr "Размер: %d px"
+
+msgid "Slab"
+msgstr "Плита"
+
+msgid "Solid color"
+msgstr "Сплошной цвет"
+
+msgid "Spawning drone and starting match..."
+msgstr "Спавн дрона и запуск матча..."
+
+msgid "Spray (S)"
+msgstr "Спрей (S)"
+
+msgid "Square brush"
+msgstr "Квадратная кисть"
+
+msgid "Stamp bakes directly into the texture (∞). Switch to \"Live\" for neon, seams across objects, and editing later."
+msgstr "Штамп впечатывается прямо в текстуру (∞). Переключите на «Живая» для неона, стыков между объектами и правок позже."
+
+msgid "Stamp to texture (∞)"
+msgstr "Штамп в текстуру (∞)"
+
+msgid "Stamps a sticker or photo directly into the object texture — no 64 limit"
+msgstr "Впечатывает стикер или фото прямо в текстуру объекта — без лимита 64"
+
+msgid "STARTER PACK \"FPV-ARENA\" (0 B)"
+msgstr "СТАРТОВЫЙ ПАК «FPV-АРЕНА» (0 Б)"
+
+msgid "Stick"
+msgstr "Палочка"
+
+msgid "Sticker"
+msgstr "Стикер"
+
+msgid "Sticker: -"
+msgstr "Стикер: -"
+
+msgid "Stretch from 1 side"
+msgstr "Растягивать с 1 стороны"
+
+msgid "Stripes"
+msgstr "Полоски"
+
+msgid "Studio"
+msgstr "Студия"
+
+msgid "Studio Grey (Default)"
+msgstr "Студийный серый (Базовый)"
+
+msgid "Sunny desert FPV proving ground 240×240 m: 10-gate oval course, 3 truss dive towers, slalom, and freestyle park."
+msgstr "Солнечный пустынный FPV-полигон 240×240 м: 10-воротная овальная трасса, 3 каркасные башни дайвинга, слалом и фристайл-парк."
+
+msgid "SURFACE & COLOR"
+msgstr "ПОВЕРХНОСТЬ И ЦВЕТ"
+
+msgid "Surface material, color, and gloss (key 1)"
+msgstr "Материал поверхности, цвет и глянец (клавиша 1)"
+
+msgid "Switch edge style: Smooth (soft edges) or Pixel-art (crisp squares)"
+msgstr "Переключить стиль края: Гладкий (размытые края) или Пиксель-арт (чёткие квадратики)"
+
+msgid "Switch viewport lighting (Studio / Bright / Night to preview Neon)"
+msgstr "Переключить освещение вьюпорта (Студия / Яркий / Ночь для проверки Неона)"
+
+msgid "Symmetry:"
+msgstr "Симметрия:"
+
+msgid "Text (%dx%d) • 1 px = %.1f cm"
+msgstr "Текст (%dx%d) • 1 px = %.1f см"
+
+msgid "Text (T)"
+msgstr "Текст (T)"
+
+msgid "Text color"
+msgstr "Цвет текста"
+
+msgid "TEXT ON OBJECT"
+msgstr "ТЕКСТ НА ОБЪЕКТЕ"
+
+msgid "TEXT SETTINGS"
+msgstr "НАСТРОЙКИ ТЕКСТА"
+
+msgid "Texture %s"
+msgstr "Текстура %s"
+
+msgid "Texture data is corrupted"
+msgstr "Данные текстуры повреждены"
+
+msgid "Texture in pack is corrupted"
+msgstr "Текстура в наборе повреждена"
+
+msgid "Textures block corrupted: textures not loaded"
+msgstr "Блок текстур повреждён: текстуры не загружены"
+
+msgid "Textures block is corrupted"
+msgstr "Блок текстур повреждён"
+
+msgid "Textures not loaded: "
+msgstr "Текстуры не загружены: "
+
+msgid "This is neither a part nor a pack"
+msgstr "Это не деталь и не набор"
+
+msgid "This is not an author private key"
+msgstr "Это не приватный ключ автора"
+
+msgid "Tile (mosaic): OFF"
+msgstr "Плитка (мозаика): ВЫКЛ"
+
+msgid "Tile (mosaic): ON"
+msgstr "Плитка (мозаика): ВКЛ"
+
+msgid "Tint the selected texture with the object color on top"
+msgstr "Окрашивать выбранную текстуру в цвет объекта сверху"
+
+msgid "To library"
+msgstr "В библиотеку"
+
+msgid "To transparent"
+msgstr "В прозрачный"
+
+msgid "Tolerance: %d%%"
+msgstr "Допуск: %d%%"
+
+msgid "Too many nested parts"
+msgstr "Слишком много вложенных деталей"
+
+msgid "Too many parts in pack"
+msgstr "Слишком много деталей в наборе"
+
+msgid "Too many parts: %d (max %d)"
+msgstr "Слишком много деталей: %d (макс. %d)"
+
+msgid "Too many textures in pack"
+msgstr "Слишком много текстур в наборе"
+
+msgid "Too many textures on map (max %d)"
+msgstr "Слишком много текстур на карте (макс. %d)"
+
+msgid "TOOL OPTIONS"
+msgstr "НАСТРОЙКИ ИНСТРУМЕНТА"
+
+msgid "TOOLS"
+msgstr "ИНСТРУМЕНТЫ"
+
+msgid "Trajectory arrow"
+msgstr "Стрелка траектории"
+
+msgid "Triangle brush"
+msgstr "Треугольная кисть"
+
+msgid "Trimmed objects over limit: %d. "
+msgstr "Обрезано объектов сверх лимита: %d. "
+
+msgctxt "paint_undo"
+msgid "Undo"
+msgstr "Отмена"
+
+msgid "Undo (%d)"
+msgstr "Отмена (%d)"
+
+msgid "Undo last step (Ctrl+Z)"
+msgstr "Отменить последний шаг (Ctrl+Z)"
+
+msgid "Unknown data type"
+msgstr "Неизвестный тип данных"
+
+msgid "Unsigned | Code: %s"
+msgstr "Без подписи | Код: %s"
+
+msgid "Unsupported file version: %d"
+msgstr "Версия файла не поддерживается: %d"
+
+msgid "Updated version from the same author (code: %s)"
+msgstr "Обновлённая версия от того же автора (код: %s)"
+
+msgid "Volcanic Basalt / Lava"
+msgstr "Вулканический Базальт / Лава"
+
+msgid "Wall"
+msgstr "Стена"
+
+msgid "Warm Parquet"
+msgstr "Тёплый Паркет"
+
+msgid "Warning"
+msgstr "Внимание"
+
+msgid "WARNING: a file with this name was seen before, but contents changed (code: %s → %s)!"
+msgstr "ВНИМАНИЕ: файл с таким названием уже встречался, но содержимое изменено (код: %s → %s)!"
+
+msgid "WARNING: file signature is invalid — file was modified!"
+msgstr "ВНИМАНИЕ: подпись файла нарушена — файл был изменён!"
+
+msgid "WARNING: name matches, but author ID changed (was %s, now %s)!"
+msgstr "ВНИМАНИЕ: название совпадает, но ID автора другой (был %s, стал %s)!"
+
+msgid "WARNING: this file was previously signed by author (ID: %s), now signature is missing!"
+msgstr "ВНИМАНИЕ: раньше этот файл был подписан автором (ID: %s), а сейчас подпись отсутствует!"
+
+msgid "WebP from library"
+msgstr "WebP из библиотеки"
+
+msgid "When dragging an edge or corner, the opposite side stays pinned"
+msgstr "При перетягивании края или угла противоположная сторона остаётся на месте"
+
+msgid "White Marble"
+msgstr "Белый Мрамор"
+
+msgid "Wide"
+msgstr "Широкий"
+
+msgid "Width:"
+msgstr "Ширина:"
+
+msgid "Wrap"
+msgstr "Обернуть"
+
+msgid "Wrap mode is unavailable for the selected complex/concave shape"
+msgstr "Режим «Обернуть» недоступен для выбранной сложной/вогнутой формы"
+
+msgid "Wrap photo around boxes, cylinders, and spheres"
+msgstr "Обернуть фото вокруг коробок, цилиндров и сфер"
+
+msgid "Wrap poster around the shape (available for boxes, cylinders, and spheres)"
+msgstr "Обернуть постер вокруг фигуры (доступно для коробок, цилиндров и шаров)"
+
+msgid "Zoom"
+msgstr "Зум"

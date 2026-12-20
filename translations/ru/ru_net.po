@@ -1,0 +1,1111 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: obi94\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "  [No players in team]"
+msgstr "  [Нет игроков в команде]"
+
+msgid "  •  %d ms"
+msgstr "  •  %d мс"
+
+msgid " (You)"
+msgstr " (Вы)"
+
+msgid " Lightweight outline at distance"
+msgstr " Облегчённый контур вдалеке"
+
+msgid " Room code %s copied to clipboard![/color]\n"
+msgstr " Код комнаты %s скопирован в буфер обмена![/color]\n"
+
+msgid " Show drone collision"
+msgstr " Показ коллизии дронов"
+
+msgid " Show rings around ice spheres"
+msgstr " Показ колец вокруг ледяных сфер"
+
+msgid " Show touch hitbox"
+msgstr " Показ хитбокса касания"
+
+msgid " [HOST]"
+msgstr " [ХОСТ]"
+
+msgid "%d. Open slot"
+msgstr "%d. Свободный слот"
+
+msgid "%d. Waiting for opponent..."
+msgstr "%d. Ожидание соперника..."
+
+msgid "%s WINS WITH SCORE %d"
+msgstr "ПОБЕДИЛ ИГРОК %s СО СЧЁТОМ %d"
+
+msgid "%s dropped into free flight!"
+msgstr "%s залетел в свободный полёт!"
+
+msgid "%s joined the lobby"
+msgstr "%s вошёл в лобби"
+
+msgid "%s joined the match in progress!"
+msgstr "%s присоединился к идущему матчу!"
+
+msgid "%s left the game"
+msgstr "%s покинул игру"
+
+msgid "%s reconnected to the match!"
+msgstr "%s переподключился к матчу!"
+
+msgid "%s was kicked from the room by the host."
+msgstr "%s был удалён из комнаты хостом."
+
+msgid "0 ms / Host"
+msgstr "0 мс / Хост"
+
+msgid "0% — disabled"
+msgstr "0% — отключена"
+
+msgid "1v1 (Duel)"
+msgstr "1 на 1 (Догонялки)"
+
+msgid "1v1 (Football)"
+msgstr "1 на 1 (Футбол)"
+
+msgid "1v1 Duel"
+msgstr "Дуэль 1 на 1"
+
+msgid "1v1 — Duel"
+msgstr "1 на 1 — Дуэль"
+
+msgid "1v1 — Duel (Tag)"
+msgstr "1 на 1 — Дуэль (Охота)"
+
+msgid "1v1 — FPV Football"
+msgstr "1 на 1 — FPV-Футбол"
+
+msgid "1v1 — Football"
+msgstr "1 на 1 — Футбол"
+
+msgid "2v2 (Football)"
+msgstr "2 на 2 (Футбол)"
+
+msgid "2v2 — FPV Football"
+msgstr "2 на 2 — FPV-Футбол"
+
+msgid "2v2 — Football"
+msgstr "2 на 2 — Футбол"
+
+msgid "4v4 (Football)"
+msgstr "4 на 4 (Футбол)"
+
+msgid "4v4 — Full Match"
+msgstr "4 на 4 — Полный матч"
+
+msgid "AFK: %02d:%02d"
+msgstr "АФК: %02d:%02d"
+
+msgid "AFK: 10:00"
+msgstr "АФК: 10:00"
+
+msgid "AI bot (runs on host)"
+msgstr "ИИ-бот (локальный на хосте)"
+
+msgid "ASSISTS"
+msgstr "АССИСТЫ"
+
+msgid "Active VPN detected (%s) — it may block network connections and P2P gameplay. Disable VPN before playing."
+msgstr "Обнаружен активный VPN (%s) — он может блокировать сетевое подключение и P2P-игру. Отключите VPN перед игрой."
+
+msgid "Active VPN detected — it may block network connections and P2P gameplay. Disable VPN before playing."
+msgstr "Обнаружен активный VPN — он может блокировать сетевое подключение и P2P-игру. Отключите VPN перед игрой."
+
+msgid "Active flight time to reach max fatigue (recovers 5%/s after 3s rest)"
+msgstr "Время активного полёта до максимальной усталости (восстановление 5%/сек после 3 с покоя)"
+
+msgid "All modes"
+msgstr "Все режимы"
+
+msgid "All types"
+msgstr "Все типы"
+
+msgid "Auto (Local)"
+msgstr "Авто (Локальный)"
+
+msgid "Auto-refresh: offline"
+msgstr "Автообновление: оффлайн"
+
+msgid "BLUE TEAM"
+msgstr "СИНЯЯ КОМАНДА"
+
+msgid "BLUE TEAM  •  %s  •  Hunt time: %s"
+msgstr "СИНЯЯ КОМАНДА  •  %s  •  Время охоты: %s"
+
+msgid "BLUE TEAM WINS!"
+msgstr "ПОБЕДИЛА СИНЯЯ КОМАНДА!"
+
+msgid "BLUE • HUNTERS (Round 1)"
+msgstr "СИНЯЯ • ОХОТНИКИ (1-й раунд)"
+
+msgid "BLUE: %d   |   ORANGE: %d"
+msgstr "СИНЯЯ: %d   |   ОРАНЖЕВАЯ: %d"
+
+msgid "BLUE: 0   |   ORANGE: 0"
+msgstr "СИНЯЯ: 0   |   ОРАНЖЕВАЯ: 0"
+
+msgid "BOT"
+msgstr "БОТ"
+
+msgid "Ball steal"
+msgstr "Отбирание мяча"
+
+msgid "Bots are disabled in Serious matches"
+msgstr "Боты отключены в Серьёзной игре"
+
+msgid "CANCEL SEARCH"
+msgstr "ОТМЕНИТЬ ПОИСК"
+
+msgid "CASUAL"
+msgstr "ОБЫЧНАЯ"
+
+msgid "CASUAL MATCH"
+msgstr "ОБЫЧНАЯ ИГРА"
+
+msgid "CONNECT"
+msgstr "ПОДКЛЮЧИТЬСЯ"
+
+msgid "CONNECT BY IP"
+msgstr "ПОДКЛЮЧИТЬСЯ ПО IP"
+
+msgid "CONTROLS"
+msgstr "УПРАВЛЕНИЕ"
+
+msgid "COPY"
+msgstr "КОПИРОВАТЬ"
+
+msgid "COPY IP"
+msgstr "КОПИРОВАТЬ IP"
+
+msgid "CRASH"
+msgstr "КРУШЕНИЕ"
+
+msgid "CREATE A PRIVATE ROOM"
+msgstr "СОЗДАТЬ ЗАКРЫТУЮ КОМНАТУ"
+
+msgid "CREATE A PUBLIC ROOM"
+msgstr "СОЗДАТЬ СВОЮ ОТКРЫТУЮ КОМНАТУ"
+
+msgid "CREATE PRIVATE ROOM"
+msgstr "СОЗДАТЬ ПРИВАТНУЮ КОМНАТУ"
+
+msgid "CREATE ROOM"
+msgstr "СОЗДАТЬ КОМНАТУ"
+
+msgid "Cannot join a Serious match already in progress."
+msgstr "Нельзя войти в уже начатую Серьёзную игру."
+
+msgid "Casual"
+msgstr "Обычная"
+
+msgid "Casual match: leave freely, bots allowed"
+msgstr "Обычная игра: свободный выход, можно с ботами"
+
+msgid "Casual — leave freely, bots allowed"
+msgstr "Обычная — свободный выход, можно с ботами"
+
+msgid "Casual — leave freely, bots allowed.\nSerious — leaving mid-match = Leave loss, no bots."
+msgstr "Обычная — свободный выход, можно с ботами.\nСерьёзная — выход в катке = Лив, без ботов."
+
+msgid "Check"
+msgstr "Проверить"
+
+msgid "Cloud"
+msgstr "Облако"
+
+msgid "Configure Cloudflare Worker dispatcher URL (optional)"
+msgstr "Настроить URL диспетчера Cloudflare Worker (необязательно)"
+
+msgid "Connected to host"
+msgstr "Подключено к хосту"
+
+msgid "Connecting to %s:7777...\n(Waiting for server response, 8s timeout)..."
+msgstr "Подключение к %s:7777...\n(Ожидание ответа сервера, таймаут 8 с)..."
+
+msgid "Connecting to dispatcher..."
+msgstr "Подключение к диспетчеру..."
+
+msgid "Connecting to room %s..."
+msgstr "Подключение к комнате %s..."
+
+msgid "Copy my IP"
+msgstr "Скопировать мой IP"
+
+msgid "Could not connect to the server (WebRTC).\nIf a VPN is enabled, disable it and try again."
+msgstr "Не удалось подключиться к серверу (WebRTC).\nЕсли включён VPN — отключите его и попробуйте снова."
+
+msgid "Could not establish a direct P2P connection (strict NAT or active VPN).\nDisable VPN (WireGuard, WARP, OpenVPN, etc.) on both players' devices and try again, or use Wi-Fi / Radmin VPN."
+msgstr "Не удалось установить прямое P2P-соединение (жёсткий NAT или активный VPN).\nОтключите VPN (WireGuard, WARP, OpenVPN и т.п.) у обоих игроков и попробуйте снова, либо используйте Wi-Fi / Radmin VPN."
+
+msgid "Could not establish a direct P2P connection (strict NAT or active VPN: %s).\nDisable VPN on both players' devices and try again (or use Wi-Fi / Radmin VPN)."
+msgstr "Не удалось установить прямое P2P-соединение (жёсткий NAT или активный VPN: %s).\nОтключите VPN у обоих игроков и попробуйте снова (либо используйте Wi-Fi / Radmin VPN)."
+
+msgid "Could not migrate host (candidate NAT closed), host retained."
+msgstr "Не удалось переключить хост (закрыт NAT у кандидата), хост сохранён."
+
+msgid "Create your own room below or start Quick Match on the left."
+msgstr "Создайте свою комнату снизу или запустите «Быстрый поиск» слева."
+
+msgid "DEATHS"
+msgstr "СМЕРТИ"
+
+msgid "DRAW!"
+msgstr "НИЧЬЯ!"
+
+msgid "DRAW! SCORE: %d"
+msgstr "НИЧЬЯ! СЧЁТ: %d"
+
+msgid "DUEL PLAYERS // 1V1"
+msgstr "УЧАСТНИКИ ДУЭЛИ // 1 НА 1"
+
+msgid "Defense:"
+msgstr "Защита:"
+
+msgid "Detecting network..."
+msgstr "Обнаружение сети..."
+
+msgid "Determined automatically from playstyle in recent matches."
+msgstr "Определяется автоматически по стилю игры за последние матчи."
+
+msgid "Disconnected"
+msgstr "Отключено"
+
+msgid "Dispatcher error"
+msgstr "Ошибка диспетчера"
+
+msgid "Dispatcher unavailable"
+msgstr "Диспетчер недоступен"
+
+msgid "Dispatcher: Auto"
+msgstr "Диспетчер: Авто"
+
+msgid "Dispatcher: Offline"
+msgstr "Диспетчер: Оффлайн"
+
+msgid "Drone & Throw"
+msgstr "Дроном и броском"
+
+msgid "Drone collision:"
+msgstr "Коллизия дронов:"
+
+msgid "Duel supports at most 2 players"
+msgstr "В Дуэли максимум 2 игрока"
+
+msgid "ENet • Cloud"
+msgstr "ENet • Облако"
+
+msgid "Enter room code (for example, OBI-581)"
+msgstr "Введите код комнаты (например, OBI-581)"
+
+msgid "Enter the 3 digits of the room code (e.g., 581)"
+msgstr "Введите 3 цифры кода комнаты (например, 581)"
+
+msgid "Enter the 3-digit room code from the host (e.g., 581), or paste the full code from clipboard."
+msgstr "Введите 3-значный код комнаты, который прислал хост (например, 581), или вставьте полный код из буфера обмена."
+
+msgid "Exploding ball"
+msgstr "Взрывающийся мяч"
+
+msgid "FALL"
+msgstr "ПАДЕНИЕ"
+
+msgid "FIND MATCH"
+msgstr "НАЧАТЬ ПОИСК"
+
+msgid "FREE"
+msgstr "СВОБ."
+
+msgid "FREE FLIGHT  •  GOD MODE: %s"
+msgstr "СВОБОДНЫЙ ПОЛЁТ  •  GOD MODE: %s"
+
+msgid "FREEZE"
+msgstr "ЗАМОР."
+
+msgid "FREEZE TAG  •  ROUND %d/%d  [TAB]"
+msgstr "ЗАМОРОЗКА  •  РАУНД %d/%d  [TAB]"
+
+msgid "FREEZE TAG: BLUE TEAM WINS!"
+msgstr "ЗАМОРОЗКА: ПОБЕДИЛА СИНЯЯ КОМАНДА!"
+
+msgid "FREEZE TAG: DRAW!"
+msgstr "ЗАМОРОЗКА: НИЧЬЯ!"
+
+msgid "FREEZE TAG: ORANGE TEAM WINS!"
+msgstr "ЗАМОРОЗКА: ПОБЕДИЛА ОРАНЖЕВАЯ КОМАНДА!"
+
+msgid "FREEZES"
+msgstr "ЗАМОРОЗКИ"
+
+msgid "FULL"
+msgstr "ПОЛНАЯ"
+
+msgid "Failed to connect to server"
+msgstr "Не удалось подключиться к серверу"
+
+msgid "Failed to create private room (code %d)"
+msgstr "Не удалось создать закрытую комнату (код %d)"
+
+msgid "Failed to create room (code %d)"
+msgstr "Не удалось создать комнату (код %d)"
+
+msgid "Failed to create socket: code %d"
+msgstr "Ошибка создания сокета: код %d"
+
+msgid "Failed to host server: code %d"
+msgstr "Ошибка создания сервера: код %d"
+
+msgid "Failed to open connection to room %s (code %d)"
+msgstr "Не удалось открыть соединение с комнатой %s (код %d)"
+
+msgid "Fatigue:"
+msgstr "Усталость:"
+
+msgid "Fill empty slots with bots"
+msgstr "Заполнить свободные слоты ботами"
+
+msgid "First-person view:"
+msgstr "Вид от 1-го лица:"
+
+msgid "Football 1v1"
+msgstr "Футбол 1 на 1"
+
+msgid "Football 2v2"
+msgstr "Футбол 2 на 2"
+
+msgid "Football 4v4"
+msgstr "Футбол 4 на 4"
+
+msgid "For a stable online connection, disable VPN (you can keep Radmin VPN for the LAN tab)."
+msgstr "Для стабильной игры через интернет отключите VPN (Radmin VPN для вкладки «Локальная сеть» можно оставить)."
+
+msgid "Free Flight"
+msgstr "Свободный полёт"
+
+msgid "Free Flight (up to 8)"
+msgstr "Свободный полёт (до 8)"
+
+msgid "Freeze Tag (up to 4v4)"
+msgstr "Заморозка (до 4v4)"
+
+msgid "Friends can join the room even after flight starts"
+msgstr "Друзья могут подключиться в комнату даже после старта полёта"
+
+msgid "GOAL! %s team scored! %d : %d"
+msgstr "ГОЛ! %s команда забила! %d : %d"
+
+msgid "GOALS"
+msgstr "ГОЛЫ"
+
+msgid "Goal:"
+msgstr "Гол:"
+
+msgid "HOST CONTROLS"
+msgstr "ЗАДАЁТ ХОСТ"
+
+msgid "HOST SERVER"
+msgstr "СОЗДАТЬ СЕРВЕР (ХОСТ)"
+
+msgid "HOST SERVER (LAN / VPN)"
+msgstr "СОЗДАТЬ СЕРВЕР (LAN / VPN)"
+
+msgid "HUNTER TIME (S)"
+msgstr "ВРЕМЯ ОХОТНИКОМ (С)"
+
+msgid "HUNTERS"
+msgstr "ОХОТНИКИ"
+
+msgid "Hitbox color:"
+msgstr "Цвет хитбокса:"
+
+msgid "Host"
+msgstr "Хост"
+
+msgid "Host IP (e.g., 26.202.x.x or 127.0.0.1)"
+msgstr "IP хоста (например: 26.202.x.x или 127.0.0.1)"
+
+msgid "Host IP address (Radmin VPN 26.x.x.x, LAN, or OBI-XXX code)"
+msgstr "IP-адрес хоста (Radmin VPN 26.x.x.x, LAN или код OBI-XXX)"
+
+msgid "Host IP: 127.0.0.1"
+msgstr "IP хоста: 127.0.0.1"
+
+msgid "Host automatically transferred to %s (best connection & PC: %d%%)"
+msgstr "Хост автоматически передан %s (лучшее соединение и ПК: %d%%)"
+
+msgid "Host did not respond to the WebRTC request (signaling timeout).\nMake sure the room is still open and both players are connected to the cloud. If a VPN is enabled, try turning it off."
+msgstr "Хост не ответил на WebRTC-запрос (таймаут сигналинга).\nПроверьте, что комната ещё открыта и оба игрока подключены к облаку. Если включён VPN — попробуйте отключить его."
+
+msgid "Host has already loaded into the map and is playing"
+msgstr "Хост уже загрузился на карту и играет"
+
+msgid "Host left the game"
+msgstr "Хост покинул игру"
+
+msgid "Host: %s  •  %s"
+msgstr "Хост: %s  •  %s"
+
+msgid "Invite code"
+msgstr "Код приглашения"
+
+msgid "Invulnerability (God Mode)"
+msgstr "Бессмертие (God Mode)"
+
+msgid "JOIN BY CODE →"
+msgstr "ВОЙТИ ПО КОДУ →"
+
+msgid "JOIN WITH FRIEND CODE"
+msgstr "ВОЙТИ ПО КОДУ ДРУГА"
+
+msgid "JOIN →"
+msgstr "ВОЙТИ →"
+
+msgid "KICK"
+msgstr "УДАЛИТЬ"
+
+msgid "KICK PLAYER"
+msgstr "УДАЛИТЬ ИГРОКА"
+
+msgid "KNOCKOUT"
+msgstr "ВЫБИЛ МЯЧ"
+
+msgid "KO"
+msgstr "СБИЛ"
+
+msgid "Kick player \"%s\" from the room?"
+msgstr "Удалить игрока «%s» из комнаты?"
+
+msgid "Kick player from room"
+msgstr "Удалить игрока из комнаты"
+
+msgid "LAN / IP"
+msgstr "Локальная сеть / IP"
+
+msgid "LEAVE"
+msgstr "ВЫЙТИ"
+
+msgid "LOBBY // 1V1 DUEL"
+msgstr "ЛОББИ // ДУЭЛЬ 1 НА 1"
+
+msgid "LOBBY // FPV FOOTBALL"
+msgstr "ЛОББИ // FPV-ФУТБОЛ"
+
+msgid "LOBBY // FREE FLIGHT"
+msgstr "ЛОББИ // СВОБОДНЫЙ ПОЛЁТ"
+
+msgid "LOBBY // FREEZE TAG"
+msgstr "ЛОББИ // ЗАМОРОЗКА"
+
+msgid "LOBBY CHAT"
+msgstr "ЧАТ ЛОББИ"
+
+msgid "Latency (RTT) to host: %d ms"
+msgstr "Задержка (RTT) до хоста: %d мс"
+
+msgid "Leave freely • bots allowed"
+msgstr "Свободный выход • можно с ботами"
+
+msgid "Leaving = Leave loss • no bots"
+msgstr "Выход в катке = Лив • без ботов"
+
+msgid "Local Dispatcher (Auto)"
+msgstr "Локальный диспетчер (Авто)"
+
+msgid "MAIN MENU"
+msgstr "В ГЛАВНОЕ МЕНЮ"
+
+msgid "MATCH ENDED"
+msgstr "МАТЧ ЗАВЕРШЁН"
+
+msgid "MATCH LOBBY"
+msgstr "ЛОББИ МАТЧА"
+
+msgid "MATCH SCOREBOARD [TAB]"
+msgstr "ТАБЛИЦА МАТЧА [TAB]"
+
+msgid "MATCH SETTINGS"
+msgstr "НАСТРОЙКИ МАТЧА"
+
+msgid "Map: %s"
+msgstr "Карта: %s"
+
+msgid "Match has already ended."
+msgstr "Матч уже завершён."
+
+msgid "Match is full — no free slots left"
+msgstr "Матч заполнен — свободных мест нет"
+
+msgid "Match type"
+msgstr "Тип игры"
+
+msgid "Maximum %d players"
+msgstr "Максимум %d игроков"
+
+msgid "Maximum prey slowdown from fatigue (0% — disabled)"
+msgstr "Максимальное замедление добычи от усталости (0% — усталость отключена)"
+
+msgid "Measuring latency (RTT) to host..."
+msgstr "Замер задержки (RTT) до хоста..."
+
+msgid "Message... (Enter — send, Esc — close)"
+msgstr "Сообщение... (Enter — отправить, Esc — закрыть)"
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "Mode: 1v1 Duel"
+msgstr "Режим: Дуэль 1 на 1"
+
+msgid "Mode: Football (click to choose 1V1 / 2V2 / 4V4)"
+msgstr "Режим: Футбол (нажмите для выбора 1V1 / 2V2 / 4V4)"
+
+msgid "Mode: Freeze Tag (up to 4v4)"
+msgstr "Режим: Заморозка (до 4 на 4)"
+
+msgid "Mode: LOBBY"
+msgstr "Режим: ЛОББИ"
+
+msgid "NICK"
+msgstr "НИК"
+
+msgid "NICK:"
+msgstr "НИК:"
+
+msgid "No Duel maps"
+msgstr "Нет карт типа «Дуэль»"
+
+msgid "No data"
+msgstr "Нет данных"
+
+msgid "No maps"
+msgstr "Нет карт"
+
+msgid "No players in the room"
+msgstr "Нет игроков в комнате"
+
+msgid "No public rooms available right now"
+msgstr "Открытых комнат сейчас нет"
+
+msgid "No public rooms match the selected filters"
+msgstr "Открытых комнат по выбранным фильтрам нет"
+
+msgid "Not all players have selected a team"
+msgstr "Не все игроки выбрали команду"
+
+msgid "Not ready"
+msgstr "Не готов"
+
+msgid "OFF"
+msgstr "ВЫКЛ"
+
+msgid "ON"
+msgstr "ВКЛ"
+
+msgid "ON BLUE"
+msgstr "СИНИМ"
+
+msgid "ON ORANGE"
+msgstr "ОРАНЖ"
+
+msgid "ORANGE TEAM"
+msgstr "ОРАНЖЕВАЯ КОМАНДА"
+
+msgid "ORANGE TEAM  •  %s  •  Hunt time: %s"
+msgstr "ОРАНЖЕВАЯ КОМАНДА  •  %s  •  Время охоты: %s"
+
+msgid "ORANGE TEAM WINS!"
+msgstr "ПОБЕДИЛА ОРАНЖЕВАЯ КОМАНДА!"
+
+msgid "ORANGE • RUNNERS (Round 1)"
+msgstr "ОРАНЖЕВАЯ • УБЕГАЮЩИЕ (1-й раунд)"
+
+msgid "OUT"
+msgstr "АУТ"
+
+msgid "Offline (LAN active)"
+msgstr "Оффлайн (LAN активен)"
+
+msgid "Only Casual mode is available for Free Flight"
+msgstr "Для режима «Свободный полёт» доступна только Обычная игра"
+
+msgid "Open player card"
+msgstr "Открыть карточку игрока"
+
+msgid "Opponent"
+msgstr "Соперник"
+
+msgid "Opponent (%s) left the match — you were awarded a technical victory!"
+msgstr "Соперник (%s) покинул матч — вам засчитана техническая победа!"
+
+msgid "PASSES"
+msgstr "ПАСЫ"
+
+msgid "PASTE"
+msgstr "ВСТАВИТЬ"
+
+msgid "PING"
+msgstr "ПИНГ"
+
+msgid "PLAYER"
+msgstr "ИГРОК"
+
+msgid "PLAYERS // FREE FLIGHT (UP TO 8)"
+msgstr "УЧАСТНИКИ // СВОБОДНЫЙ ПОЛЁТ (ДО 8)"
+
+msgid "POSS."
+msgstr "ВЛАДЕНИЕ"
+
+msgid "PREY TIME (S)"
+msgstr "ВРЕМЯ ДОБЫЧЕЙ (С)"
+
+msgid "Pilot archetype: %s.\n%s"
+msgstr "Архетип пилота: %s.\n%s"
+
+msgid "Player"
+msgstr "Игрок"
+
+msgid "Player %d"
+msgstr "Игрок %d"
+
+msgid "Player nickname..."
+msgstr "Игровой ник..."
+
+msgid "Player respawn delay in Duel (1–10 sec)"
+msgstr "Время возрождения игроков в дуэли (1–10 сек)"
+
+msgid "Player_%d"
+msgstr "Игрок_%d"
+
+msgid "Players: %d/%d"
+msgstr "Игроков: %d/%d"
+
+msgid "Players: 1/10"
+msgstr "Игроков: 1/10"
+
+msgid "Private Room"
+msgstr "Закрытая комната"
+
+msgid "Private • %s"
+msgstr "Закрытая • %s"
+
+msgid "Public • %s"
+msgstr "Открытая • %s"
+
+msgid "QUICK MATCH"
+msgstr "БЫСТРЫЙ ПОИСК"
+
+msgid "Quick match search (click to start / cancel)"
+msgstr "Быстрый поиск игры (нажмите для старта / отмены)"
+
+msgid "Quick match stopped"
+msgstr "Быстрый поиск остановлен"
+
+msgid "RAM"
+msgstr "ТАРАН"
+
+msgid "RANDOM TEAM"
+msgstr "СЛУЧАЙНАЯ КОМАНДА"
+
+msgid "ROUNDS — BLUE: %d  |  ORANGE: %d   •   HUNT: %s / %s"
+msgstr "РАУНДЫ — СИНЯЯ: %d  |  ОРАНЖЕВАЯ: %d   •   ОХОТА: %s / %s"
+
+msgid "RUNNERS"
+msgstr "УБЕГАЮЩИЕ"
+
+msgid "Radius: "
+msgstr "Радиус: "
+
+msgid "Radmin VPN detected: %s\n(share this IP with your friend on Discord)"
+msgstr "Radmin VPN найден: %s\n(скиньте этот IP другу в Discord)"
+
+msgid "Radmin VPN play guide  ▲"
+msgstr "Инструкция по игре через Radmin VPN  ▲"
+
+msgid "Radmin VPN play guide  ▼"
+msgstr "Инструкция по игре через Radmin VPN  ▼"
+
+msgid "Ramp time:"
+msgstr "За время:"
+
+msgid "Ready for quick match"
+msgstr "Готов к быстрому поиску"
+
+msgid "Ready: %d / %d"
+msgstr "Готово к матчу: %d / %d"
+
+msgid "Reconnecting..."
+msgstr "Переподключение..."
+
+msgid "Recovers 5%/s after 3s rest"
+msgstr "Отдых 5%/с после 3 с покоя"
+
+msgid "Refresh (%.1fs)"
+msgstr "Обновить (%.1fс)"
+
+msgid "Refresh list"
+msgstr "Обновить список"
+
+msgid "Respawn CD:"
+msgstr "КД респауна:"
+
+msgid "Results of %d rounds (%d : %d)"
+msgstr "Итоги %d раундов (%d : %d)"
+
+msgid "Roles (Prey / Hunter) are assigned randomly at match start"
+msgstr "Роли (Добыча / Охотник) распределяются случайно при старте матча"
+
+msgid "Room"
+msgstr "Комната"
+
+msgid "Room List"
+msgstr "Список комнат"
+
+msgid "Room List (%d)"
+msgstr "Список комнат (%d)"
+
+msgid "Room closed due to host inactivity (AFK)."
+msgstr "Комната закрыта из-за неактивности хоста (АФК)."
+
+msgid "Room host (local ping 0 ms)"
+msgstr "Хост комнаты (локальный пинг 0 мс)"
+
+msgid "Room mode"
+msgstr "Режим комнаты"
+
+msgid "Room name (optional)..."
+msgstr "Название комнаты (необязательно)..."
+
+msgid "Room type: CASUAL MATCH"
+msgstr "Режим комнаты: ОБЫЧНАЯ ИГРА"
+
+msgid "Room type: SERIOUS MATCH (bots disabled, leaving = Leave loss)"
+msgstr "Режим комнаты: СЕРЬЁЗНАЯ ИГРА (боты отключены, выход в катке = Лив)"
+
+msgid "Room with code %s was not found or is closed."
+msgstr "Комната с кодом %s не найдена или закрыта."
+
+msgid "Room with code %s was not found."
+msgstr "Комната с кодом %s не найдена."
+
+msgid "Rooms: %d"
+msgstr "Комнат: %d"
+
+msgid "Rooms: 0"
+msgstr "Комнат: 0"
+
+msgid "Round score: %d : %d  •  Total hunt time: Blue %.1fs / Orange %.1fs"
+msgstr "Счёт по раундам: %d : %d  •  Суммарное время охоты: Синие %.1fс / Оранжевые %.1fс"
+
+msgid "Round:"
+msgstr "Раунд:"
+
+msgid "SAVES"
+msgstr "РАЗМОРОЗКИ"
+
+msgid "SCORE"
+msgstr "СЧЁТ"
+
+msgid "SELECT FOOTBALL FORMAT"
+msgstr "ВЫБЕРИТЕ ФОРМАТ ФУТБОЛА"
+
+msgid "SELECT MODE"
+msgstr "ВЫБЕРИТЕ РЕЖИМ"
+
+msgid "SERIOUS"
+msgstr "СЕРЬЁЗНАЯ"
+
+msgid "SERIOUS MATCH"
+msgstr "СЕРЬЁЗНАЯ ИГРА"
+
+msgid "START MATCH"
+msgstr "НАЧАТЬ МАТЧ"
+
+msgid "STEAL"
+msgstr "ПЕРЕХВАТ"
+
+msgid "STEALS"
+msgstr "ПЕРЕХВАТЫ"
+
+msgid "STEP 1: Radmin VPN"
+msgstr "ШАГ 1: Radmin VPN"
+
+msgid "STEP 2: Discord Network"
+msgstr "ШАГ 2: Сеть из Discord"
+
+msgid "STEP 3: Connect"
+msgstr "ШАГ 3: Подключение"
+
+msgid "Search cancelled"
+msgstr "Поиск отменён"
+
+msgid "Search cancelled: match type changed"
+msgstr "Поиск отменён: сменён тип игры"
+
+msgid "Search cancelled: mode changed"
+msgstr "Поиск отменён: сменён режим"
+
+msgid "Searching (%s)..."
+msgstr "Поиск (%s)..."
+
+msgid "Searching for an open room or opponent..."
+msgstr "Поиск открытой комнаты или соперника..."
+
+msgid "Searching for players... (%02d:%02d)"
+msgstr "Поиск игроков... (%02d:%02d)"
+
+msgid "Searching for room %s..."
+msgstr "Поиск комнаты %s..."
+
+msgid "Select a Duel map"
+msgstr "Выберите карту типа «Дуэль»"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Serious"
+msgstr "Серьёзная"
+
+msgid "Serious match: leaving mid-match = Leave loss, no bots"
+msgstr "Серьёзная игра: выход в катке = поражение («Лив»), без ботов"
+
+msgid "Serious — leaving = Leave loss, no bots"
+msgstr "Серьёзная — выход в катке = Лив, без ботов"
+
+msgid "Showing: %d of %d"
+msgstr "Показано: %d из %d"
+
+msgid "Slow down"
+msgstr "Не так быстро"
+
+msgid "Smart auto-refresh: runs only on this tab while the game window is focused."
+msgstr "Экономное автообновление: работает только на этой вкладке, когда окно игры активно."
+
+msgid "Spawn pitch:"
+msgstr "Наклон при старте:"
+
+msgid "Sphere rings:"
+msgstr "Кольца сфер:"
+
+msgid "Standard Arena"
+msgstr "Стандартная арена"
+
+msgid "Start or cancel quick match search"
+msgstr "Запустить или отменить быстрый поиск матча"
+
+msgid "Starting zone radius (0 = auto from map bounds)"
+msgstr "Стартовый радиус зоны (0 = авто от границ карты)"
+
+msgid "Steal the ball directly on contact instead of knocking it loose"
+msgstr "Прямой перехват мяча при контакте вместо выбивания"
+
+msgid "System"
+msgstr "Система"
+
+msgid "TEAM TOTAL:"
+msgstr "ИТОГО КОМАНДА:"
+
+msgid "TECHNICAL VICTORY — "
+msgstr "ТЕХНИЧЕСКАЯ ПОБЕДА — "
+
+msgid "TO LOBBY"
+msgstr "В ЛОББИ"
+
+msgid "The entire opposing team left the match — technical victory awarded!"
+msgstr "Вся команда соперников покинула матч — засчитана техническая победа!"
+
+msgid "The room code will be copied to clipboard automatically."
+msgstr "Код комнаты автоматически скопируется в буфер обмена."
+
+msgid "The room is hidden from the public list. You will get a short code like OBI-581 to invite friends."
+msgstr "Комната скрыта из общего списка. Вы получите короткий код вида OBI-581, чтобы пригласить друзей."
+
+msgid "Tiebreaker — hunter time: Blue %.1fs vs Orange %.1fs"
+msgstr "Тайбрейкер — время охоты: Синие %.1fс vs Оранжевые %.1fс"
+
+msgid "Time until the room auto-closes if the host is inactive"
+msgstr "Время до автозакрытия комнаты при бездействии хоста"
+
+msgid "Time:"
+msgstr "Время:"
+
+msgid "Timeout (%ds): server did not respond.\nCheck that the host lobby is open."
+msgstr "Таймаут (%d с): сервер не ответил.\nПроверьте, открыто ли лобби у хоста."
+
+msgid "Touch hitbox:"
+msgstr "Хитбокс касания:"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Unique player code: #%s.\nBound to the profile key (AuthorCrypto) to distinguish the real pilot from an impersonator."
+msgstr "Уникальный код игрока: #%s.\nПривязан к личному ключу профиля (AuthorCrypto) и помогает отличить настоящего пилота от двойника с таким же ником."
+
+msgid "VPN detected: %s"
+msgstr "VPN найден: %s"
+
+msgid "Version mismatch: you have v%s, host has v%s. Please install the host's version."
+msgstr "Версии не совпадают: у вас v%s, у хоста v%s. Установите версию хоста."
+
+msgid "WINNER"
+msgstr "ПОБЕДИЛ ИГРОК"
+
+msgid "WITH SCORE"
+msgstr "СО СЧЁТОМ"
+
+msgid "WRECK"
+msgstr "АВАРИЯ"
+
+msgid "Waiting"
+msgstr "Ждёт"
+
+msgid "Waiting for all players to be ready"
+msgstr "Ожидание готовности всех игроков"
+
+msgid "When enabled, drones take no crash damage; when disabled, respawn in 2s"
+msgstr "При включении дроны не теряют HP при ударах; при выключении — возрождение за 2 с"
+
+msgid "When the hunter tags the prey, the prey explodes"
+msgstr "Когда охотник догоняет добычу, добыча взрывается"
+
+msgid "Write a message..."
+msgstr "Написать сообщение..."
+
+msgid "You"
+msgstr "Вы"
+
+msgid "You are CLIENT • 1v1 Duel (random roles)"
+msgstr "Вы КЛИЕНТ • Дуэль 1 на 1 (роли случайны)"
+
+msgid "You are CLIENT • Free Flight"
+msgstr "Вы КЛИЕНТ • Свободный полёт"
+
+msgid "You are CLIENT • Freeze Tag (role-switching rounds)"
+msgstr "Вы КЛИЕНТ • Заморозка (раунды со сменой ролей)"
+
+msgid "You are HOST • 1v1 Duel (random roles)"
+msgstr "Вы ХОСТ • Дуэль 1 на 1 (роли случайны)"
+
+msgid "You are HOST • Free Flight (friends can join anytime)"
+msgstr "Вы ХОСТ • Свободный полёт (вход друзей на лету)"
+
+msgid "You are HOST • Freeze Tag (Blue = Hunters in Round 1)"
+msgstr "Вы ХОСТ • Заморозка (Синие = Охотники в 1-м раунде)"
+
+msgid "You are a room CLIENT"
+msgstr "Вы КЛИЕНТ комнаты"
+
+msgid "You are the room HOST"
+msgstr "Вы ХОСТ комнаты"
+
+msgid "You were kicked from the room by the host."
+msgstr "Вы были удалены из комнаты создателем."
+
+msgid "Your IP (LAN): %s\n(for direct internet play use tabs 1–2 or Radmin VPN)"
+msgstr "Ваш IP (LAN): %s\n(для игры по прямому IP через интернет используйте вкладки 1–2 или Radmin VPN)"
+
+msgid "Your network avatar (configured in Settings → Avatar)"
+msgstr "Ваша сетевая аватарка (настраивается в Настройках → Аватарка)"
+
+msgid "Zone always visible:"
+msgstr "Зона всегда видна:"
+
+msgid "Zone color:"
+msgstr "Цвет зоны:"
+
+msgid "Zone distance:"
+msgstr "Дальность зоны:"
+
+msgid "Zone opacity:"
+msgstr "Прозрачность зоны:"
+
+msgid "[Checked on load]"
+msgstr "[Проверка при загрузке]"
+
+msgid "[Map read error]"
+msgstr "[Ошибка чтения карты]"
+
+msgid "[OVERTIME]"
+msgstr "[ОВЕРТАЙМ]"
+
+msgid "[Signature OK | ID: %s | Code: %s]"
+msgstr "[Подпись OK | ID: %s | Код: %s]"
+
+msgid "[Standard]"
+msgstr "[Стандартная]"
+
+msgid "[Unsigned | Code: %s]"
+msgstr "[Без подписи | Код: %s]"
+
+msgid "[WARNING: tampered/invalid signature! Code: %s]"
+msgstr "[ВНИМАНИЕ: подмена/подпись нарушена! Код: %s]"
+
+msgid "[color=#ffff66]IP %s copied to clipboard![/color]\n"
+msgstr "[color=#ffff66]IP %s скопирован в буфер обмена![/color]\n"
+
+msgid "wss://obi94-lobby.your-name.workers.dev (empty = local auto mode)"
+msgstr "wss://obi94-lobby.ваш-ник.workers.dev (пусто = локальный авто-режим)"
+
+msgid "— Recent servers —"
+msgstr "— Недавние серверы —"
+
+msgid "• Download radmin-vpn.com (both players)\n• Enable the virtual adapter"
+msgstr "• Скачайте radmin-vpn.com (оба игрока)\n• Включите виртуальный адаптер"
+
+msgid "• Host clicks Host Server and shares IP (26.x.x.x)\n• Port: 7777 UDP • Local: 127.0.0.1"
+msgstr "• Хост жмёт «Создать» и скидывает IP (26.x.x.x)\n• Порт: 7777 UDP • Локально: 127.0.0.1"
+
+msgid "• Open obi94's Discord server\n• Copy network/password → Join"
+msgstr "• Откройте Discord автора obi94\n• Скопируйте сеть/пароль → «Присоединиться»"
+
+msgid "… ms"
+msgstr "… мс"
+
+msgid "→ JOIN TEAM"
+msgstr "→ ВСТУПИТЬ В КОМАНДУ"
+
+msgid "⏸ Paused (window unfocused)"
+msgstr "⏸ Пауза (окно не активно)"
+
+msgid "● Auto %ds"
+msgstr "● Авто %dс"
+
+msgid "● Auto 4s"
+msgstr "● Авто 4с"
+
+msgid "● LAN auto"
+msgstr "● LAN авто"
+
+msgid "● Updated (%ds)"
+msgstr "● Обновлено (%dс)"
+
+msgid "⚡ TECHNICAL VICTORY: %s"
+msgstr "⚡ ТЕХНИЧЕСКАЯ ПОБЕДА: %s"
+
+msgid "✓ COPIED"
+msgstr "✓ СКОПИРОВАНО"
+
+msgid "✓ Copied"
+msgstr "✓ Скопировано"
+
+msgid "✓ IP %s copied to clipboard!"
+msgstr "✓ IP %s скопирован в буфер обмена!"
+
+msgid "✓ Match found! Connecting..."
+msgstr "✓ Матч найден! Подключение..."
+
+msgid "✓ READY"
+msgstr "✓ ГОТОВ"
+
+msgid "✓ YOU ARE HERE"
+msgstr "✓ ВЫ В ЭТОЙ КОМАНДЕ"
+
+msgid "✕ NOT READY"
+msgstr "✕ НЕ ГОТОВ"

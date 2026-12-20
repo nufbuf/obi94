@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/components/hud_plate.gd" id="1_hp"]
+
+[node name="HudPlate" type="PanelContainer"]
+theme_type_variation = &"PanelHud"
+script = ExtResource("1_hp")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="CaptionLabel" type="Label" parent="VBox"]
+layout_mode = 2
+theme_type_variation = &"LabelHudCaption"
+text = "SPEED"
+
+[node name="ValueRow" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="NumberLabel" type="Label" parent="VBox/ValueRow"]
+layout_mode = 2
+theme_type_variation = &"LabelHudNumber"
+text = "142"
+
+[node name="UnitLabel" type="Label" parent="VBox/ValueRow"]
+layout_mode = 2
+size_flags_vertical = 8
+theme_type_variation = &"LabelValue"
+text = "KM/H"

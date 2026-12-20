@@ -1,0 +1,1753 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: obi94\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "\nIn trash • Days until deletion: %d"
+msgstr "\nВ корзине • Осталось дней до удаления: %d"
+
+msgid "  %s   |   Games: %d (%.1f%%)   |   Winrate: %.1f%%"
+msgstr "  %s   |   Игр: %d (%.1f%%)   |   Винрейт: %.1f%%"
+
+msgid " [Bot]"
+msgstr " [Бот]"
+
+msgid " [UNVERIFIED]"
+msgstr " [НЕ ПОДТВЕРЖДЁН]"
+
+msgid " · Editor test"
+msgstr " · Тест редактора"
+
+msgid " · Training (workshop)"
+msgstr " · Тренировка (мастерская)"
+
+msgid " • Hunt time: %.1fs / %.1fs"
+msgstr " • Время охоты: %.1fс / %.1fс"
+
+msgid " • Pilot: %s"
+msgstr " • Пилот: %s"
+
+msgid " • Score %d:%d"
+msgstr " • Счёт %d:%d"
+
+msgid " • Showing your sticks (opponent data is not shared)"
+msgstr " • Показаны ваши стики (данные соперника не передаются)"
+
+msgid "%.0f%% — balanced pace"
+msgstr "%.0f%% — сбалансированный темп"
+
+msgid "%.0f%% — gentle pace"
+msgstr "%.0f%% — аккуратный темп"
+
+msgid "%.0f%% — high pace"
+msgstr "%.0f%% — высокий темп"
+
+msgid "%.1f KB"
+msgstr "%.1f КБ"
+
+msgid "%.1f MB"
+msgstr "%.1f МБ"
+
+msgid "%.1f s"
+msgstr "%.1f с"
+
+msgid "%.1f s / match"
+msgstr "%.1f с / матч"
+
+msgid "%.1f s/r"
+msgstr "%.1f с/р"
+
+msgid "%.2f / match"
+msgstr "%.2f / матч"
+
+msgid "%.2f /m"
+msgstr "%.2f /м"
+
+msgid "%.2f crash/min"
+msgstr "%.2f краш/мин"
+
+msgid "%.2f frz/match"
+msgstr "%.2f зам/матч"
+
+msgid "%d B"
+msgstr "%d Б"
+
+msgid "%d games in mode"
+msgstr "%d игр в режиме"
+
+msgid "%d h %02d min"
+msgstr "%d ч %02d мин"
+
+msgid "%d map(s) exceed the size limit (>%d MB or >%d objects) — auto-render disabled to prevent freezes."
+msgstr "Для %d карт(ы) превышен лимит размера (>%d МБ или >%d объектов) — авто-рендер отключён для защиты от зависания."
+
+msgid "%d min"
+msgstr "%d мин"
+
+msgid "%d of %d"
+msgstr "%d из %d"
+
+msgid "%d of %d games"
+msgstr "%d из %d игр"
+
+msgid "%d pts/min"
+msgstr "%d очк/мин"
+
+msgid "%d pts/r"
+msgstr "%d очк/р"
+
+msgid "%dW – %dL – %dD • %.0f%% winrate"
+msgstr "%dW – %dL – %dD • %.0f%% побед"
+
+msgid "(%s) ORG."
+msgstr "(%s) ОРАНЖ."
+
+msgid "*.* ; All files"
+msgstr "*.* ; Все файлы"
+
+msgid "*.jpg,*.jpeg ; JPEG image"
+msgstr "*.jpg,*.jpeg ; JPEG изображение"
+
+msgid "*.key ; Author key (*.key)"
+msgstr "*.key ; Ключ автора (*.key)"
+
+msgid "*.obimap ; OBI-FPV Map"
+msgstr "*.obimap ; Карта OBI-FPV"
+
+msgid "*.png ; PNG image"
+msgstr "*.png ; PNG изображение"
+
+msgid "*.png,*.jpg,*.jpeg,*.webp,*.bmp,*.tga,*.svg ; Images (*.png, *.jpg, *.jpeg, *.webp, *.bmp, *.tga, *.svg)"
+msgstr "*.png,*.jpg,*.jpeg,*.webp,*.bmp,*.tga,*.svg ; Изображения (*.png, *.jpg, *.jpeg, *.webp, *.bmp, *.tga, *.svg)"
+
+msgid "*.webp ; WebP image"
+msgstr "*.webp ; WebP изображение"
+
+msgid "+ CREATE MAP"
+msgstr "+ СОЗДАТЬ КАРТУ"
+
+msgid "+ PLAYER"
+msgstr "+ ИГРОК"
+
+msgid "+1f"
+msgstr "+1к"
+
+msgid "+5s"
+msgstr "+5с"
+
+msgid "-1f"
+msgstr "-1к"
+
+msgid "-5s"
+msgstr "-5с"
+
+msgid "1 pass"
+msgstr "1 проход"
+
+msgid "1st person"
+msgstr "1-е лицо"
+
+msgid "30 days"
+msgstr "30 дней"
+
+msgid "3D VIEW"
+msgstr "3D-ВИД"
+
+msgid "3rd person"
+msgstr "3-е лицо"
+
+msgid "7 days"
+msgstr "7 дней"
+
+msgid "A"
+msgstr "П"
+
+msgid "A freeze or crash was detected with raised limits — all limits have been automatically reset to defaults."
+msgstr "Обнаружено зависание или аварийное закрытие при повышенных лимитах — все лимиты автоматически сброшены к стандартным."
+
+msgid "ASSISTS / MATCH"
+msgstr "ПАСЫ / МАТЧ"
+
+msgid "AUTHOR: %s"
+msgstr "АВТОР: %s"
+
+msgid "AUTHORSHIP & KEY"
+msgstr "АВТОРСТВО И КЛЮЧ"
+
+msgid "AUTO-RECORD REPLAYS"
+msgstr "АВТОЗАПИСЬ ПОВТОРОВ"
+
+msgid "AVG THROTTLE"
+msgstr "СРЕДНИЙ ГАЗ"
+
+msgid "Add player (name or code, Enter)…"
+msgstr "Добавить игрока (ник или код, Enter)…"
+
+msgid "All"
+msgstr "Все"
+
+msgid "All dates"
+msgstr "Все даты"
+
+msgid "All maps"
+msgstr "Все карты"
+
+msgid "All maps (total flight)"
+msgstr "Все карты (общий налёт)"
+
+msgid "All time"
+msgstr "Всё время"
+
+msgid "All time (all days & maps)"
+msgstr "Всё время (все дни и карты)"
+
+msgid "All-Round Ace"
+msgstr "Ас универсал"
+
+msgid "Archetype: %s"
+msgstr "Архетип: %s"
+
+msgid "Are you sure you want to exit\nto the match replays menu?"
+msgstr "Вы уверены, что хотите выйти\nв меню записей матчей?"
+
+msgid "Assists"
+msgstr "Пасы"
+
+msgid "Author code (e.g. B4E1-9F20 or B4E19F20)…"
+msgstr "Код автора (напр. B4E1-9F20 или B4E19F20)…"
+
+msgid "Author code unavailable"
+msgstr "Код автора отсутствует"
+
+msgid "Author code: %s"
+msgstr "Код автора: %s"
+
+msgid "Author code: %s\nAuthor: %s\nClick to copy"
+msgstr "Код автора: %s\nАвтор: %s\nНажмите, чтобы скопировать"
+
+msgid "Author: %s"
+msgstr "Автор: %s"
+
+msgid "Auto-deleted after 7 days"
+msgstr "Автоудаление через 7 дней"
+
+msgid "Auto-record all matches"
+msgstr "Автозапись всех игр"
+
+msgid "Avg close-range time (<5 m): %.1f s"
+msgstr "Среднее время в упор (<5 м): %.1f с"
+
+msgid "Avg match: %s"
+msgstr "Ср. матч: %s"
+
+msgid "Avg per round"
+msgstr "Ср. за раунд"
+
+msgid "BACKUP PRIVATE KEY"
+msgstr "БЭКАП ЛИЧНОГО КЛЮЧА"
+
+msgid "BLUE (%s)"
+msgstr "СИНИЕ (%s)"
+
+msgid "Back to preview"
+msgstr "Вернуться к рендеру"
+
+msgid "Backup author key (never share this file!)"
+msgstr "Резервная копия ключа автора (никому не передавайте файл!)"
+
+msgid "Blue"
+msgstr "Синие"
+
+msgid "Blue %d : %d Orange (%s)"
+msgstr "Синие %d : %d Оранжевые (%s)"
+
+msgid "Blue wins!"
+msgstr "Победа Синих!"
+
+msgid "Building cards… %d / %d"
+msgstr "Построение карточек… %d / %d"
+
+msgid "Building replay map and drones..."
+msgstr "Сборка карты и дронов повтора..."
+
+msgid "Building trajectories (%d / %d)..."
+msgstr "Построение траекторий (%d / %d)..."
+
+msgid "Building trajectories and objects..."
+msgstr "Построение траекторий и объектов..."
+
+msgid "By duration"
+msgstr "По длительности"
+
+msgid "By name (A-Z)"
+msgstr "По названию (А-Я)"
+
+msgid "CANCEL SELECT"
+msgstr "ОТМЕНА ВЫБОРА"
+
+msgid "CAP"
+msgstr "ПОИМ"
+
+msgid "CHANGE FOLDER…"
+msgstr "СМЕНИТЬ ПАПКУ…"
+
+msgid "CHOOSE ANOTHER FOLDER"
+msgstr "УКАЗАТЬ ДРУГУЮ ПАПКУ"
+
+msgid "CLEAR ALL"
+msgstr "ОЧИСТИТЬ ВСЁ"
+
+msgid "CLEAR ALL STICK STATS?"
+msgstr "ОЧИСТИТЬ ВСЮ СТАТИСТИКУ СТИКОВ?"
+
+msgid "CLOSE"
+msgstr "ЗАКРЫТЬ"
+
+msgid "CLOSE <5 M"
+msgstr "В УПОР <5 М"
+
+msgid "COMPLETION"
+msgstr "ДОИГРАНО"
+
+msgid "CONTROL HINTS"
+msgstr "ПОДСКАЗКИ УПРАВЛЕНИЯ"
+
+msgid "CONVERSION"
+msgstr "РЕАЛИЗАЦИЯ"
+
+msgid "COPIED!"
+msgstr "СКОПИРОВАНО!"
+
+msgid "COPY MY AUTHOR ID"
+msgstr "СКОПИРОВАТЬ МОЙ ID АВТОРА"
+
+msgid "CREATE & OPEN"
+msgstr "СОЗДАТЬ И ОТКРЫТЬ"
+
+msgid "CUSTOM PREVIEW"
+msgstr "СВОЁ ПРЕВЬЮ"
+
+msgid "Camera field of view (FOV 50° - 130°)"
+msgstr "Угол обзора камеры (FOV 50° - 130°)"
+
+msgid "Camera flight speed in free cam mode"
+msgstr "Скорость полёта камеры в свободном режиме"
+
+msgid "Camera: %s [V]"
+msgstr "Камера: %s [V]"
+
+msgid "Camera: 1ST PERSON [V]"
+msgstr "Камера: 1-Е ЛИЦО [V]"
+
+msgid "Cannot change the Standard Arena preview"
+msgstr "Нельзя изменить превью стандартной арены"
+
+msgid "Cannot upload preview for this map"
+msgstr "Нельзя загрузить превью для этой карты"
+
+msgid "Capture bonus: +%d"
+msgstr "Бонус поимки: +%d"
+
+msgid "Captures"
+msgstr "Поимки"
+
+msgid "Clear…"
+msgstr "Очистить…"
+
+msgid "Click a map to filter stats by it"
+msgstr "Клик по карте фильтрует статистику по ней"
+
+msgid "Click for preview"
+msgstr "Кликните для предпросмотра"
+
+msgid "Click to open full map preview"
+msgstr "Нажмите, чтобы открыть полный предпросмотр карты"
+
+msgid "Click to open full replay preview"
+msgstr "Нажмите, чтобы открыть полный предпросмотр повтора"
+
+msgid "Clinical Finisher"
+msgstr "Хладнокровный финишёр"
+
+msgid "Close <5 m"
+msgstr "Упор <5 м"
+
+msgid "Close-Range Master"
+msgstr "Мастер ближнего боя"
+
+msgid "Closes distance fast and finishes the target"
+msgstr "Быстро сокращает дистанцию и дожимает жертву"
+
+msgid "Clutch"
+msgstr "Клатч"
+
+msgid "Clutch Duelist"
+msgstr "Клатч-дуэлянт"
+
+msgid "Clutch Player"
+msgstr "Клатч-игрок"
+
+msgid "Compare ✕"
+msgstr "Сравнение ✕"
+
+msgid "Compare: %s%s ✕"
+msgstr "Сравнение: %s%s ✕"
+
+msgid "Confidently converts rounds into team wins"
+msgstr "Уверенно доводит раунды до победы команды"
+
+msgid "Controller"
+msgstr "Пульт"
+
+msgid "Controller / Gamepad"
+msgstr "Пульт / Геймпад"
+
+msgid "Controller / Gamepad (All shows controller)"
+msgstr "Пульт / Геймпад (при «Все» показан пульт)"
+
+msgid "Controls possession and drives the attack"
+msgstr "Долго контролирует мяч и ведёт темп атаки"
+
+msgid "Controls:"
+msgstr "Управление:"
+
+msgid "Conversion"
+msgstr "Реализация"
+
+msgid "Copy author code (%s)"
+msgstr "Скопировать код автора (%s)"
+
+msgid "Copy map code (%s)"
+msgstr "Скопировать код карты (%s)"
+
+msgid "Corrupted JSON"
+msgstr "Повреждённый JSON"
+
+msgid "Corrupted file (too short)"
+msgstr "Файл повреждён (слишком короткий)"
+
+msgid "Corrupted metadata header"
+msgstr "Повреждён заголовок метаданных"
+
+msgid "Crash / Takedown"
+msgstr "Авария / Сбитие"
+
+msgid "Created: %s"
+msgstr "Дата создания: %s"
+
+msgid "Current"
+msgstr "Текущий"
+
+msgid "Current session"
+msgstr "Текущая сессия"
+
+msgid "Custom preview removed. Loading 3D view…"
+msgstr "Своё превью удалено. Загрузка 3D-вида…"
+
+msgid "D"
+msgstr "СМ"
+
+msgid "D "
+msgstr "Д "
+
+msgid "DELETE"
+msgstr "УДАЛИТЬ"
+
+msgid "DELETE FOREVER"
+msgstr "УДАЛИТЬ НАВСЕГДА"
+
+msgid "DELETE STICK STATS"
+msgstr "УДАЛЕНИЕ СТАТИСТИКИ СТИКОВ"
+
+msgid "DESCRIPTION:"
+msgstr "ОПИСАНИЕ:"
+
+msgid "DESELECT ALL"
+msgstr "СНЯТЬ ВЫДЕЛЕНИЕ"
+
+msgid "DOWNLOAD"
+msgstr "СКАЧАТЬ"
+
+msgid "DUEL  ·  %s"
+msgstr "ДУЭЛЬ  ·  %s"
+
+msgid "Date: 30 days"
+msgstr "Дата: 30 дней"
+
+msgid "Date: 7 days"
+msgstr "Дата: 7 дней"
+
+msgid "Date: Any"
+msgstr "Дата: Любая"
+
+msgid "Date: Custom…"
+msgstr "Дата: Конкретная…"
+
+msgid "Date: Today"
+msgstr "Дата: Сегодня"
+
+msgid "Day %s"
+msgstr "День %s"
+
+msgid "Day: %s (%s)"
+msgstr "День: %s (%s)"
+
+msgid "Days until deletion: %d"
+msgstr "Осталось дней до удаления: %d"
+
+msgid "Deaths"
+msgstr "Смерти"
+
+msgid "Decides close matches and endings in favor"
+msgstr "Решает плотные матчи и концовки в свою пользу"
+
+msgid "Delete selected stick data"
+msgstr "Удалить выбранные данные стиков"
+
+msgid "Delete stick heatmap data?\n\nScope: %s\nDevice: %s\nSize: %s (%d ticks)\n\nThis action cannot be undone.\nMatch stats (wins, goals, rating) will not change."
+msgstr "Удалить данные тепловой карты стиков?\n\nОбласть: %s\nУстройство: %s\nОбъём: %s (%d тиков)\n\nЭто действие нельзя отменить.\nСтатистика матчей (победы, голы, рейтинг) не изменится."
+
+msgid "Deletion unavailable: profile signature is unverified"
+msgstr "Удаление недоступно: подпись профиля не подтверждена"
+
+msgid "Display scale of the player list on the left"
+msgstr "Размер отображения списка игроков слева"
+
+msgid "Done!"
+msgstr "Готово!"
+
+msgid "Downloaded: %s"
+msgstr "Скачано: %s"
+
+msgid "Draw"
+msgstr "Ничья"
+
+msgid "Drone %d"
+msgstr "Дрон %d"
+
+msgid "Duel"
+msgstr "Дуэль"
+
+msgid "Duration: Any"
+msgstr "Длительность: Любая"
+
+msgid "Duration: Over (>)"
+msgstr "Длительность: Больше (>)"
+
+msgid "Duration: Under (<)"
+msgstr "Длительность: Меньше (<)"
+
+msgid "EDIT"
+msgstr "РЕДАКТИРОВАТЬ"
+
+msgid "ERROR: %s"
+msgstr "ОШИБКА: %s"
+
+msgid "EXIT"
+msgstr "ВЫЙТИ"
+
+msgid "EXIT REPLAY"
+msgstr "ВЫХОД ИЗ ДЕМКИ"
+
+msgid "Editor test"
+msgstr "Тест в редакторе"
+
+msgid "Elusive"
+msgstr "Неуловимый"
+
+msgid "Elusive Runner"
+msgstr "Неуловимый беглец"
+
+msgid "Empty author_id"
+msgstr "Пустой author_id"
+
+msgid "Empty file"
+msgstr "Пустой файл"
+
+msgid "Empty payload"
+msgstr "Пустой payload"
+
+msgid "Enemy takedown"
+msgstr "Сбитие соперника"
+
+msgid "Enter new map name…"
+msgstr "Введите название новой карты…"
+
+msgid "Error: %s"
+msgstr "Ошибка: %s"
+
+msgid "Escapes pursuers and holds the gap"
+msgstr "Уходит от преследователей и держит отрыв"
+
+msgid "Evasion"
+msgstr "Уклонение"
+
+msgid "Even balance (%.0f%% roll / %.0f%% pitch)"
+msgstr "Ровный баланс (%.0f%% крен / %.0f%% тангаж)"
+
+msgid "Event"
+msgstr "Событие"
+
+msgid "F"
+msgstr "Ф"
+
+msgid "FAVORITE MODE"
+msgstr "ЛЮБИМЫЙ РЕЖИМ"
+
+msgid "FLIGHT CLEANLINESS"
+msgstr "ЧИСТОТА ПОЛЁТА"
+
+msgid "FOOTBALL  %d : %d  ·  %s"
+msgstr "ФУТБОЛ  %d : %d  ·  %s"
+
+msgid "FORM (LAST 10)"
+msgstr "ФОРМА (ПОСЛЕДНИЕ 10)"
+
+msgid "FREEZE TAG  %d : %d  ·  %s"
+msgstr "ЗАМОРОЗКА  %d : %d  ·  %s"
+
+msgid "FRZ"
+msgstr "ЗАМ"
+
+msgid "Failed to get AuthorCrypto key"
+msgstr "Не удалось получить ключ AuthorCrypto"
+
+msgid "Failed to load key"
+msgstr "Не удалось загрузить ключ"
+
+msgid "Failed to load replay"
+msgstr "Не удалось загрузить повтор"
+
+msgid "Failed to load replay: %s\n\nPress ESC to exit"
+msgstr "Ошибка загрузки демки: %s\n\nНажмите ESC для выхода"
+
+msgid "Failed to open file"
+msgstr "Не удалось открыть файл"
+
+msgid "Failed to open file for writing: %s"
+msgstr "Не удалось открыть файл для записи: %s"
+
+msgid "Failed to read metadata"
+msgstr "Не удалось прочитать метаданные"
+
+msgid "Failed to read profile data"
+msgstr "Ошибка чтения данных профиля"
+
+msgid "Failed to read replay"
+msgstr "Не удалось прочитать демку"
+
+msgid "Failed to read replay: %s"
+msgstr "Ошибка чтения повтора: %s"
+
+msgid "Failed to render"
+msgstr "Не удалось отрендерить"
+
+msgid "Failed to save"
+msgstr "Не удалось сохранить"
+
+msgid "Failed to save key"
+msgstr "Не удалось сохранить ключ"
+
+msgid "Failed to sign profile"
+msgstr "Не удалось подписать профиль"
+
+msgid "File not found"
+msgstr "Файл не найден"
+
+msgid "File read error"
+msgstr "Ошибка чтения файла"
+
+msgid "File size: %s"
+msgstr "Размер файла: %s"
+
+msgid "Filters"
+msgstr "Фильтры"
+
+msgid "Filters (%d)"
+msgstr "Фильтры (%d)"
+
+msgid "Finished"
+msgstr "Завершено"
+
+msgid "Flies clean and rarely waits on respawn"
+msgstr "Летает чисто и почти не тратит время на респаун"
+
+msgid "Flies clean without unnecessary crashes"
+msgstr "Летает чисто без лишних аварий"
+
+msgid "Fly: %d"
+msgstr "Полёт: %d"
+
+msgid "Fly: 150"
+msgstr "Полёт: 150"
+
+msgid "Fly: 888"
+msgstr "Полёт: 888"
+
+msgid "Folder has %d maps (limit %d) — showing the first %d. Remove extra maps from the folder."
+msgstr "В папке %d карт (лимит %d) — показаны первые %d. Очистите папку от лишних карт."
+
+msgid "Folder has %d replays (limit %d) — loaded the first %d. Remove old recordings from the folder."
+msgstr "В папке %d повторов (лимит %d) — загружены первые %d. Очистите папку от лишних записей."
+
+msgid "Football"
+msgstr "Футбол"
+
+msgid "Frame: %.1f ms · Draw: %d · Objects: %d · VRAM: %.0f MB"
+msgstr "Кадр: %.1f мс · Draw: %d · Объектов: %d · VRAM: %.0f МБ"
+
+msgid "Free cam"
+msgstr "Свободная"
+
+msgid "Free cam: RMB + WASD, Space / Shift, Scroll"
+msgstr "Свободный: ПКМ + WASD, Пробел / Shift, Колёсико"
+
+msgid "Free camera"
+msgstr "Свободная камера"
+
+msgid "Freezes"
+msgstr "Заморозки"
+
+msgid "Freezes / Saves"
+msgstr "Заморозок / Спасений"
+
+msgid "Frequent"
+msgstr "Часто"
+
+msgid "Frost Hunter"
+msgstr "Морозный охотник"
+
+msgid "G"
+msgstr "Г"
+
+msgid "GOALS / MATCH"
+msgstr "ГОЛЫ / МАТЧ"
+
+msgid "Games: %d  •  Winrate: %.1f%%"
+msgstr "Игр: %d  •  Винрейт: %.1f%%"
+
+msgid "Games: %d • Winrate: %.1f%%"
+msgstr "Игр: %d • Винрейт: %.1f%%"
+
+msgid "Goal scored by %s team!"
+msgstr "Гол забила %s команда!"
+
+msgid "Goal!"
+msgstr "Гол!"
+
+msgid "Goals"
+msgstr "Голы"
+
+msgid "Goals / Assists"
+msgstr "Голы / Пасы"
+
+msgid "Goals / match"
+msgstr "Голов / матч"
+
+msgid "HUNT."
+msgstr "ОХОТ."
+
+msgid "Heaviest first"
+msgstr "Сначала тяжёлые"
+
+msgid "Heavy map"
+msgstr "Тяжёлая карта"
+
+msgid "Heavy map (%d objects, %s)"
+msgstr "Тяжёлая карта (%d объектов, %s)"
+
+msgid "Heavy map —\nauto-render skipped"
+msgstr "Карта тяжёлая —\nавто-рендер отменён"
+
+msgid "High conversion of possession into goals"
+msgstr "Высокая реализация владений в забитые мячи"
+
+msgid "High level across every aspect of the game"
+msgstr "Высокий уровень во всех компонентах игры"
+
+msgid "Hints ▸"
+msgstr "Подсказки ▸"
+
+msgid "Hints ▾"
+msgstr "Подсказки ▾"
+
+msgid "Hunter"
+msgstr "Охотник"
+
+msgid "Hunter / Runner"
+msgstr "Охотник / Беглец"
+
+msgid "IMPORT MAP (.obimap)"
+msgstr "ИМПОРТ КАРТЫ (.obimap)"
+
+msgid "Ice Ace"
+msgstr "Ледяной ас"
+
+msgid "Image is too large (max. 25 MB)"
+msgstr "Изображение слишком тяжёлое (макс. 25 МБ)"
+
+msgid "In trash • Days until deletion: %d"
+msgstr "В корзине • Осталось дней до удаления: %d"
+
+msgid "Incomplete signature envelope"
+msgstr "Неполный конверт подписи"
+
+msgid "Invalid image"
+msgstr "Некорректное изображение"
+
+msgid "Invalid signature"
+msgstr "Недействительная подпись"
+
+msgid "Iron Pilot"
+msgstr "Железный пилот"
+
+msgid "K"
+msgstr "У"
+
+msgid "KB+M"
+msgstr "Клавомышь"
+
+msgid "Keeps a high scoring pace in both roles"
+msgstr "Держит высокий темп набора очков в обеих ролях"
+
+msgid "Key restored! Your ID: %s"
+msgstr "Ключ восстановлен! Ваш ID: %s"
+
+msgid "Key saved: %s (keep it secret!)"
+msgstr "Ключ сохранён: %s (храните в секрете!)"
+
+msgid "Kills"
+msgstr "Убийства"
+
+msgid "LOAD PREVIEW"
+msgstr "ЗАГРУЗИТЬ ПРЕВЬЮ"
+
+msgid "Last %d d."
+msgstr "Последние %d дн."
+
+msgid "Last 7 days"
+msgstr "Последние 7 дней"
+
+msgid "Lens distortion strength (0% - 100%)"
+msgstr "Сила искажения объектива (0% - 100%)"
+
+msgid "Lightest first"
+msgstr "Сначала лёгкие"
+
+msgid "Limit exceeded\n(%d obj., %s)"
+msgstr "Превышен лимит\n(%d объ., %s)"
+
+msgid "List: %d%%"
+msgstr "Список: %d%%"
+
+msgid "List: 150%"
+msgstr "Список: 150%"
+
+msgid "List: 888%"
+msgstr "Список: 888%"
+
+msgid "Loading maps…"
+msgstr "Загрузка карт…"
+
+msgid "Loading maps… %d / %d"
+msgstr "Загрузка карт… %d / %d"
+
+msgid "Loading new replays…"
+msgstr "Загрузка новых повторов…"
+
+msgid "Loading replays…"
+msgstr "Загрузка повторов…"
+
+msgid "Loading replays… %d / %d"
+msgstr "Загрузка повторов… %d / %d"
+
+msgid "Loading…"
+msgstr "Загрузка…"
+
+msgid "Low data (~%d sec) — fly longer for an accurate map"
+msgstr "Мало данных (~%d сек) — полетайте дольше для точной карты"
+
+msgid "M "
+msgstr "М "
+
+msgid "MANAGE"
+msgstr "УПРАВЛЕНИЕ"
+
+msgid "MAP"
+msgstr "КАРТА"
+
+msgid "MAP CODE"
+msgstr "КОД КАРТЫ"
+
+msgid "MAP DETAILS ▸"
+msgstr "ПОДРОБНОСТИ КАРТЫ ▸"
+
+msgid "MAP DETAILS ▾"
+msgstr "ПОДРОБНОСТИ КАРТЫ ▾"
+
+msgid "MAP TRASH"
+msgstr "КОРЗИНА КАРТ"
+
+msgid "MAP: %s"
+msgstr "КАРТА: %s"
+
+msgid "MAPS"
+msgstr "КАРТЫ"
+
+msgid "MAPS FOLDER & IMPORT"
+msgstr "ПАПКА И ИМПОРТ КАРТ"
+
+msgid "MATCH"
+msgstr "МАТЧ"
+
+msgid "MATCH SUMMARY"
+msgstr "СВОДКА МАТЧА"
+
+msgid "MATCHES PLAYED"
+msgstr "СЫГРАНО МАТЧЕЙ"
+
+msgid "MINIMIZE"
+msgstr "СВЕРНУТЬ"
+
+msgid "MOVE TO TRASH"
+msgstr "В КОРЗИНУ"
+
+msgid "Make map obstacles semi-transparent to see through walls"
+msgstr "Сделать препятствия на карте полупрозрачными для удобного обзора сквозь стены"
+
+msgid "Map"
+msgstr "Карта"
+
+msgid "Map code (e.g. A3F9-8C12 or A3F98C12)…"
+msgstr "Код карты (напр. A3F9-8C12 или A3F98C12)…"
+
+msgid "Map code copied: %s"
+msgstr "Код карты скопирован: %s"
+
+msgid "Map code not saved in replay"
+msgstr "Код карты не сохранён в повторе"
+
+msgid "Map code unavailable"
+msgstr "Код карты отсутствует"
+
+msgid "Map code: %s"
+msgstr "Код карты: %s"
+
+msgid "Map code: %s\nClick to copy"
+msgstr "Код карты: %s\nНажмите, чтобы скопировать"
+
+msgid "Map imported"
+msgstr "Карта импортирована"
+
+msgid "Map unavailable"
+msgstr "Карта недоступна"
+
+msgid "Map ✕"
+msgstr "Карта ✕"
+
+msgid "Map: %s ✕"
+msgstr "Карта: %s ✕"
+
+msgid "Map: %s%s • All-time flight: %s • %s"
+msgstr "Карта: %s%s • Налёт за всё время: %s • %s"
+
+msgid "Maps folder: %s"
+msgstr "Папка карт: %s"
+
+msgid "Match date: %s"
+msgstr "Дата игры: %s"
+
+msgid "Match: %s (%s)"
+msgstr "Матч: %s (%s)"
+
+msgid "Matches played: %d of 3"
+msgstr "Сыграно матчей: %d из 3"
+
+msgid "Minimal crashes even at top pace"
+msgstr "Минимальное число крашей даже на предельном темпе"
+
+msgid "More pitch (%.0f%% / %.0f%%)"
+msgstr "Больше тангажа (%.0f%% / %.0f%%)"
+
+msgid "More roll (%.0f%% / %.0f%%)"
+msgstr "Больше крена (%.0f%% / %.0f%%)"
+
+msgid "Move match recording to trash?\n(It will be automatically deleted after 7 days)\n\nMap: %s\nDate: %s"
+msgstr "Переместить запись матча в корзину?\n(Через 7 дней она удалится автоматически)\n\nКарта: %s\nДата: %s"
+
+msgid "New Map"
+msgstr "Новая карта"
+
+msgid "Newest first"
+msgstr "Сначала новые"
+
+msgid "Next angle"
+msgstr "Следующий ракурс"
+
+msgid "No data for period"
+msgstr "Нет данных за период"
+
+msgid "No data to delete"
+msgstr "Нет данных для удаления"
+
+msgid "No description."
+msgstr "Описание отсутствует."
+
+msgid "No flights in the current session yet"
+msgstr "В текущей сессии ещё не было полётов"
+
+msgid "No live ticks for selected pilot in replay"
+msgstr "В повторе нет живых тиков выбранного пилота"
+
+msgid "No matches for selected filters"
+msgstr "Нет матчей по выбранным фильтрам"
+
+msgid "No matches played on maps for selected filters yet"
+msgstr "Пока нет сыгранных матчей на картах по выбранным фильтрам"
+
+msgid "No matching replays found."
+msgstr "Подходящих повторов не найдено."
+
+msgid "No roster data"
+msgstr "Нет данных о составе"
+
+msgid "None selected"
+msgstr "Не выбран"
+
+msgid "Not an OBI replay file"
+msgstr "Не является файлом демки OBI"
+
+msgid "ONLINE"
+msgstr "СЕТЕВАЯ"
+
+msgid "ONLINE PLAY"
+msgstr "СЕТЕВАЯ ИГРА"
+
+msgid "OPEN FOLDER"
+msgstr "ОТКРЫТЬ ПАПКУ"
+
+msgid "OPEN MAPS FOLDER"
+msgstr "ОТКРЫТЬ ПАПКУ КАРТ"
+
+msgid "OPEN →"
+msgstr "ОТКРЫТЬ →"
+
+msgid "ORG."
+msgstr "ОРАНЖ."
+
+msgid "OVERVIEW"
+msgstr "ОБЗОР"
+
+msgid "Objects: %d"
+msgstr "Объектов: %d"
+
+msgid "Objects: %s"
+msgstr "Объектов: %s"
+
+msgid "Oldest first"
+msgstr "Сначала старые"
+
+msgid "Online · Casual"
+msgstr "Сетевая · Обычная"
+
+msgid "Online · Serious"
+msgstr "Сетевая · Серьёзная"
+
+msgid "Only the map author can change cover images"
+msgstr "Только автор карты может менять загруженные на обложку фото"
+
+msgid "Only the map author can remove cover images"
+msgstr "Только автор карты может удалять загруженные на обложку фото"
+
+msgid "Orange"
+msgstr "Оранжевые"
+
+msgid "Orange wins!"
+msgstr "Победа Оранжевых!"
+
+msgid "Overall pilot activity"
+msgstr "Общая активность пилота"
+
+msgid "Overall pilot activity (all airborne flights) • Independent of mode and map • %s"
+msgstr "Общая активность пилота (все полёты в воздухе) • Не зависит от режима и карты • %s"
+
+msgid "Overview"
+msgstr "Обзор"
+
+msgid "PERIOD:"
+msgstr "ПЕРИОД:"
+
+msgid "PILOT ARCHETYPE"
+msgstr "АРХЕТИП ПИЛОТА"
+
+msgid "PLAYER DESTROYED"
+msgstr "ИГРОК УМЕР"
+
+msgid "PLAYER SIGNATURE: UNVERIFIED"
+msgstr "ПОДПИСЬ ИГРОКА: НЕ ПОДТВЕРЖДЕНА"
+
+msgid "PLAYER SIGNATURE: VERIFIED"
+msgstr "ПОДПИСЬ ИГРОКА: ПОДТВЕРЖДЕНА"
+
+msgid "PLAYER STATS"
+msgstr "СТАТИСТИКА ИГРОКОВ"
+
+msgid "PTS"
+msgstr "ОЧК"
+
+msgid "Part added to library (in editor: Templates tab)"
+msgstr "Деталь добавлена в библиотеку (в редакторе: вкладка шаблонов)"
+
+msgid "Pass to ally"
+msgstr "Пас союзнику"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Period:"
+msgstr "Период:"
+
+msgid "Permanently delete map \"%s\"? This cannot be undone."
+msgstr "Удалить карту «%s» без возможности восстановления?"
+
+msgid "Permanently delete replay \"%s\"? This cannot be undone."
+msgstr "Удалить повтор «%s» без возможности восстановления?"
+
+msgid "Pilot %d"
+msgstr "Пилот %d"
+
+msgid "Pilot:"
+msgstr "Пилот:"
+
+msgid "Pilot: %s"
+msgstr "Пилот: %s"
+
+msgid "Pilot: —"
+msgstr "Пилот: —"
+
+msgid "Play"
+msgstr "Старт"
+
+msgid "Play at least 3 matches to reveal your style"
+msgstr "Сыграй минимум 3 матча, чтобы проявился стиль"
+
+msgid "Play your first match"
+msgstr "Сыграйте первый матч"
+
+msgid "Player #%d"
+msgstr "Игрок #%d"
+
+msgid "Player 1"
+msgstr "Игрок 1"
+
+msgid "Player 2"
+msgstr "Игрок 2"
+
+msgid "Player code: %s"
+msgstr "Код игрока: %s"
+
+msgid "Players ▸"
+msgstr "Игроки ▸"
+
+msgid "Players ▾"
+msgstr "Игроки ▾"
+
+msgid "Playmaker"
+msgstr "Диспетчер"
+
+msgid "Points"
+msgstr "Очки"
+
+msgid "Possession"
+msgstr "Владение"
+
+msgid "Possession conversion: %.1f%%"
+msgstr "Конверсия владения мячом: %.1f%%"
+
+msgid "Possession: %.1f s/m"
+msgstr "Владение: %.1f с/м"
+
+msgid "Preparing map previews, please wait…"
+msgstr "Уважаемый игрок, идёт подготовка превью карт, пожалуйста, подождите…"
+
+msgid "Preview updated successfully (%d)"
+msgstr "Превью успешно обновлено (%d шт.)"
+
+msgid "Previous (dashed)"
+msgstr "Прошлый (пунктир)"
+
+msgid "Previous angle"
+msgstr "Предыдущий ракурс"
+
+msgid "Primary goal threat — finishes chances cleanly"
+msgstr "Главная угроза воротам — решает моменты голами"
+
+msgid "Profile is unverified"
+msgstr "Профиль не подтверждён"
+
+msgid "Protection: signed by author (ID: %s)"
+msgstr "Защита: подписана автором (ID: %s)"
+
+msgid "Protection: unsigned"
+msgstr "Защита: без подписи автора"
+
+msgid "Pts/round (%d r.)"
+msgstr "Очков/раунд (%d р.)"
+
+msgid "Pursuit Hunter"
+msgstr "Охотник-преследователь"
+
+msgid "Quickly finds and freezes runners"
+msgstr "Быстро находит и замораживает убегающих"
+
+msgid "RECENT MATCHES (ALL MODES)"
+msgstr "ПОСЛЕДНИЕ МАТЧИ (ВСЕ РЕЖИМЫ)"
+
+msgid "REFRESH"
+msgstr "ОБНОВИТЬ"
+
+msgid "RENDER"
+msgstr "ОТРЕНДЕРИТЬ"
+
+msgid "REPLAY DIAGNOSTICS"
+msgstr "ДИАГНОСТИКА РЕПЛЕЯ"
+
+msgid "REPLAY STICKS"
+msgstr "СТИКИ ДЕМКИ"
+
+msgid "REPLAY STICKS • %s%s (%d:%02d)"
+msgstr "СТИКИ ДЕМКИ • %s%s (%d:%02d)"
+
+msgid "REPLAY TRASH"
+msgstr "КОРЗИНА ПОВТОРОВ"
+
+msgid "RESET ALL"
+msgstr "СБРОСИТЬ ВСЕ"
+
+msgid "RESTORE"
+msgstr "ВОССТАНОВИТЬ"
+
+msgid "RESTORE KEY FROM FILE"
+msgstr "ВОССТАНОВИТЬ КЛЮЧ ИЗ ФАЙЛА"
+
+msgid "RIGHT STICK BALANCE"
+msgstr "БАЛАНС ПРАВОГО СТИКА"
+
+msgid "ROUNDS"
+msgstr "РАУНДЫ"
+
+msgid "RUN."
+msgstr "УБЕГ."
+
+msgid "Rarely gets caught by hunters"
+msgstr "Почти не попадается охотникам под удар"
+
+msgid "Reading and unpacking replay"
+msgstr "Чтение и распаковка повтора"
+
+msgid "Reading replay file..."
+msgstr "Чтение файла повтора..."
+
+msgid "Reads the pitch and dishes key assists"
+msgstr "Видит поле и раздаёт результативные пасы"
+
+msgid "Recent first"
+msgstr "Сначала недавние"
+
+msgid "Remove filter for this player"
+msgstr "Убрать фильтр по этому игроку"
+
+msgid "Rendering 3D…"
+msgstr "Рендер 3D…"
+
+msgid "Rendering preview…"
+msgstr "Идёт рендер превью…"
+
+msgid "Replay"
+msgstr "Повтор"
+
+msgid "Replay filter:"
+msgstr "Фильтр повторов:"
+
+msgid "Replay limit (%d): %d old replay(s) automatically moved to trash."
+msgstr "Лимит повторов (%d): %d старых повторов автоматически перемещено в корзину."
+
+msgid "Replay path not specified"
+msgstr "Путь к демке не указан"
+
+msgid "Replay playback speed (0.10x – 4.00x, step 0.05x)"
+msgstr "Скорость воспроизведения повтора (0.10x – 4.00x, шаг 0.05x)"
+
+msgid "Replay:"
+msgstr "Повтор:"
+
+msgid "Replay: %s%s%s%s • Duration: %d:%02d"
+msgstr "Повтор: %s%s%s%s • Длительность: %d:%02d"
+
+msgid "Rescuer"
+msgstr "Спасатель"
+
+msgid "Reset playback speed to 1.00x"
+msgstr "Сбросить скорость воспроизведения на 1.00x"
+
+msgid "Resolution exceeds 16K limit (%dx%d)"
+msgstr "Разрешение превышает лимит 16K (%dx%d)"
+
+msgid "Restore author key"
+msgstr "Восстановление ключа автора"
+
+msgid "Results table"
+msgstr "Таблица результатов"
+
+msgid "Role swaps"
+msgstr "Смены ролей"
+
+msgid "Roll / Pitch"
+msgstr "Крен / Тангаж"
+
+msgid "Rookie"
+msgstr "Новичок"
+
+msgid "Round Tactician"
+msgstr "Тактик раундов"
+
+msgid "Rounds"
+msgstr "Раунды"
+
+msgid "Rounds won: %.1f%% • Avg hunt time: %.1f s"
+msgstr "Выиграно раундов: %.1f%% • Ср. время охоты: %.1f с"
+
+msgid "Rounds: Blue %d : %d Orange (%s)"
+msgstr "Раунды: Синие %d : %d Оранжевые (%s)"
+
+msgid "Runner"
+msgstr "Убегающий"
+
+msgid "S"
+msgstr "О"
+
+msgid "SELECT"
+msgstr "ВЫБРАТЬ"
+
+msgid "SELECT ALL"
+msgstr "ВЫБРАТЬ ВСЕ"
+
+msgid "SIGNATURE: UNVERIFIED"
+msgstr "ПОДПИСЬ: НЕ ПОДТВЕРЖДЁН"
+
+msgid "SIGNATURE: VERIFIED"
+msgstr "ПОДПИСЬ: ПОДТВЕРЖДЁН"
+
+msgid "SOLO"
+msgstr "СОЛО"
+
+msgid "SOLO PLAY"
+msgstr "ОДИНОЧНАЯ ИГРА"
+
+msgid "STICKS"
+msgstr "СТИКИ"
+
+msgid "STORAGE FOLDER"
+msgstr "ПАПКА ХРАНЕНИЯ"
+
+msgid "STYLE PROFILE"
+msgstr "ПРОФИЛЬ СТИЛЯ"
+
+msgid "SUMMARY"
+msgstr "СВОДКА"
+
+msgid "SWP"
+msgstr "РОЛ"
+
+msgid "Save error"
+msgstr "Ошибка сохранения"
+
+msgid "Saves"
+msgstr "Спасения"
+
+msgid "Scale of the player list on the left (60% – 150%)"
+msgstr "Размер списка игроков слева (60% – 150%)"
+
+msgid "Score pace"
+msgstr "Темп очков"
+
+msgid "Search by map name…"
+msgstr "Поиск по названию карты…"
+
+msgid "Search map or code…"
+msgstr "Поиск карты или кода…"
+
+msgid "Search: Author code"
+msgstr "Поиск: Код автора"
+
+msgid "Search: Everywhere"
+msgstr "Поиск: Везде"
+
+msgid "Search: Map code"
+msgstr "Поиск: Код карты"
+
+msgid "Search: Name"
+msgstr "Поиск: Название"
+
+msgid "Search: name, map code, or author…"
+msgstr "Поиск: название, код карты или автора…"
+
+msgid "Select a map from the list first"
+msgstr "Сначала выберите карту из списка"
+
+msgid "Select a map from the list to attach a preview"
+msgstr "Выберите карту в списке, чтобы прикрепить превью"
+
+msgid "Select a replay from the list"
+msgstr "Выберите демку из списка"
+
+msgid "Select folder for saving replays"
+msgstr "Выберите папку для сохранения демок"
+
+msgid "Selected map"
+msgstr "Выбранная карта"
+
+msgid "Selected map (%s)"
+msgstr "Выбранная карта (%s)"
+
+msgid "Selected map has no code (resave it in the editor)"
+msgstr "У выбранной карты нет кода (пересохраните её в редакторе)"
+
+msgid "Selected maps: %d"
+msgstr "Выбрано карт: %d"
+
+msgid "Selected replays: %d"
+msgstr "Выбрано повторов: %d"
+
+msgid "Session"
+msgstr "Сессия"
+
+msgid "Setting up replay interface..."
+msgstr "Настройка интерфейса повтора..."
+
+msgid "Show flight trajectory lines for all players (dot color next to player name)"
+msgstr "Показать линии траектории полёта всех игроков за матч (цвет кружка рядом с именем игрока)"
+
+msgid "Show limit warning"
+msgstr "Показать предупреждение о лимитах"
+
+msgid "Show or hide the shrinking duel safe zone sphere"
+msgstr "Показать или скрыть сужающуюся сферу безопасной зоны дуэли"
+
+msgid "Show zone"
+msgstr "Отображение зоны"
+
+msgid "Signature error"
+msgstr "Ошибка подписи"
+
+msgid "Skipped %d replay(s) larger than %d MB — remove oversized files from the folder."
+msgstr "Пропущено %d повтор(ов) размером больше %d МБ — очистите папку от слишком больших файлов."
+
+msgid "Sniper Striker"
+msgstr "Снайпер-бомбардир"
+
+msgid "Solo"
+msgstr "Одиночная"
+
+msgid "Source & clear ▴"
+msgstr "Источник и очистка ▴"
+
+msgid "Source & clear ▾"
+msgstr "Источник и очистка ▾"
+
+msgid "Speed Tactician"
+msgstr "Скоростной тактик"
+
+msgid "Speed: %.2fx"
+msgstr "Скорость: %.2fx"
+
+msgid "Speed: 4.00x"
+msgstr "Скорость: 4.00x"
+
+msgid "Speed: 8.88x"
+msgstr "Скорость: 8.88x"
+
+msgid "Standard Arena preview is fixed"
+msgstr "Превью стандартной арены фиксировано"
+
+msgid "Stays composed in overtime and tight endings"
+msgstr "Не дрожит в овертайме и плотных концовках"
+
+msgid "Stays cool under critical proximity"
+msgstr "Хладнокровно выживает в критической близости"
+
+msgid "Steals"
+msgstr "Отборы"
+
+msgid "Stick heatmap for this replay"
+msgstr "Тепловая карта стиков за эту демку"
+
+msgid "Strength: %d%%"
+msgstr "Сила: %d%%"
+
+msgid "Strength: 100%"
+msgstr "Сила: 100%"
+
+msgid "Survival"
+msgstr "Выживаемость"
+
+msgid "THW"
+msgstr "РАЗМ"
+
+msgid "TOTAL FLIGHT TIME"
+msgstr "ВСЕГО НАЛЁТА"
+
+msgid "TRAINING"
+msgstr "ТРЕНИРОВКА"
+
+msgid "TRASH"
+msgstr "КОРЗИНА"
+
+msgid "TRASH (%d)"
+msgstr "КОРЗИНА (%d)"
+
+msgid "TRN."
+msgstr "ТРЕН."
+
+msgid "Takes decisive finishes right at the end"
+msgstr "Забирает решающие концовки на финише"
+
+msgid "Team"
+msgstr "Команда"
+
+msgid "Team Engine"
+msgstr "Мотор команды"
+
+msgid "Thaws frozen teammates on time"
+msgstr "Своевременно выручает замороженных союзников"
+
+msgid "Throttle / Yaw"
+msgstr "Газ / Рыскание"
+
+msgid "Tiebreak Master"
+msgstr "Мастер тайбрейков"
+
+msgid "Total assists: %d"
+msgstr "Всего пасов: %d"
+
+msgid "Total goals: %d"
+msgstr "Всего голов: %d"
+
+msgid "Total: %d"
+msgstr "Всего: %d"
+
+msgid "Training"
+msgstr "Тренировка"
+
+msgid "Trajectories"
+msgstr "Траектории"
+
+msgid "Transparent objects"
+msgstr "Прозрачные объекты"
+
+msgid "Trash is empty."
+msgstr "Корзина пуста."
+
+msgid "Trend: OFF"
+msgstr "Тренд: ВЫКЛ"
+
+msgid "Trend: ON"
+msgstr "Тренд: ВКЛ"
+
+msgid "Type: %s\nResult: %s\nDuration: %02d:%02d • Players: %d\nMap code: %s • Author code: %s%s"
+msgstr "Тип: %s\nИтог: %s\nДлительность: %02d:%02d • Игроки: %d\nКод карты: %s • Код автора: %s%s"
+
+msgid "Type: All"
+msgstr "Тип: Все"
+
+msgid "Type: Duel"
+msgstr "Тип: Дуэль"
+
+msgid "Type: Football"
+msgstr "Тип: Футбол"
+
+msgid "Type: Freeze"
+msgstr "Тип: Заморозка"
+
+msgid "Type: Free Flight"
+msgstr "Тип: Свободный полёт"
+
+msgid "UNVERIFIED"
+msgstr "НЕ ПОДТВЕРЖДЁН"
+
+msgid "Unfreezes"
+msgstr "Разморозки"
+
+msgid "Unknown"
+msgstr "Неизвестен"
+
+msgid "Unknown date"
+msgstr "Дата неизвестна"
+
+msgid "Unpacking map data..."
+msgstr "Распаковка данных карты..."
+
+msgid "Unpacking replay map"
+msgstr "Распаковка карты повтора"
+
+msgid "Unsupported replay version: %d"
+msgstr "Неподдерживаемая версия демки: %d"
+
+msgid "Very frequent (12+ passes)"
+msgstr "Очень часто (12+ проходов)"
+
+msgid "View / Layers ▸"
+msgstr "Вид / Слои ▸"
+
+msgid "View / Layers ▾"
+msgstr "Вид / Слои ▾"
+
+msgid "WINRATE"
+msgstr "ВИНРЕЙТ"
+
+msgid "WORKSHOP & EDITOR"
+msgstr "МАСТЕРСКАЯ И РЕДАКТОР"
+
+msgid "WORKSHOP MANAGEMENT"
+msgstr "УПРАВЛЕНИЕ МАСТЕРСКОЙ"
+
+msgid "Waiting for drone respawn in replay"
+msgstr "Ожидание респавна дрона на демке"
+
+msgid "Winner: %s!"
+msgstr "Победа: %s!"
+
+msgid "You have many or heavy maps, so rendering their previews takes a moment (%d / %d). The game is not frozen — previews are preparing, please wait…"
+msgstr "Уважаемый игрок, так как у вас много карт или они тяжёлые, требуется некоторое время для их рендера (%d / %d). Игра не зависла — просто идёт подготовка превью, пожалуйста, подождите…"
+
+msgid "Your Author ID copied: %s"
+msgstr "Ваш ID автора скопирован: %s"
+
+msgid "Your Author ID: %s"
+msgstr "Ваш ID автора: %s"
+
+msgid "Z"
+msgstr "З"
+
+msgid "ZSTD decompression error"
+msgstr "Ошибка распаковки ZSTD"
+
+msgid "[BLU]"
+msgstr "[СИН]"
+
+msgid "[BOT] "
+msgstr "[БОТ] "
+
+msgid "[CAS]"
+msgstr "[ОБ]"
+
+msgid "[DUEL]"
+msgstr "[ДУЭЛЬ]"
+
+msgid "[F3 / H] — Diagnostics & FPS"
+msgstr "[F3 / H] — Диагностика и FPS"
+
+msgid "[FRZ]"
+msgstr "[ЗАМ]"
+
+msgid "[FTB]"
+msgstr "[ФУТ]"
+
+msgid "[ORG]"
+msgstr "[ОРЖ]"
+
+msgid "[P] — Pause / Play"
+msgstr "[P] — Пауза / Воспроизведение"
+
+msgid "[SER]"
+msgstr "[СЕР]"
+
+msgid "[Tab] / [1..9] — Switch player"
+msgstr "[Tab] / [1..9] — Смена игрока"
+
+msgid "[V] Mode: %s"
+msgstr "[V] Режим: %s"
+
+msgid "[V] — Camera mode (1st / 3rd / Free)"
+msgstr "[V] — Режим камеры (1-е / 3-е / Свободный)"
+
+msgid "failed to save preview"
+msgstr "не удалось сохранить превью"
+
+msgid "match"
+msgstr "матча"
+
+msgid "no data"
+msgstr "нет данных"
+
+msgid "no matches"
+msgstr "нет матчей"
+
+msgid "no rounds"
+msgstr "нет раундов"
+
+msgid "~%d h %d min"
+msgstr "~%d ч %d мин"
+
+msgid "~%d min"
+msgstr "~%d мин"
+
+msgid "~%d sec"
+msgstr "~%d сек"
+
+msgid "— None (overall stats) —"
+msgstr "— Не выбран (общая статистика) —"
+
+msgid "— STABLE"
+msgstr "— СТАБИЛЬНО"
+
+msgid "← BACK"
+msgstr "← НАЗАД"
+
+msgid "← BACK TO MAPS"
+msgstr "← К СПИСКУ КАРТ"
+
+msgid "← BACK TO REPLAYS"
+msgstr "← К СПИСКУ ПОВТОРОВ"
+
+msgid "← BACK TO TRASH"
+msgstr "← В КОРЗИНУ"
+
+msgid "← MAIN MENU"
+msgstr "← ГЛАВНОЕ МЕНЮ"
+
+msgid "← Replay list"
+msgstr "← Список демок"
+
+msgid "▲ RISING"
+msgstr "▲ РАСТЁТ"
+
+msgid "▶ PLAY"
+msgstr "▶ ИГРАТЬ"
+
+msgid "▶ WATCH REPLAY"
+msgstr "▶ СМОТРЕТЬ ДЕМКУ"
+
+msgid "▼ FALLING"
+msgstr "▼ СПАД"
+
+msgid "○ AUTO-REC: OFF"
+msgstr "○ АВТОЗАПИСЬ: ВЫКЛ"
+
+msgid "● AUTO-REC: ON (%d/8)"
+msgstr "● АВТОЗАПИСЬ: ВКЛ (%d/8)"
+
+msgid "● AUTO-REC: ON (6/8)"
+msgstr "● АВТОЗАПИСЬ: ВКЛ (6/8)"
+
+msgid "✕ CLOSE"
+msgstr "✕ ЗАКРЫТЬ"
+
+msgid "❄ FREEZE TAG"
+msgstr "❄ ЗАМОРОЗКА"
+
+msgid "❄ FREEZE TAG • ROUND %d/%d"
+msgstr "❄ ЗАМОРОЗКА • РАУНД %d/%d"

@@ -1,0 +1,3331 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: obi94\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "  (current)"
+msgstr "  (сейчас)"
+
+msgid "  (non-remixable)"
+msgstr "  (не разбирается)"
+
+msgid "  [color=#C8FF1A][b]%s / %s / %s / %s[/b][/color] — move forward / back / left / right\n"
+msgstr "  [color=#C8FF1A][b]%s / %s / %s / %s[/b][/color] — полёт вперёд / назад / влево / вправо\n"
+
+msgid "  [color=#C8FF1A][b]%s / %s[/b][/color] — move / rotate gizmo   |   [color=#C8FF1A][b]%s[/b][/color] — object / world axes\n"
+msgstr "  [color=#C8FF1A][b]%s / %s[/b][/color] — перемещение / вращение гизмо   |   [color=#C8FF1A][b]%s[/b][/color] — оси объект / мир\n"
+
+msgid "  [color=#C8FF1A][b]%s / %s[/b][/color] — up / down\n"
+msgstr "  [color=#C8FF1A][b]%s / %s[/b][/color] — вверх / вниз\n"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] Build   ·   [color=#C8FF1A][b]%s[/b][/color] Brush   ·   [color=#C8FF1A][b]%s[/b][/color] Select   ·   [color=#C8FF1A][b]%s[/b][/color] Move   ·   [color=#C8FF1A][b]%s[/b][/color] Transform   ·   [color=#C8FF1A][b]%s[/b][/color] Delete   ·   [color=#C8FF1A][b]%s[/b][/color] Sculpt   ·   [color=#C8FF1A][b]%s[/b][/color] Ruler\n"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] Строить   ·   [color=#C8FF1A][b]%s[/b][/color] Кисть   ·   [color=#C8FF1A][b]%s[/b][/color] Выделение   ·   [color=#C8FF1A][b]%s[/b][/color] Перемещение   ·   [color=#C8FF1A][b]%s[/b][/color] Трансформ   ·   [color=#C8FF1A][b]%s[/b][/color] Удаление   ·   [color=#C8FF1A][b]%s[/b][/color] Пластика   ·   [color=#C8FF1A][b]%s[/b][/color] Линейка\n"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] or [color=#C8FF1A][b]RMB[/b][/color] on empty space — clear selection\n"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] или [color=#C8FF1A][b]ПКМ[/b][/color] мимо объекта — снять выделение\n"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] — brush (LMB paints the object or entire selection)"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] — кисть (ЛКМ красит объект или всё выделенное)"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] — drone test flight from camera (exit — [color=#C8FF1A][b]%s[/b][/color] or [color=#C8FF1A][b]Esc[/b][/color])"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] — тест-полёт на дроне из позиции камеры (выход — [color=#C8FF1A][b]%s[/b][/color] или [color=#C8FF1A][b]Esc[/b][/color])"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] — layers panel   |   [color=#C8FF1A][b]Esc[/b][/color] — editor menu"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] — окно слоёв   |   [color=#C8FF1A][b]Esc[/b][/color] — меню редактора"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] — rotate 15°   |   [color=#C8FF1A][b]%s[/b][/color] — grid snap on/off   |   [color=#C8FF1A][b]%s[/b][/color] — reset params\n"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] — поворот на 15°   |   [color=#C8FF1A][b]%s[/b][/color] — сетка вкл/выкл   |   [color=#C8FF1A][b]%s[/b][/color] — сброс параметров\n"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] — shape properties (light intensity & radius, dimensions)\n"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] — параметры фигуры (сила и радиус света, размеры)\n"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] — shapes & templates inventory   |   [color=#C8FF1A][b]%s[/b][/color] — templates\n"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] — инвентарь фигур и шаблонов   |   [color=#C8FF1A][b]%s[/b][/color] — шаблоны\n"
+
+msgid "  [color=#C8FF1A][b]%s[/b][/color] — toggle Speed 1 / Speed 2\n"
+msgstr "  [color=#C8FF1A][b]%s[/b][/color] — переключить Скорость 1 / Скорость 2\n"
+
+msgid "  [color=#C8FF1A][b]Arrows / PgUp / PgDn[/b][/color] — nudge selection   |   [color=#C8FF1A][b]%s[/b][/color] — paint   |   [color=#C8FF1A][b]%s[/b][/color] — delete\n"
+msgstr "  [color=#C8FF1A][b]Стрелки / PgUp / PgDn[/b][/color] — сдвиг выделенного   |   [color=#C8FF1A][b]%s[/b][/color] — покрасить   |   [color=#C8FF1A][b]%s[/b][/color] — удалить\n"
+
+msgid "  [color=#C8FF1A][b]Ctrl + %s / %s[/b][/color] — copy / paste   |   [color=#C8FF1A][b]Ctrl + %s[/b][/color] — undo   |   [color=#C8FF1A][b]Ctrl + %s[/b][/color] — redo\n"
+msgstr "  [color=#C8FF1A][b]Ctrl + %s / %s[/b][/color] — копировать / вставить   |   [color=#C8FF1A][b]Ctrl + %s[/b][/color] — отменить   |   [color=#C8FF1A][b]Ctrl + %s[/b][/color] — вернуть\n"
+
+msgid "  [color=#C8FF1A][b]Ctrl + %s[/b][/color] — group (with Shift — ungroup)   |   [color=#C8FF1A][b]Ctrl + %s[/b][/color] — bake"
+msgstr "  [color=#C8FF1A][b]Ctrl + %s[/b][/color] — сгруппировать (с Shift — разгруппировать)   |   [color=#C8FF1A][b]Ctrl + %s[/b][/color] — запечь"
+
+msgid "  [color=#C8FF1A][b]Ctrl + LMB[/b][/color] — select / deselect ([b]Alt + LMB[/b] — single object ignoring group)\n"
+msgstr "  [color=#C8FF1A][b]Ctrl + ЛКМ[/b][/color] — выделить / снять ([b]Alt + ЛКМ[/b] — один объект без группы)\n"
+
+msgid "  [color=#C8FF1A][b]Hold %s[/b][/color] — show drone silhouette at crosshair"
+msgstr "  [color=#C8FF1A][b]Зажать %s[/b][/color] — показать силуэт дрона у прицела"
+
+msgid "  [color=#C8FF1A][b]Hold LMB[/b][/color] (in Select mode) — quick select   |   [color=#C8FF1A][b]%s[/b][/color] — box select\n"
+msgstr "  [color=#C8FF1A][b]Зажать ЛКМ[/b][/color] (в режиме Выделения) — быстрое выделение   |   [color=#C8FF1A][b]%s[/b][/color] — рамка выделения\n"
+
+msgid "  [color=#C8FF1A][b]LMB[/b][/color] — place shape   |   [color=#C8FF1A][b]Wheel[/b][/color] — size ([b]Alt[/b] — height only)\n"
+msgstr "  [color=#C8FF1A][b]ЛКМ[/b][/color] — поставить фигуру   |   [color=#C8FF1A][b]Колесо[/b][/color] — размер ([b]Alt[/b] — только высота)\n"
+
+msgid "  [color=#C8FF1A][b]RMB (hold) + Mouse[/b][/color] — orbit camera\n"
+msgstr "  [color=#C8FF1A][b]ПКМ (зажать) + Мышь[/b][/color] — вращать камеру\n"
+
+msgid " goal."
+msgstr " ворота."
+
+msgid " hold"
+msgstr " зажать"
+
+msgid " · Seamless"
+msgstr " · Бесш."
+
+msgid " — cancel)"
+msgstr " — отмена)"
+
+msgid " — delete, "
+msgstr " — удалить, "
+
+msgid "%.3f s"
+msgstr "%.3f с"
+
+msgid "%.3f sec"
+msgstr "%.3f сек"
+
+msgid "%d parts"
+msgstr "%d дет."
+
+msgid "%s (%d parts)"
+msgstr "%s (%d деталей)"
+
+msgid "%s%d  ·  %.3f s%s  %s"
+msgstr "%s%d  ·  %.3f с%s  %s"
+
+msgid "%s\n%dx%d | Code: %s\nAuthor: %s\nClick to install and apply"
+msgstr "%s\n%dx%d | Код: %s\nАвтор: %s\nНажмите — установить и применить"
+
+msgid "(no recorded attempts yet)"
+msgstr "(пока нет записанных попыток)"
+
+msgid "*.json ; JSON Files"
+msgstr "*.json ; JSON-файлы"
+
+msgid "*.obibp ; OBI-FPV Blueprint"
+msgstr "*.obibp ; Блюпринт OBI-FPV"
+
+msgid "*.obibp, *.obipart, *.obipack, *.obitex ; OBI-FPV Files"
+msgstr "*.obibp, *.obipart, *.obipack, *.obitex ; Файлы OBI-FPV"
+
+msgid "*.obipack ; OBI-FPV Pack"
+msgstr "*.obipack ; Набор OBI-FPV"
+
+msgid "*.obipart ; OBI-FPV Part"
+msgstr "*.obipart ; Деталь OBI-FPV"
+
+msgid "*.obitex ; OBI-FPV Texture"
+msgstr "*.obitex ; Текстура OBI-FPV"
+
+msgid "*.obitex, *.obipack ; OBI-FPV Textures & Packs"
+msgstr "*.obitex, *.obipack ; Текстуры и наборы OBI-FPV"
+
+msgid "*.png, *.jpg, *.jpeg, *.webp ; Images"
+msgstr "*.png, *.jpg, *.jpeg, *.webp ; Изображения"
+
+msgid "*.ttf, *.otf, *.woff, *.woff2 ; Fonts"
+msgstr "*.ttf, *.otf, *.woff, *.woff2 ; Шрифты"
+
+msgid "+ templates (%d)"
+msgstr "+ шаблоны (%d)"
+
+msgid "+ templates (0)"
+msgstr "+ шаблоны (0)"
+
+msgid "0.00 m"
+msgstr "0.00 м"
+
+msgid "100% (1.0x — Normal)"
+msgstr "100% (1.0x — Норма)"
+
+msgid "1000m"
+msgstr "1000м"
+
+msgid "100m"
+msgstr "100м"
+
+msgid "1024 × 1024 (Detailed)"
+msgstr "1024 × 1024 (Детально)"
+
+msgid "150m"
+msgstr "150м"
+
+msgid "2000m"
+msgstr "2000м"
+
+msgid "300m"
+msgstr "300м"
+
+msgid "3D TEXT"
+msgstr "3D-ТЕКСТ"
+
+msgid "3D Text"
+msgstr "3D-Текст"
+
+msgid "3D bounds are only available for open-world maps"
+msgstr "3D-зона доступна только для карт открытого мира"
+
+msgid "3D bounds selected (%s). %s"
+msgstr "Выделена 3D-зона (%s). %s"
+
+msgid "50m"
+msgstr "50м"
+
+msgid "512 × 512 (Recommended)"
+msgstr "512 × 512 (Рекомендуется)"
+
+msgid "600m"
+msgstr "600м"
+
+msgid "80m"
+msgstr "80м"
+
+msgid "90° axis rotation"
+msgstr "Повороты по осям 90°"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Add new run"
+msgstr "Добавить новый заезд"
+
+msgid "Add to library"
+msgstr "В библиотеку"
+
+msgid "Added to library: %d parts, %d textures"
+msgstr "В библиотеку добавлено: %d дет., %d текст."
+
+msgid "Advanced mode"
+msgstr "Расширенный режим"
+
+msgid "Align silhouette and press Enter"
+msgstr "Совместите силуэт и нажмите Enter"
+
+msgid "All walls"
+msgstr "Все стены"
+
+msgid "Allow applying library textures over or instead of paint/photos on painted objects and templates"
+msgstr "Разрешить накладывать текстуру из библиотеки поверх или вместо рисунка/фото на уже раскрашенных объектах и шаблонах"
+
+msgid "Allow overlaying over paint / drawings (on objects & templates)"
+msgstr "Разрешить наложение поверх покраски / рисунка (на объектах и шаблонах)"
+
+msgid "Along camera view"
+msgstr "По направлению взгляда"
+
+msgid "Alt+Wheel"
+msgstr "Alt+Колесо"
+
+msgid "Apply (Enter)"
+msgstr "Применить (Enter)"
+
+msgid "Apply brush mode"
+msgstr "Применить режим кисти"
+
+msgid "Apply cutout"
+msgstr "Применить вырез"
+
+msgid "Arch"
+msgstr "Арка"
+
+msgid "Arena"
+msgstr "Арена"
+
+msgid "Arena dimensions"
+msgstr "Размеры арены"
+
+msgid "Arrows / PgUp, PgDn"
+msgstr "Стрелки / PgUp, PgDn"
+
+msgid "Attempt #%d trajectory"
+msgstr "Траектория попытки #%d"
+
+msgid "Attempt history (click — trajectory):"
+msgstr "История попыток (клик — траектория):"
+
+msgid "Author ID"
+msgstr "ID автора"
+
+msgid "Author ID copied: "
+msgstr "ID автора скопирован: "
+
+msgid "Author disabled ungrouping and making unique: "
+msgstr "Автор запретил разбирать и «делать уникальной»: "
+
+msgid "Author: "
+msgstr "Автор: "
+
+msgid "Axes: object / world"
+msgstr "Оси: объект / мир"
+
+msgid "Axis rotation (90°): "
+msgstr "Повороты по осям (90°): "
+
+msgid "Axis snap alignment"
+msgstr "Калибровка по осям"
+
+msgid "Azimuth:"
+msgstr "Направление:"
+
+msgid "BEST TIME"
+msgstr "ЛУЧШЕЕ ВРЕМЯ"
+
+msgid "BRUSH"
+msgstr "КИСТЬ"
+
+msgid "BUILD"
+msgstr "СТРОИТЬ"
+
+msgid "BUILDING & BRUSH"
+msgstr "СТРОИТЕЛЬСТВО И КИСТЬ"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Bake / Unbake (with Ctrl)"
+msgstr "Запечь / Распустить (с Ctrl)"
+
+msgid "Bake / unbake"
+msgstr "Запечь / распечь"
+
+msgid "Bake for +FPS"
+msgstr "Запечь для +FPS"
+
+msgid "Baking geometry and collision..."
+msgstr "Запекание геометрии и коллизии..."
+
+msgid "Ball spawns reset to defaults."
+msgstr "Позиции мячей сброшены по умолчанию."
+
+msgid "Ball: Blue"
+msgstr "Мяч: Синим"
+
+msgid "Ball: Kickoff"
+msgstr "Мяч: Старт игры"
+
+msgid "Ball: Orange"
+msgstr "Мяч: Оранж."
+
+msgid "Best"
+msgstr "Лучшая"
+
+msgid "Blue Spawn (4)"
+msgstr "Спавн Синих (4)"
+
+msgid "Blue arrow"
+msgstr "Синяя стрелка"
+
+msgid "Blue axis (Z)"
+msgstr "Синяя линия"
+
+msgid "Blue goal"
+msgstr "Синие ворота"
+
+msgid "Blueprint \"%s\" added to templates"
+msgstr "Блюпринт «%s» добавлен в шаблоны"
+
+msgid "Blueprint saved: "
+msgstr "Блюпринт сохранён: "
+
+msgid "Boundary outline hidden (enable in Editor Settings)"
+msgstr "Контур границ скрыт (включите в Настройках редактора)"
+
+msgid "Bounds limiter"
+msgstr "Ограничитель зоны"
+
+msgid "Box"
+msgstr "Бокс"
+
+msgctxt "bounds_box"
+msgid "Box"
+msgstr "Коробка"
+
+msgid "Box select"
+msgstr "Рамка выделения"
+
+msgid "Box select (Enter — done, "
+msgstr "Рамка выделения (Enter — готово, "
+
+msgid "Box: move, rotate, and resize sides."
+msgstr "Коробка: сдвиг, поворот и размер сторон."
+
+msgid "Brush"
+msgstr "Кисть"
+
+msgid "Brush mode"
+msgstr "Режим кисти"
+
+msgid "Brush on/off (palette bottom-right)"
+msgstr "Кисть вкл/выкл (палитра справа внизу)"
+
+msgid "Brush shape"
+msgstr "Форма кисти"
+
+msgid "Brush size"
+msgstr "Размер кисти"
+
+msgid "Brush size: %.2f"
+msgstr "Размер кисти: %.2f"
+
+msgid "Build"
+msgstr "Строить"
+
+msgid "Build / Brush / Select / Transform / Delete / Ruler"
+msgstr "Строить / Кисть / Выделение / Трансформ / Удаление / Линейка"
+
+msgid "Build, Brush, Select, Move, Transform, Delete, Ruler"
+msgstr "Строить, Кисть, Выделение, Сдвиг, Рамка, Удаление, Линейка"
+
+msgid "Building"
+msgstr "Стройка"
+
+msgid "Building editor panels..."
+msgstr "Построение панелей редактора..."
+
+msgid "Building geometry (%d objects)..."
+msgstr "Сборка геометрии (%d объектов)..."
+
+msgid "CAMERA & NAVIGATION"
+msgstr "КАМЕРА И НАВИГАЦИЯ"
+
+msgid "CLEAR MAP"
+msgstr "ОЧИСТИТЬ КАРТУ"
+
+msgid "COLOR"
+msgstr "ЦВЕТ"
+
+msgid "CREATE TEMPLATE"
+msgstr "СОЗДАТЬ ШАБЛОН"
+
+msgid "Camera"
+msgstr "Камера"
+
+msgid "Camera & controls"
+msgstr "Камера и управление"
+
+msgid "Cancel (Esc)"
+msgstr "Отмена (Esc)"
+
+msgid "Cannot place here: goal/ball zone or arena boundary"
+msgstr "Сюда поставить нельзя: зона ворот/мяча или граница арены"
+
+msgid "Ceiling"
+msgstr "Потолок"
+
+msgid "Ceiling is required while box is tilted (reset X/Z rotation)"
+msgstr "Потолок обязателен, пока прямоугольник наклонён (сбросьте поворот X/Z)"
+
+msgid "Center (m):"
+msgstr "Центр (м):"
+
+msgid "Change"
+msgstr "Изменение"
+
+msgid "Check at least one texture (or template) for the pack"
+msgstr "Отметьте хотя бы одну текстуру (или шаблон) для пака"
+
+msgid "Circle"
+msgstr "Круг"
+
+msgid "Circle (16-seg)"
+msgstr "Круг (16-гр.)"
+
+msgid "Classic shrinking sphere"
+msgstr "Классический сужающийся шар"
+
+msgid "Clear entire hotbar (RMB on slot — clear one)"
+msgstr "Очистить весь хотбар (ПКМ по слоту — очистить один)"
+
+msgid "Clear map"
+msgstr "Очистить карту"
+
+msgid "Clear selection"
+msgstr "Снять выделение"
+
+msgid "Clear sky"
+msgstr "Ясно"
+
+msgid "Click 1 — start · Shift+Click — object"
+msgstr "Клик 1 — старт · Shift+Клик — объект"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Cloud cover:"
+msgstr "Облачность:"
+
+msgid "Cloud pattern updated (#%d)"
+msgstr "Рисунок облаков обновлён (#%d)"
+
+msgid "Clouds"
+msgstr "Облака"
+
+msgid "Cloudy"
+msgstr "Облачно"
+
+msgid "Code: %s | Author: %s"
+msgstr "Код: %s | Авт: %s"
+
+msgid "Code: %s\nAuthor: %s"
+msgstr "Код: %s\nАвт: %s"
+
+msgid "Collapse all"
+msgstr "Свернуть все"
+
+msgid "Collapse ▾"
+msgstr "Свернуть ▾"
+
+msgid "Collecting selected objects..."
+msgstr "Сбор объектов выделения..."
+
+msgid "Collision shapes: %d"
+msgstr "Физических форм коллизии: %d"
+
+msgid "Color"
+msgstr "Цвет"
+
+msgid "Color — in right palette"
+msgstr "Цвет — в палитре справа"
+
+msgid "Cone"
+msgstr "Конус"
+
+msgid "Contains custom paint (~%d KB)"
+msgstr "Содержит авторскую раскраску (~%d КБ)"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Copy / paste"
+msgstr "Копировать / вставить"
+
+msgid "Copy / paste / undo / redo"
+msgstr "Копия / вставка / отмена / повтор"
+
+msgid "Copy Author ID"
+msgstr "Копировать ID автора"
+
+msgid "Copy map code"
+msgstr "Копировать код карты"
+
+msgid "Copy selection (with Ctrl)"
+msgstr "Копировать выделенное (с Ctrl)"
+
+msgid "Corner: move vertex"
+msgstr "Угол: двигать вершину"
+
+msgid "Create pack"
+msgstr "Создать пак"
+
+msgid "Create pack (%d)"
+msgstr "Создать пак (%d)"
+
+msgid "Create template"
+msgstr "Создать шаблон"
+
+msgid "Create template from selection"
+msgstr "Создать шаблон из выделенного"
+
+msgid "Create template from selection (with Ctrl)"
+msgstr "Создать шаблон из выделенного (с Ctrl)"
+
+msgid "Creating 3D ghost..."
+msgstr "Создание 3D-призрака..."
+
+msgid "Creating template \"%s\""
+msgstr "Создание шаблона «%s»"
+
+msgid "Cross"
+msgstr "Крест"
+
+msgid "Ctrl + LMB"
+msgstr "Ctrl + ЛКМ"
+
+msgid "Ctrl + LMB / box H"
+msgstr "Ctrl + ЛКМ / рамка H"
+
+msgid "Ctrl+Alt+LMB"
+msgstr "Ctrl+Alt+ЛКМ"
+
+msgid "Ctrl+LMB"
+msgstr "Ctrl+ЛКМ"
+
+msgid "Cube 100m"
+msgstr "Куб 100м"
+
+msgid "Cylinder"
+msgstr "Цилиндр"
+
+msgid "Cylinder cannot be tilted — only Y-axis rotation is allowed"
+msgstr "Цилиндр нельзя наклонять — доступен только поворот вокруг вертикальной оси Y"
+
+msgid "Cylinder: X/Z oval, Y height, Y-only rotation."
+msgstr "Цилиндр: овал по X/Z, высота Y, поворот только по Y."
+
+msgid "DEFORM"
+msgstr "ДЕФОРМАЦИЯ"
+
+msgctxt "ed_tool"
+msgid "DELETE"
+msgstr "УДАЛЕНИЕ"
+
+msgid "DELETE ATTEMPT"
+msgstr "УДАЛИТЬ ПОПЫТКУ"
+
+msgid "DELETE RUN"
+msgstr "УДАЛИТЬ ЗАЕЗД"
+
+msgid "DELETE TEXTURE"
+msgstr "УДАЛИТЬ ТЕКСТУРУ"
+
+msgid "DELETE · HOLES"
+msgstr "УДАЛЕНИЕ · ОТВЕРСТИЯ"
+
+msgid "DRONE TEST FLIGHT"
+msgstr "ТЕСТ-ПОЛЁТ НА ДРОНЕ"
+
+msgid "Dawn"
+msgstr "Рассвет"
+
+msgid "Day"
+msgstr "День"
+
+msgid "Default floor restored"
+msgstr "Стандартный пол (по умолчанию) восстановлен"
+
+msgid "Deform (single selected object)"
+msgstr "Деформация (один выделенный объект)"
+
+msgctxt "ed_tool"
+msgid "Delete"
+msgstr "Удаление"
+
+msgid "Delete ALL objects? You can undo with Ctrl+Z."
+msgstr "Удалить ВСЕ объекты? Это можно отменить Ctrl+Z."
+
+msgid "Delete attempt #%d (%.3f s)?"
+msgstr "Удалить попытку #%d (%.3f с)?"
+
+msgid "Delete entire group"
+msgstr "Удалять всю группу"
+
+msgid "Delete entire run \"%s\"?"
+msgstr "Удалить весь заезд «%s»?"
+
+msgid "Delete from library"
+msgstr "Удалить из библиотеки"
+
+msgid "Delete from local library"
+msgstr "Удалить из локальной библиотеки"
+
+msgid "Delete object under crosshair"
+msgstr "Удалить объект под прицелом"
+
+msgid "Delete part from library?\nIt will stay embedded on maps."
+msgstr "Удалить деталь из библиотеки?\nНа картах она останется (встроена)."
+
+msgid "Delete selection"
+msgstr "Удалить выделенное"
+
+msgid "Delete template"
+msgstr "Удалить шаблон"
+
+msgid "Delete template \"%s\"?"
+msgstr "Удалить шаблон «%s»?"
+
+msgid "Delete texture \"%s\" from local library?\nIt will remain on saved maps."
+msgstr "Удалить текстуру «%s» из локальной библиотеки?\nНа сохранённых картах она останется."
+
+msgid "Delete this run"
+msgstr "Удалить этот заезд"
+
+msgid "Density:"
+msgstr "Плотность:"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Diamond"
+msgstr "Ромб"
+
+msgid "Dimensions (W × H × D): %.2f × %.2f × %.2f m"
+msgstr "Размеры (Ш × В × Г): %.2f × %.2f × %.2f м"
+
+msgid "Directional light"
+msgstr "Свет в выбранную сторону"
+
+msgid "Disable brush"
+msgstr "Выключить кисть"
+
+msgid "Disable hole mode"
+msgstr "Выключить режим отверстий"
+
+msgid "Disable object limits"
+msgstr "Отключить ограничения объектов"
+
+msgid "Disable sculpt"
+msgstr "Выключить пластику"
+
+msgid "Distance: %.1f m"
+msgstr "Дистанция: %.1f м"
+
+msgid "Distance: 0.0 m"
+msgstr "Дистанция: 0.0 м"
+
+msgid "Down"
+msgstr "Вниз"
+
+msgid "Drag corner"
+msgstr "Тянуть угол"
+
+msgid "Drag edge"
+msgstr "Тянуть ребро"
+
+msgid "Drag end sphere — light direction"
+msgstr "Тянуть шарик на конце — направление света"
+
+msgid "Drag face"
+msgstr "Тянуть грань"
+
+msgid "Drag frame face/corner to change radius."
+msgstr "Тяните грань/угол рамки для смены радиуса."
+
+msgid "Drag frame faces/corners."
+msgstr "Тяните грани/углы рамки."
+
+msgid "Draw calls: ~%d"
+msgstr "Вызовов отрисовки (Draw Calls): ~%d"
+
+msgid "Drone"
+msgstr "Дрон"
+
+msgid "Drone flight (toggle)"
+msgstr "Полёт на дроне (вкл/выкл)"
+
+msgid "Drone silhouette at crosshair"
+msgstr "Силуэт дрона у прицела"
+
+msgid "Drone silhouette at crosshair (hold)"
+msgstr "Силуэт дрона у прицела (зажать)"
+
+msgid "Drone silhouette at crosshair (scale ref)"
+msgstr "Силуэт дрона у прицела (сравнение размера)"
+
+msgid "Duel zone mode: "
+msgstr "Режим зоны дуэли: "
+
+msgid "Duel zone type"
+msgstr "Тип зоны Дуэли"
+
+msgid "Duel zone type:"
+msgstr "Тип зоны Дуэли:"
+
+msgid "EDITOR MENU"
+msgstr "МЕНЮ РЕДАКТОРА"
+
+msgid "EXIT TO MAIN MENU"
+msgstr "ВЫЙТИ В ГЛАВНОЕ МЕНЮ"
+
+msgid "Editor & limits"
+msgstr "Редактор и ограничения"
+
+msgid "Editor hints"
+msgstr "Подсказки в редакторе"
+
+msgid "Empty: drag a shape or template from inventory"
+msgstr "Пусто: перетащи фигуру или шаблон из инвентаря"
+
+msgid "Enable hints: Esc → Settings"
+msgstr "Подсказки можно включить: Esc → Настройки"
+
+msgid "End radius (R min):"
+msgstr "Фин. радиус (R min):"
+
+msgid "Enter / MMB / "
+msgstr "Enter / СКМ / "
+
+msgid "Enter template name"
+msgstr "Введите имя шаблона"
+
+msgid "Enter text…"
+msgstr "Введите текст…"
+
+msgid "Environment reset to default (Day)"
+msgstr "Окружение сброшено на стандарт (День)"
+
+msgid "Erase by dragging across objects"
+msgstr "Стирать, проводя по объектам"
+
+msgid "Error: invalid config file format!"
+msgstr "Ошибка: неверный формат файла конфига!"
+
+msgid "Error: invalid config format"
+msgstr "Ошибка: неверный формат конфига"
+
+msgid "Exit"
+msgstr "Выйти"
+
+msgid "Exit brush"
+msgstr "Выйти из кисти"
+
+msgid "Exit deform mode"
+msgstr "Выйти из деформации"
+
+msgid "Exit flight / return to editor"
+msgstr "Выход из полёта / возврат в редактор"
+
+msgid "Exit mode / clear selection"
+msgstr "Отмена режима / сбросить выделение"
+
+msgid "Exit placement"
+msgstr "Выйти из установки"
+
+msgid "Exit to menu"
+msgstr "Выйти в меню"
+
+msgid "Exit transform"
+msgstr "Выйти из трансформации"
+
+msgid "Expand ▸"
+msgstr "Развернуть ▸"
+
+msgid "Export .json"
+msgstr "Экспорт .json"
+
+msgid "Export texture to .obitex file"
+msgstr "Экспортировать текстуру в файл .obitex"
+
+msgid "Eyedropper"
+msgstr "Пипетка"
+
+msgid "Eyedropper: LMB — pick color, RMB — cancel"
+msgstr "Пипетка: ЛКМ — взять цвет, ПКМ — отмена"
+
+msgid "F5 / 'Start' button"
+msgstr "F5 / Кнопка 'Старт'"
+
+msgid "Face / edge: move"
+msgstr "Грань / ребро: двигать"
+
+msgid "Face each other"
+msgstr "Друг на друга"
+
+msgid "Face spawn to center"
+msgstr "Направление спавна к центру"
+
+msgid "Face spawns together"
+msgstr "Спавны друг на друга"
+
+msgid "Failed to create pack"
+msgstr "Не удалось создать набор"
+
+msgid "Failed to export texture"
+msgstr "Не удалось экспортировать текстуру"
+
+msgid "Failed to install texture"
+msgstr "Не удалось установить текстуру"
+
+msgid "Failed to load image: %s"
+msgstr "Не удалось загрузить изображение: %s"
+
+msgid "Failed to load texture for surface"
+msgstr "Не удалось загрузить текстуру для поверхности"
+
+msgid "Failed to open file!"
+msgstr "Ошибка открытия файла!"
+
+msgid "Failed to open texture"
+msgstr "Не удалось открыть текстуру"
+
+msgid "Failed to pack .obipack"
+msgstr "Не удалось упаковать .obipack"
+
+msgid "Failed to save contents to library"
+msgstr "Не удалось сохранить содержимое в библиотеку"
+
+msgid "Failed to save file"
+msgstr "Не удалось сохранить файл"
+
+msgid "Failed to save texture to library"
+msgstr "Не удалось сохранить текстуру в библиотеку"
+
+msgid "Failed to write config file!"
+msgstr "Ошибка записи файла конфига!"
+
+msgid "Field and clipboard are empty!"
+msgstr "Поле и буфер обмена пусты!"
+
+msgid "File code: "
+msgstr "Код файла: "
+
+msgid "File is corrupted or not a blueprint"
+msgstr "Файл повреждён или не является блюпринтом"
+
+msgid "Flatten"
+msgstr "Выровнять"
+
+msgid "Floor"
+msgstr "Пол"
+
+msgid "Fly drone (Esc — return)"
+msgstr "Полёт на дроне (Esc — назад)"
+
+msgid "Fly drone (F5)"
+msgstr "Лететь на дроне (F5)"
+
+msgid "Focus"
+msgstr "Фокусировка"
+
+msgid "Font: "
+msgstr "Шрифт: "
+
+msgid "Forward"
+msgstr "Вперёд"
+
+msgid "Frame (F6)"
+msgstr "Рамка (F6)"
+
+msgid "Gizmo axes: object / world"
+msgstr "Оси гизмо: объект / мир"
+
+msgid "Glass"
+msgstr "Стекло"
+
+msgid "Glass is a regular shape, just translucent. Adjust tint and opacity in the Color window."
+msgstr "Стекло — обычная фигура, только полупрозрачная. Оттенок и прозрачность — в окне цвета."
+
+msgid "Glass opacity: 5–95%. Cannot be completely invisible"
+msgstr "Прозрачность стекла: 5–95%. Полностью невидимым быть не может"
+
+msgid "Glass: "
+msgstr "Стекло: "
+
+msgctxt "ed_light"
+msgid "Glow"
+msgstr "Свечение"
+
+msgid "Grid snap (0.5 m) on/off"
+msgstr "Привязка к сетке (0.5 м) вкл/выкл"
+
+msgid "Grid snap on/off"
+msgstr "Сетка вкл/выкл"
+
+msgid "Group (Ctrl+G)"
+msgstr "Сгруппировать (Ctrl+G)"
+
+msgid "Group (Shift — ungroup) / bake"
+msgstr "Группа (Shift — разгруп.) / запечь"
+
+msgid "Group / Ungroup (with Ctrl)"
+msgstr "Сгруппировать / Разгруппировать (с Ctrl)"
+
+msgid "Group / ungroup"
+msgstr "Группировать / разгруппировать"
+
+msgid "Hard"
+msgstr "Жёсткая"
+
+msgid "Height (Y):"
+msgstr "Высота (Y):"
+
+msgid "Height (Y, 12..100 m):"
+msgstr "Высота (Y, 12..100 м):"
+
+msgid "Height (green)"
+msgstr "Высота (зелёная)"
+
+msgid "Height only"
+msgstr "Только высота"
+
+msgid "Help"
+msgstr "Помощь"
+
+msgid "Hexagon"
+msgstr "Шестиугольник"
+
+msgid "Hide map boundary outline in editor"
+msgstr "Скрывать контур границ карты в редакторе"
+
+msgid "History"
+msgstr "История"
+
+msgid "Hold %s"
+msgstr "Зажать %s"
+
+msgid "Hold Ctrl+LMB"
+msgstr "Ctrl+ЛКМ зажать"
+
+msgid "Hold Ctrl+RMB"
+msgstr "Ctrl+ПКМ зажать"
+
+msgid "Hold LMB"
+msgstr "ЛКМ зажать"
+
+msgid "Hold RMB"
+msgstr "ПКМ зажать"
+
+msgid "Hold RMB + "
+msgstr "ПКМ зажать + "
+
+msgid "Hole size"
+msgstr "Размер отверстия"
+
+msgid "Horizontal"
+msgstr "По земле (гориз.)"
+
+msgid "Hotbar cleared"
+msgstr "Хотбар очищен"
+
+msgid "Hotbar slot"
+msgstr "Слот хотбара"
+
+msgid "INVENTORY"
+msgstr "ИНВЕНТАРЬ"
+
+msgid "Image applied: %s"
+msgstr "Изображение применено: %s"
+
+msgid "Image for: %s"
+msgstr "Изображение для: %s"
+
+msgid "Image mode:"
+msgstr "Режим картинки:"
+
+msgid "Image..."
+msgstr "Картинка..."
+
+msgid "Import .json"
+msgstr "Импорт .json"
+
+msgid "Import .obibp"
+msgstr "Импорт .obibp"
+
+msgid "Import .obitex / .obipack…"
+msgstr "Импорт .obitex / .obipack…"
+
+msgid "Import image…"
+msgstr "Импорт картинки…"
+
+msgid "Import pack"
+msgstr "Импорт набора"
+
+msgid "Import part"
+msgstr "Импорт детали"
+
+msgid "Import texture"
+msgstr "Импорт текстуры"
+
+msgid "Import texture or pack"
+msgstr "Импорт текстуры или пака"
+
+msgid "Import texture to library"
+msgstr "Импорт текстуры в библиотеку"
+
+msgid "Include"
+msgstr "В пак"
+
+msgid "Include templates checked in the Templates tab into this .obipack"
+msgstr "Добавить в этот же .obipack шаблоны, отмеченные во вкладке Шаблоны"
+
+msgid "Included textures: %d pcs"
+msgstr "Текстуры в комплекте: %d шт."
+
+msgid "Individual walls"
+msgstr "Стены по отдельности"
+
+msgid "Initial state"
+msgstr "Исходное состояние"
+
+msgid "Install all (%d parts / %d textures)"
+msgstr "Установить все (%d дет. / %d текст.)"
+
+msgid "Installed: %d parts, %d textures"
+msgstr "Установлено: %d дет., %d текст."
+
+msgid "Intensity, radius, glow, direction, focus"
+msgstr "Сила, радиус, свечение, направление, фокус"
+
+msgid "Internal lights stripped: %d"
+msgstr "Лампы внутри вырезаны: %d"
+
+msgid "Inventory"
+msgstr "Инвентарь"
+
+msgid "Inventory: \"Light\" shape — invisible lamp"
+msgstr "Инвентарь: фигура «Свет» — невидимая лампа"
+
+msgid "Inventory: shape/template — cut silhouette"
+msgstr "Инвентарь: фигура/шаблон — вырезать силуэтом"
+
+msgid "Invert (push/pull)"
+msgstr "Инвертировать (вытянуть/вдавить)"
+
+msgid "Key config JSON..."
+msgstr "JSON-код конфига клавиш..."
+
+msgid "Key config applied successfully!"
+msgstr "Конфиг кнопок успешно применён!"
+
+msgid "Key config copied to clipboard!"
+msgstr "Конфиг кнопок скопирован в буфер обмена!"
+
+msgid "Key config loaded from file!"
+msgstr "Конфиг успешно загружен из файла!"
+
+msgid "Key config saved to file!"
+msgstr "Конфиг кнопок сохранён в файл!"
+
+msgid "Key profile"
+msgstr "Профиль клавиш"
+
+msgid "LAYERS"
+msgstr "СЛОИ"
+
+msgid "LIGHT"
+msgstr "СВЕТ"
+
+msgid "LMB"
+msgstr "ЛКМ"
+
+msgid "LMB (click 1 → click 2)"
+msgstr "ЛКМ (клик 1 → клик 2)"
+
+msgid "LMB / %s / %s"
+msgstr "ЛКМ / %s / %s"
+
+msgid "LMB / Wheel"
+msgstr "ЛКМ / Колесо"
+
+msgid "LMB drag handle"
+msgstr "ЛКМ тянуть точку"
+
+msgid "LMB drag orange handle"
+msgstr "ЛКМ тянуть оранжевую"
+
+msgid "Large 100x160"
+msgstr "Большая 100x160"
+
+msgid "Large structure (%d objects)\n(no preview)"
+msgstr "Большая структура (%d объектов)\n(без фото)"
+
+msgid "Large structure\n(%d objects)\n(no preview)"
+msgstr "Большая структура\n(%d объектов)\n(без фото)"
+
+msgid "Layers"
+msgstr "Слои"
+
+msgid "Layers (L) ▸"
+msgstr "Слои (L) ▸"
+
+msgid "Layers (L) ▾"
+msgstr "Слои (L) ▾"
+
+msgid "Layers panel"
+msgstr "Окно слоёв"
+
+msgid "Layers panel / editor menu"
+msgstr "Окно слоёв / меню редактора"
+
+msgid "Left"
+msgstr "Влево"
+
+msgid "Left panel"
+msgstr "Панель слева"
+
+msgid "Length (Z):"
+msgstr "Длина (Z):"
+
+msgid "Length (Z, 40..250 m):"
+msgstr "Длина (Z, 40..250 м):"
+
+msgid "Library…"
+msgstr "Библиотека…"
+
+msgid "Light intensity"
+msgstr "Сила света"
+
+msgid "Load font…"
+msgstr "Загрузить шрифт…"
+
+msgid "MAP DESCRIPTION"
+msgstr "ОПИСАНИЕ КАРТЫ"
+
+msgid "MMB / "
+msgstr "СКМ / "
+
+msgid "Main"
+msgstr "Основной"
+
+msgid "Make object emissive (Ctrl+J)"
+msgstr "Сделать объект светящимся (Ctrl+J)"
+
+msgid "Make seamless (blend edges for tiling)"
+msgstr "Сделать бесшовной (сшить края для повтора)"
+
+msgid "Map bounds in 3D"
+msgstr "Зона карты в 3D"
+
+msgid "Map code"
+msgstr "Код карты"
+
+msgid "Map code copied: "
+msgstr "Код карты скопирован: "
+
+msgid "Map code will appear after saving"
+msgstr "Код карты появится после сохранения"
+
+msgid "Map cost: %s%% of budget"
+msgstr "Цена на карте: %s%% бюджета"
+
+msgid "Map description (up to %d chars)"
+msgstr "Описание карты (до %d символов)"
+
+msgid "Map info"
+msgstr "Паспорт карты"
+
+msgid "Map is full: template not added"
+msgstr "Карта переполнена: шаблон не добавлен"
+
+msgid "Map load"
+msgstr "Нагрузка карты"
+
+msgid "Map load %d%% — above budget, low-end devices will lag heavily. %s"
+msgstr "Нагрузка карты %d%% — выше нормы, на слабых устройствах будут сильные лаги. %s"
+
+msgid "Map load %d%%: low-end devices may lag"
+msgstr "Нагрузка карты %d%%: на слабых устройствах возможны лаги"
+
+msgid "Map load: %d%%\n%s\nobj %d · draw %d · tris %dk · shapes %d · lights %d"
+msgstr "Нагрузка карты: %d%%\n%s\nоб. %d · отр. %d · пол. %dk · форм %d · ламп %d"
+
+msgid "Map name"
+msgstr "Название карты"
+
+msgid "Map overloaded: template not added"
+msgstr "Карта перегружена: шаблон не добавлен"
+
+msgid "Map saved successfully!"
+msgstr "Карта успешно сохранена!"
+
+msgid "Match & spawns"
+msgstr "Матч и спавны"
+
+msgid "Match camera"
+msgstr "Как камера"
+
+msgid "Matter"
+msgstr "Материя"
+
+msgid "Max 150x250"
+msgstr "Макс. 150x250"
+
+msgid "Measure 1 object (LMB) or multiple (Ctrl + LMB / box H)"
+msgstr "Замер 1 объекта (ЛКМ) или нескольких (Ctrl + ЛКМ / рамка H)"
+
+msgid "Measure distance between two points (A → B)"
+msgstr "Замер расстояния между двумя точками (А → Б)"
+
+msgid "Measure distance from A to B"
+msgstr "Измерить расстояние от А до Б"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Menu: settings, keys, history"
+msgstr "Меню: настройки, клавиши, история"
+
+msgid "Minimum sphere radius"
+msgstr "Минимальный радиус шара"
+
+msgid "Mode, shape, falloff, strength 1-100"
+msgstr "Режим, форма, метод, сила 1-100"
+
+msgid "Moderate"
+msgstr "Умеренно"
+
+msgid "Morning"
+msgstr "Утро"
+
+msgid "Mouse sensitivity"
+msgstr "Чувствительность мыши"
+
+msgid "Move"
+msgstr "Перемещение"
+
+msgid "Move / rotate / axes"
+msgstr "Перемещение / вращение / оси"
+
+msgid "Move / rotate gizmo"
+msgstr "Перемещение / вращение гизмо"
+
+msgid "Move forward / back / left / right"
+msgstr "Полёт вперёд / назад / влево / вправо"
+
+msgid "Move silhouette"
+msgstr "Сдвиг силуэта"
+
+msgid "Move zone in 3D (V) or resize with frame (F6). Deform and sculpt are disabled for zones."
+msgstr "Перемещайте зону в 3D (V) или меняйте размер рамкой (F6). Деформация и пластика для зоны отключены."
+
+msgid "Moving clouds"
+msgstr "Движение облаков"
+
+msgid "Multi-select box color"
+msgstr "Цвет куба 2+ объектов"
+
+msgid "Multi-select box opacity"
+msgstr "Прозрачность куба 2+ объектов"
+
+msgid "Name:"
+msgstr "Название:"
+
+msgid "Narrow / widen face"
+msgstr "Сузить / расширить грань"
+
+msgid "New pack name (.obipack)"
+msgstr "Имя нового пака (.obipack)"
+
+msgid "Night mode: enable \"Standard arena light\" in Settings."
+msgstr "Ночной режим: включите «Стандартный свет» в Настройках."
+
+msgid "No"
+msgstr "Нет"
+
+msgid "No templates yet. Create a blueprint from selection or import a file."
+msgstr "Шаблонов нет. Создайте блюпринт из выделенного или импортируйте файл."
+
+msgid "No textures yet. Click \"Import image…\" or open .obitex / .obipack."
+msgstr "Пока нет текстур. Нажмите «Импорт картинки…» или откройте .obitex / .obipack."
+
+msgid "None"
+msgstr "Ничего"
+
+msgctxt "ed_tex"
+msgid "None selected"
+msgstr "Не выбрана"
+
+msgid "Not found"
+msgstr "Не найдена"
+
+msgid "Nothing to save into template"
+msgstr "Нечего сохранить в шаблон"
+
+msgid "Nudge selection"
+msgstr "Сдвиг выделенного"
+
+msgid "Nudge selection: back"
+msgstr "Сдвиг выделенного: назад"
+
+msgid "Nudge selection: down"
+msgstr "Сдвиг выделенного: вниз"
+
+msgid "Nudge selection: forward"
+msgstr "Сдвиг выделенного: вперёд"
+
+msgid "Nudge selection: left"
+msgstr "Сдвиг выделенного: влево"
+
+msgid "Nudge selection: right"
+msgstr "Сдвиг выделенного: вправо"
+
+msgid "Nudge selection: up"
+msgstr "Сдвиг выделенного: вверх"
+
+msgid "Object"
+msgstr "Объект"
+
+msgid "Object count limits disabled"
+msgstr "Ограничения на количество объектов отключены"
+
+msgid "Objects: %d (total parts: %d)"
+msgstr "Количество объектов: %d (всего деталей: %d)"
+
+msgid "Octagon"
+msgstr "Восьмиугольник"
+
+msgid "Opacity: %d%%"
+msgstr "Прозрачность: %d%%"
+
+msgid "Opacity: 65%"
+msgstr "Прозрачность: 65%"
+
+msgid "Open Paint Shop: materials, brushes & decals"
+msgstr "Открыть «Цех покраски»: материалы, кисти и наклейки"
+
+msgid "Open pack…"
+msgstr "Открыть пак…"
+
+msgid "Orange Spawn (4)"
+msgstr "Спавн Оранж. (4)"
+
+msgid "Orange goal"
+msgstr "Оранж. ворота"
+
+msgid "Orbit camera"
+msgstr "Вращать камеру"
+
+msgid "Oval"
+msgstr "Овал"
+
+msgid "Over paint"
+msgstr "Поверх покраски"
+
+msgid "Pack"
+msgstr "Пак"
+
+msgid "Pack \"%s\" (%s) created in templates"
+msgstr "Пак «%s» (%s) создан в templates"
+
+msgid "Pack \"%s\" created in templates folder"
+msgstr "Пак «%s» создан в папке templates"
+
+msgid "Pack \"%s\": %d parts"
+msgstr "Набор «%s»: %d дет."
+
+msgid "Pack \"%s\": %d parts, %d textures"
+msgstr "Набор «%s»: %d дет., %d текст."
+
+msgid "Pack cost (one of each): %s%% of budget"
+msgstr "Цена набора (по одной штуке): %s%% бюджета"
+
+msgid "Pack into .obipack (%d)"
+msgstr "Упаковать в .obipack (%d)"
+
+msgid "Pack into .obipack (0)"
+msgstr "Упаковать в .obipack (0)"
+
+msgid "Pack name"
+msgstr "Имя пака"
+
+msgid "Pack or folder contains no parts, blueprints, or textures"
+msgstr "В наборе или папке нет деталей, блюпринтов и текстур"
+
+msgid "Pack: %d parts"
+msgstr "Набор: %d дет."
+
+msgid "Pack: %d parts, %d textures"
+msgstr "Набор: %d дет., %d текст."
+
+msgid "Packing structure (%d objects)..."
+msgstr "Упаковка структуры (%d объектов)..."
+
+msgid "Paint (on selection — paints all selected)"
+msgstr "Покрасить (по выделенному — всё выделенное)"
+
+msgid "Paint / delete selection"
+msgstr "Покрасить / удалить выделенное"
+
+msgid "Paint Shop"
+msgstr "Цех покраски"
+
+msgid "Paint brush (LMB on object)"
+msgstr "Кисть покраски (ЛКМ по объекту)"
+
+msgid "Paint selection"
+msgstr "Покрасить выделенное"
+
+msgid "Paired spawns now face each other"
+msgstr "Парные спавны направлены друг на друга"
+
+msgid "Part"
+msgstr "Деталь"
+
+msgid "Part \"%s\" added to library. Click on the map to place"
+msgstr "Деталь «%s» в библиотеке. Кликните по карте, чтобы поставить"
+
+msgid "Part hash: "
+msgstr "Хэш детали: "
+
+msgid "Part info (tris, size, resources)"
+msgstr "Информация о детали (полигоны, размер, ресурсы)"
+
+msgid "Part library previews (%d)..."
+msgstr "Превью библиотеки деталей (%d)..."
+
+msgid "Part not found or corrupted"
+msgstr "Деталь не найдена или повреждена"
+
+msgid "Part saved: "
+msgstr "Деталь сохранена: "
+
+msgid "Paste"
+msgstr "Вставить"
+
+msgid "Paste copied (with Ctrl)"
+msgstr "Вставить скопированное (с Ctrl)"
+
+msgid "Pattern #%d"
+msgstr "Вариант #%d"
+
+msgid "Pick a point"
+msgstr "Выберите точку"
+
+msgid "Place"
+msgstr "Поставить"
+
+msgid "Place Point A (Start)"
+msgstr "Поставить точку А (Старт)"
+
+msgid "Place Point B (Finish)"
+msgstr "Поставить точку B (Финиш)"
+
+msgid "Place both paired spawns on the map to face them toward each other"
+msgstr "Поставьте оба парных спавна на карту, чтобы повернуть их друг на друга"
+
+msgid "Place shape / size (Alt — height)"
+msgstr "Поставить фигуру / размер (Alt — высота)"
+
+msgid "Place text"
+msgstr "Поставить текст"
+
+msgid "Place the paired spawn on the map first"
+msgstr "Сначала поставьте парный спавн на карту"
+
+msgid "Placing template \"%s\""
+msgstr "Установка шаблона «%s»"
+
+msgid "Placing: "
+msgstr "Установка: "
+
+msgid "Plasma ceiling"
+msgstr "Потолок из плазмы"
+
+msgid "Plateau"
+msgstr "Плато"
+
+msgid "Player 1 Spawn"
+msgstr "Спавн Игрока 1"
+
+msgid "Player 2 Spawn"
+msgstr "Спавн Игрока 2"
+
+msgid "Point A (start) and Point B (finish)"
+msgstr "Точка А (старт) и Точка B (финиш)"
+
+msgctxt "ed_ruler"
+msgid "Points"
+msgstr "Точки"
+
+msgid "Polygons (triangles): ~%d"
+msgstr "Полигонов (треугольников): ~%d"
+
+msgid "Preparing structure (%d parts)..."
+msgstr "Подготовка структуры (%d деталей)..."
+
+msgid "Preparing template \"%s\""
+msgstr "Подготовка шаблона «%s»"
+
+msgid "Preparing templates (%d / %d)..."
+msgstr "Подготовка шаблонов (%d / %d)..."
+
+msgid "Preparing texture library..."
+msgstr "Подготовка библиотеки текстур..."
+
+msgid "Press a key…"
+msgstr "Нажмите клавишу…"
+
+msgid "Protect map with author signature"
+msgstr "Защитить карту подписью автора"
+
+msgid "Protection: SIGNATURE BROKEN (read-only)"
+msgstr "Защита: ПОДПИСЬ НАРУШЕНА (только просмотр)"
+
+msgid "Protection: active | Your ID: %s"
+msgstr "Защита: активна | Ваш ID: %s"
+
+msgid "Protection: off | Your ID: %s"
+msgstr "Защита: выключена | Ваш ID: %s"
+
+msgid "Protection: third-party map, read-only (Author ID: %s)"
+msgstr "Защита: чужая карта, только просмотр (ID автора: %s)"
+
+msgid "Protection: unsigned file"
+msgstr "Защита: файл без подписи автора"
+
+msgid "Protection: unsigned pack | Author: %s | Pack code: %s"
+msgstr "Защита: пак без подписи автора | Автор: %s | Код пака: %s"
+
+msgid "Protection: valid author signature (ID: %s)"
+msgstr "Защита: подпись автора верна (ID: %s)"
+
+msgid "Protection: valid author signature | Author: %s | ID: %s | Pack code: %s"
+msgstr "Защита: подпись автора верна | Автор: %s | ID: %s | Код пака: %s"
+
+msgid "Pull"
+msgstr "Тянуть"
+
+msgid "Punch through-hole"
+msgstr "Пробить сквозное отверстие"
+
+msgid "Push"
+msgstr "Толкать"
+
+msgid "QUICK ACTIONS"
+msgstr "БЫСТРЫЕ ДЕЙСТВИЯ"
+
+msgid "Quick dimensions of one object"
+msgstr "Быстрый замер габаритов одного объекта"
+
+msgid "Quick select"
+msgstr "Быстрое выделение"
+
+msgid "Quick select / box / clear"
+msgstr "Быстрое выделение / рамка / снять"
+
+msgid "Quick transform (with Ctrl)"
+msgstr "Быстрая трансформация (с Ctrl)"
+
+msgid "RMB (tap) / Esc / "
+msgstr "ПКМ (короткий) / Esc / "
+
+msgid "RMB + Mouse"
+msgstr "ПКМ + Мышь"
+
+msgid "RMB + WASD on right — look around"
+msgstr "ПКМ + WASD справа — осмотр мира"
+
+msgid "RULER"
+msgstr "ЛИНЕЙКА"
+
+msgid "RUN LIST"
+msgstr "СПИСОК ЗАЕЗДОВ"
+
+msgid "Radius"
+msgstr "Радиус"
+
+msgid "Random floor tiling (seamless)"
+msgstr "Случайный тайлинг пола (без швов)"
+
+msgid "Randomize cell rotation and offset to hide tiling seams"
+msgstr "Случайный поворот и сдвиг ячеек, чтобы скрыть повторы и стыки склейки"
+
+msgid "Randomize clouds"
+msgstr "Другие облака"
+
+msgid "Randomize tiling"
+msgstr "Случайный порядок"
+
+msgid "Reading template library"
+msgstr "Чтение библиотеки шаблонов"
+
+msgid "Recent:"
+msgstr "Последние:"
+
+msgid "Rectangle"
+msgstr "Прямоугольник"
+
+msgid "Red axis (X)"
+msgstr "Красная линия"
+
+msgid "Redo"
+msgstr "Повтор"
+
+msgctxt "ed_redo_btn"
+msgid "Redo"
+msgstr "Вернуть"
+
+msgid "Redo (with Ctrl)"
+msgstr "Повтор (с Ctrl)"
+
+msgid "Refreshing template library..."
+msgstr "Обновление библиотеки шаблонов..."
+
+msgid "Remove library texture"
+msgstr "Убрать текстуру из библиотеки"
+
+msgid "Removes limits on object, part, and light counts on the map"
+msgstr "Снимает лимиты на количество объектов, деталей и ламп на карте"
+
+msgid "Repeat:"
+msgstr "Повтор:"
+
+msgid "Reset (Day)"
+msgstr "Сброс (День)"
+
+msgid "Reset 3D box select frame (H) color and opacity to defaults"
+msgstr "Сбросить цвет и прозрачность 3D-рамки выделения (H) к стандартным"
+
+msgid "Reset balls"
+msgstr "Сброс мячей"
+
+msgid "Reset current measurement"
+msgstr "Сбросить текущий замер"
+
+msgid "Reset keys"
+msgstr "Сбросить клавиши"
+
+msgid "Reset measurement (RMB / Esc)"
+msgstr "Сбросить замер (ПКМ / Esc)"
+
+msgid "Reset multi-select box (2+ objects) color and opacity to defaults"
+msgstr "Сбросить цвет и прозрачность куба мультивыделения (2+ объектов) к стандартным"
+
+msgid "Reset properties"
+msgstr "Сбросить параметры"
+
+msgid "Reset selection glow, color, and scale to defaults"
+msgstr "Сбросить яркость, цвет и масштаб выделения к стандартным"
+
+msgid "Reset size & rotation"
+msgstr "Сбросить размер и поворот"
+
+msgid "Reset sphere center"
+msgstr "Сброс центра шара"
+
+msgid "Reset sphere center to (0, 20, 0)"
+msgstr "Сбросить центр шара в (0, 20, 0)"
+
+msgid "Reset zone center"
+msgstr "Сброс центра зоны"
+
+msgid "Reset zone center to (0, height/2, 0)"
+msgstr "Сбросить центр зоны в (0, высота/2, 0)"
+
+msgid "Reset zone rotation"
+msgstr "Сброс поворота зоны"
+
+msgid "Reset zone rotation angles to (0, 0, 0)"
+msgstr "Сбросить углы поворота зоны в (0, 0, 0)"
+
+msgid "Restart (drone hovers until throttle)"
+msgstr "Рестарт (дрон зависает до дачи газа)"
+
+msgid "Resume"
+msgstr "Продолжить"
+
+msgid "Return"
+msgstr "Вернуться"
+
+msgid "Reveal selected in layers"
+msgstr "Показать выделенное в слоях"
+
+msgid "Right"
+msgstr "Вправо"
+
+msgid "Right panel"
+msgstr "Панель справа"
+
+msgid "Rotate"
+msgstr "Поворот"
+
+msgctxt "ed_rot_mode"
+msgid "Rotate"
+msgstr "Вращение"
+
+msgid "Rotate 15° / snap / reset"
+msgstr "Поворот 15° / сетка / сброс"
+
+msgid "Rotate with mouse (in rotate mode)"
+msgstr "Вращать мышью (в режиме вращения)"
+
+msgid "Rotate: tap +15°, hold — mouse"
+msgstr "Поворот: клик +15°, зажать — мышью"
+
+msgid "Rotation (°):"
+msgstr "Поворот (°):"
+
+msgid "Rotation: %d°"
+msgstr "Поворот: %d°"
+
+msgid "Ruler (F8)"
+msgstr "Линейка (F8)"
+
+msgid "Run"
+msgstr "Заезд"
+
+msgid "Run %d"
+msgstr "Заезд %d"
+
+msgid "Run list, best time, attempts"
+msgstr "Список заездов, лучшее время, попытки"
+
+msgid "SCULPT"
+msgstr "ПЛАСТИКА"
+
+msgid "SELECT · "
+msgstr "ВЫДЕЛЕНИЕ · "
+
+msgid "SELECTION & TRANSFORM"
+msgstr "ВЫДЕЛЕНИЕ И ТРАНСФОРМ"
+
+msgid "SHAPED CUTOUT"
+msgstr "ФИГУРНЫЙ ВЫРЕЗ"
+
+msgid "SPAWN DIRECTION"
+msgstr "НАПРАВЛЕНИЕ СПАВНА"
+
+msgid "SPRINT (TIME TRIAL)"
+msgstr "СПРИНТ (ЗАМЕР ВРЕМЕНИ)"
+
+msgid "SPRINT MODE"
+msgstr "РЕЖИМ СПРИНТА"
+
+msgid "SPRINT: RUNS"
+msgstr "СПРИНТ: ЗАЕЗДЫ"
+
+msgid "START RUN (F5)"
+msgstr "СТАРТ ЗАЕЗДА (F5)"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Save as my own copy (strip author signature)"
+msgstr "Сохранить как свою копию (без чужой подписи)"
+
+msgid "Save blueprint file"
+msgstr "Сохранить файл блюпринта"
+
+msgid "Save part file (.obipart)"
+msgstr "Сохранить файл детали (.obipart)"
+
+msgid "Saving file to disk"
+msgstr "Сохранение файла на диск"
+
+msgid "Saving file to disk..."
+msgstr "Сохранение файла на диск..."
+
+msgid "Scale finish sphere (B)"
+msgstr "Масштабирование сферы финиша (B)"
+
+msgid "Scale silhouette"
+msgstr "Масштабирование силуэта"
+
+msgid "Scale: %.2f"
+msgstr "Масштаб: %.2f"
+
+msgid "Scale: 0.50"
+msgstr "Масштаб: 0.50"
+
+msgid "Sculpt (I)"
+msgstr "Пластика (I)"
+
+msgid "Sculpt falloff"
+msgstr "Метод пластики"
+
+msgid "Search action or key…"
+msgstr "Поиск действия или клавиши…"
+
+msgid "Search by name"
+msgstr "Поиск по имени"
+
+msgid "Search by name, texture code, or author..."
+msgstr "Поиск по имени, коду текстуры или автора..."
+
+msgid "Select"
+msgstr "Выделение"
+
+msgid "Select / deselect"
+msgstr "Выделить / снять"
+
+msgid "Select / deselect (Alt — ignore group)"
+msgstr "Выделить / снять (Alt — без группы)"
+
+msgid "Select a shape or template for shaped cutout"
+msgstr "Выберите фигуру или шаблон для фигурного выреза"
+
+msgid "Select an image for texture"
+msgstr "Выберите картинку для текстуры"
+
+msgid "Select in 3D"
+msgstr "Выделить в 3D"
+
+msgid "Select multiple objects (combined size)"
+msgstr "Выбрать несколько объектов (общий размер)"
+
+msgid "Select objects first"
+msgstr "Сначала выделите объекты"
+
+msgid "Select objects on the map first"
+msgstr "Сначала выделите объекты на карте"
+
+msgid "Select shape"
+msgstr "Выделить фигуру"
+
+msgid "Selected "
+msgstr "Выбраны "
+
+msgid "Selected ball spawn: "
+msgstr "Выбран спавн мяча: "
+
+msgid "Selected: "
+msgstr "Выделен: "
+
+msgid "Selection & outlines"
+msgstr "Выделение и рамки"
+
+msgid "Selection color"
+msgstr "Цвет выделения"
+
+msgid "Selection frame color (H)"
+msgstr "Цвет рамки (H)"
+
+msgid "Selection frame opacity (H)"
+msgstr "Прозрачность рамки (H)"
+
+msgid "Selection glow intensity"
+msgstr "Яркость свечения выделения"
+
+msgid "Selection plasma scale"
+msgstr "Масштаб плазмы выделения"
+
+msgid "Selection zone (with Ctrl)"
+msgstr "Зона выделения (с Ctrl)"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Shape & light properties"
+msgstr "Параметры фигуры и света"
+
+msgid "Shape and rotation 0°–360°"
+msgstr "Форма и поворот 0°–360°"
+
+msgid "Shape color = light color"
+msgstr "Цвет фигуры = цвет света"
+
+msgid "Shape glow"
+msgstr "Свечение фигуры"
+
+msgid "Shape properties"
+msgstr "Параметры фигуры"
+
+msgid "Shape:"
+msgstr "Форма:"
+
+msgid "Shaped cutout"
+msgstr "Фигурный вырез"
+
+msgid "Shapes"
+msgstr "Фигуры"
+
+msgid "Shapes inventory / templates"
+msgstr "Инвентарь фигур / шаблоны"
+
+msgid "Shift + LMB on object"
+msgstr "Shift + ЛКМ по объекту"
+
+msgid "Show record trajectory again"
+msgstr "Вернуть отображение рекордной траектории"
+
+msgid "Show this attempt trajectory (green line)"
+msgstr "Показать траекторию этой попытки (зелёная линия)"
+
+msgid "Shrinking sphere"
+msgstr "Сужающийся шар"
+
+msgid "Shrinking sphere selected. %s"
+msgstr "Выделен сужающийся шар. %s"
+
+msgid "Sign"
+msgstr "Подпись"
+
+msgid "Sign exported parts and packs with your personal author key"
+msgstr "Подписывать экспортируемые детали и паки личным ключом автора"
+
+msgid "Sign with personal author key"
+msgstr "Подписать личным ключом автора"
+
+msgid "Signature & protection"
+msgstr "Подпись и защита"
+
+msgid "Simple mode"
+msgstr "Простой режим"
+
+msgid "Single axis"
+msgstr "Одна ось"
+
+msgid "Single object ignoring group"
+msgstr "Один объект без группы"
+
+msgid "Size"
+msgstr "Размер"
+
+msgctxt "ed_sculpt"
+msgid "Smooth"
+msgstr "Сгладить"
+
+msgid "Smooth camera damping"
+msgstr "Мягкое торможение камеры"
+
+msgid "Smooth camera velocity damping instead of instant stop"
+msgstr "Плавное затухание скорости при полёте камеры вместо мгновенной остановки"
+
+msgid "Snap [%s]: %s"
+msgstr "Сетка [%s]: %s"
+
+msgid "Snap to corners & centers"
+msgstr "Магнит к углам и центрам"
+
+msgid "Spawn direction"
+msgstr "Направление спавна"
+
+msgid "Spawn is already at map center"
+msgstr "Спавн уже в центре карты"
+
+msgid "Spawns are at the same point — move them apart"
+msgstr "Спавны находятся в одной точке — разнесите их в стороны"
+
+msgid "Spawns selected: %d"
+msgstr "Выделено спавнов: %d"
+
+msgid "Speed "
+msgstr "Скорость "
+
+msgid "Speed 1"
+msgstr "Скорость 1"
+
+msgid "Speed 1 / 2 (toggle)"
+msgstr "Скорость 1 / 2 (переключить)"
+
+msgid "Speed 1/2"
+msgstr "Скорость 1/2"
+
+msgid "Speed 2 (toggle with C)"
+msgstr "Скорость 2 (переключение на C)"
+
+msgid "Sphere"
+msgstr "Шар"
+
+msgid "Sphere: move, rotate, and ellipsoid scale on X/Y/Z."
+msgstr "Шар: сдвиг, поворот и эллипсоид по X/Y/Z."
+
+msgid "Sprint (Time Trial)"
+msgstr "Спринт (Замер времени)"
+
+msgctxt "ed_shape"
+msgid "Square"
+msgstr "Квадрат"
+
+msgid "Standard 60x100"
+msgstr "Стандарт 60x100"
+
+msgid "Standard arena light"
+msgstr "Стандартный свет арены"
+
+msgid "Star (5-pt)"
+msgstr "Звезда (5-луч.)"
+
+msgid "Start drone run"
+msgstr "Начать заезд на дроне"
+
+msgid "Start flight from camera (exit — %s or Esc)"
+msgstr "Старт полёта из камеры (выход — %s или Esc)"
+
+msgid "Start radius (R0):"
+msgstr "Старт. радиус (R0):"
+
+msgid "Starting sphere radius"
+msgstr "Стартовый радиус шара"
+
+msgid "Step %d of %d"
+msgstr "Шаг %d из %d"
+
+msgid "Strength"
+msgstr "Сила"
+
+msgid "Stretch"
+msgstr "Растянуть"
+
+msgid "Sun & clouds"
+msgstr "Солнце и облака"
+
+msgid "Sun elevation:"
+msgstr "Высота солнца:"
+
+msgid "Sunset"
+msgstr "Закат"
+
+msgid "Surfaces & floor"
+msgstr "Поверхности и пол"
+
+msgid "TEXT"
+msgstr "ТЕКСТ"
+
+msgid "TEXTURE LIBRARY"
+msgstr "БИБЛИОТЕКА ТЕКСТУР"
+
+msgid "TEXTURE LIBRARY (MAP FLOOR)"
+msgstr "БИБЛИОТЕКА ТЕКСТУР (ПОЛ КАРТЫ)"
+
+msgid "TEXTURE LIBRARY (OBJECT)"
+msgstr "БИБЛИОТЕКА ТЕКСТУР (ОБЪЕКТ)"
+
+msgid "TEXTURE LIBRARY (SURFACE)"
+msgstr "БИБЛИОТЕКА ТЕКСТУР (ПОВЕРХНОСТЬ)"
+
+msgid "THROUGH-HOLE"
+msgstr "СКВОЗНОЕ ОТВЕРСТИЕ"
+
+msgid "TOOLS & WINDOWS"
+msgstr "ИНСТРУМЕНТЫ И ОКНА"
+
+msgid "TRANSFORM"
+msgstr "ТРАНСФОРМАЦИЯ"
+
+msgid "Tags: ramp, park"
+msgstr "Теги: горка, детская"
+
+msgid "Template"
+msgstr "Шаблон"
+
+msgid "Template \"%s\" deleted"
+msgstr "Шаблон «%s» удалён"
+
+msgid "Template \"%s\" saved (%d objects)"
+msgstr "Шаблон «%s» сохранён (%d объектов)"
+
+msgid "Template (baked): "
+msgstr "Шаблон (запечённый): "
+
+msgid "Template info (tris, size, resources)"
+msgstr "Информация о шаблоне (полигоны, размер, ресурсы)"
+
+msgid "Template info: "
+msgstr "Информация о шаблоне: "
+
+msgid "Template name"
+msgstr "Имя шаблона"
+
+msgid "Template: "
+msgstr "Шаблон: "
+
+msgid "Template: %s"
+msgstr "Шаблон: %s"
+
+msgid "Templates"
+msgstr "Шаблоны"
+
+msgid "Templates (inventory)"
+msgstr "Шаблоны (инвентарь)"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Text, size, depth, font"
+msgstr "Текст, размер, толщина, шрифт"
+
+msgid "Texture"
+msgstr "Текстура"
+
+msgid "Texture \"%s\" added (Code: %s)"
+msgstr "Текстура «%s» добавлена (Код: %s)"
+
+msgid "Texture \"%s\" applied: %s"
+msgstr "Текстура «%s» применена: %s"
+
+msgid "Texture \"%s\" installed and selected"
+msgstr "Текстура «%s» установлена и выбрана"
+
+msgid "Texture (library):"
+msgstr "Текстура (библиотека):"
+
+msgid "Texture added to library"
+msgstr "Текстура добавлена в библиотеку"
+
+msgid "Texture added to library and applied"
+msgstr "Текстура добавлена в библиотеку и применена"
+
+msgid "Texture code: "
+msgstr "Код текстуры: "
+
+msgid "Texture import error"
+msgstr "Ошибка импорта текстуры"
+
+msgid "Texture name"
+msgstr "Название текстуры"
+
+msgid "Texture pack"
+msgstr "Пак текстур"
+
+msgid "Texture pack \"%s\": %d pcs"
+msgstr "Набор текстур «%s»: %d шт."
+
+msgid "Texture pack: %d pcs"
+msgstr "Набор текстур: %d шт."
+
+msgid "Texture saved: "
+msgstr "Текстура сохранена: "
+
+msgid "Texture:"
+msgstr "Текстура:"
+
+msgid "Textures in pack: %d pcs"
+msgstr "Текстуры в паке: %d шт."
+
+msgid "Theme \"%s\" applied: %s"
+msgstr "Тема \"%s\" применена: %s"
+
+msgid "This pack is already open"
+msgstr "Этот пак уже открыт"
+
+msgid "This tab cannot be closed"
+msgstr "Эту вкладку закрыть нельзя"
+
+msgid "Through-hole mode"
+msgstr "Режим сквозных отверстий"
+
+msgid "Through-holes (H)"
+msgstr "Сквозные отверстия (H)"
+
+msgid "Tile"
+msgstr "Плитка (Tile)"
+
+msgid "Tile size"
+msgstr "Размер плиток"
+
+msgid "Time of day: %s"
+msgstr "Время суток: %s"
+
+msgid "Time scale:"
+msgstr "Скорость времени:"
+
+msgid "Tint with color"
+msgstr "Тонировать цветом"
+
+msgid "To center"
+msgstr "К центру"
+
+msgid "To map center (0, 0)"
+msgstr "К центру карты (0, 0)"
+
+msgid "Toggle Speed 1 / Speed 2"
+msgstr "Переключить Скорость 1 / Скорость 2"
+
+msgid "Toggle Speed 1 / Speed 2 (key C)"
+msgstr "Переключить Скорость 1 / Скорость 2 (клавиша C)"
+
+msgid "Toggle emissive"
+msgstr "Сделать светящимся вкл/выкл"
+
+msgid "Toggle object light (with Ctrl)"
+msgstr "Вкл/выкл свет объекта (с Ctrl)"
+
+msgid "Toggle ruler"
+msgstr "Включить / выключить линейку"
+
+msgid "Too many parts in map (limit %d)"
+msgstr "В карте слишком много деталей (лимит %d)"
+
+msgid "Tool: Brush"
+msgstr "Инструмент: Кисть"
+
+msgid "Tool: Build"
+msgstr "Инструмент: Строить"
+
+msgid "Tool: Delete"
+msgstr "Инструмент: Удаление"
+
+msgid "Tool: Move"
+msgstr "Инструмент: Перемещение"
+
+msgid "Tool: Ruler"
+msgstr "Инструмент: Линейка"
+
+msgid "Tool: Sculpt"
+msgstr "Инструмент: Пластика"
+
+msgid "Tool: Select"
+msgstr "Инструмент: Выделение"
+
+msgid "Tool: Transform"
+msgstr "Инструмент: Трансформация"
+
+msgid "Tools"
+msgstr "Инструменты"
+
+msgid "Transform"
+msgstr "Трансформация"
+
+msgid "Transform (F6)"
+msgstr "Трансформация (F6)"
+
+msgid "Transform: move"
+msgstr "Трансформ: перемещение"
+
+msgid "Transform: rotate"
+msgstr "Трансформ: вращение"
+
+msgid "Trapezoid"
+msgstr "Трапеция"
+
+msgid "Triangle"
+msgstr "Треугольник"
+
+msgid "Turn shape or selected objects into glass (translucent, solid, cannot be painted in Paint Shop)"
+msgstr "Превратить фигуру или выделенные объекты в стекло (полупрозрачные, твёрдые, не раскрашиваются в Цехе)"
+
+msgid "Twilight"
+msgstr "Сумерки"
+
+msgid "Two axes"
+msgstr "Две оси"
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "Undo (with Ctrl)"
+msgstr "Отмена (с Ctrl)"
+
+msgid "Undo / redo (Ctrl+Y — redo)"
+msgstr "Отмена / повтор (Ctrl+Y — повтор)"
+
+msgid "Ungroup"
+msgstr "Разгруппировать"
+
+msgid "Uniform scale"
+msgstr "Пропорционально"
+
+msgid "Unsaved changes will be saved automatically."
+msgstr "Несохранённые изменения будут сохранены автоматически."
+
+msgid "Up"
+msgstr "Вверх"
+
+msgid "Up / down"
+msgstr "Подъём / спуск"
+
+msgid "Up / down (with RMB)"
+msgstr "Вверх / вниз (при ПКМ)"
+
+msgid "V — drag center, F6 — resize radius."
+msgstr "V — перетащить центр, F6 — менять радиус."
+
+msgid "V — move, B — rotate, F6 — resize sides."
+msgstr "V — сдвиг, B — поворот, F6 — стороны."
+
+msgid "Vertex deform"
+msgstr "Деформация вершин"
+
+msgid "Visually hides the 3D plasma boundary outline only in the editor (in gameplay it remains visible and active)"
+msgstr "Визуально скрывает контур плазменной 3D-границы только в редакторе (в самой игре граница остаётся видимой и активной)"
+
+msgid "WARNING: signature broken — file was modified!"
+msgstr "ВНИМАНИЕ: подпись нарушена — файл изменён!"
+
+msgid "WARNING: signature broken — pack was modified! | Pack code: %s"
+msgstr "ВНИМАНИЕ: подпись нарушена — пак изменён! | Код пака: %s"
+
+msgid "Wall X+ (Right)"
+msgstr "Стена X+ (Правая)"
+
+msgid "Wall X- (Left)"
+msgstr "Стена X- (Левая)"
+
+msgid "Wall Z+ (Orange)"
+msgstr "Стена Z+ (Оранж.)"
+
+msgid "Wall Z- (Blue)"
+msgstr "Стена Z- (Синие)"
+
+msgid "Wall zone"
+msgstr "Стена-зона"
+
+msgid "Wall zone (default)"
+msgstr "Стена-зона (основная)"
+
+msgid "Wave"
+msgstr "Вал"
+
+msgid "Wheel"
+msgstr "Колесо"
+
+msgid "Wheel while dragging"
+msgstr "Колесо при перетаскивании"
+
+msgid "When off, textures will not overwrite existing paint or photos on painted objects and templates"
+msgstr "Если выключено — текстура не будет заменять существующий рисунок или фото на раскрашенных объектах и шаблонах"
+
+msgid "Width (X):"
+msgstr "Ширина (X):"
+
+msgid "Width (X, 25..150 m):"
+msgstr "Ширина (X, 25..150 м):"
+
+msgid "Yes"
+msgstr "Да"
+
+msgid "Zone bounds"
+msgstr "Границы зоны"
+
+msgid "Zone bounds (plasma walls)"
+msgstr "Ограничитель зоны (плазменные стены)"
+
+msgid "Zone ceiling"
+msgstr "Потолок зоны"
+
+msgid "Zone position"
+msgstr "Позиция зоны"
+
+msgid "Zone rotation"
+msgstr "Поворот зоны"
+
+msgid "Zone shape:"
+msgstr "Форма зоны:"
+
+msgid "Zone shape: "
+msgstr "Форма зоны: "
+
+msgid "Zone size"
+msgstr "Размер зоны"
+
+msgid "Zone size (preset)"
+msgstr "Размер зоны (пресет)"
+
+msgid "[R] in flight"
+msgstr "[R] в полёте"
+
+msgid "[color=#C8FF1A][b]1. CAMERA & NAVIGATION[/b][/color]\n"
+msgstr "[color=#C8FF1A][b]1. КАМЕРА И НАВИГАЦИЯ[/b][/color]\n"
+
+msgid "[color=#C8FF1A][b]2. BUILDING & BRUSH[/b][/color]\n"
+msgstr "[color=#C8FF1A][b]2. СТРОИТЕЛЬСТВО И КИСТЬ[/b][/color]\n"
+
+msgid "[color=#C8FF1A][b]3. SELECTION, GROUPS & TRANSFORM[/b][/color]\n"
+msgstr "[color=#C8FF1A][b]3. ВЫДЕЛЕНИЕ, ГРУППЫ И ТРАНСФОРМ[/b][/color]\n"
+
+msgid "[color=#C8FF1A][b]4. TOOLS & PANELS[/b][/color]\n"
+msgstr "[color=#C8FF1A][b]4. ИНСТРУМЕНТЫ И ОКНА[/b][/color]\n"
+
+msgid "[color=#C8FF1A][b]5. DRONE TEST FLIGHT[/b][/color]\n"
+msgstr "[color=#C8FF1A][b]5. ПОЛЁТ НА ДРОНЕ[/b][/color]\n"
+
+msgid "move"
+msgstr "перемещение"
+
+msgid "no time"
+msgstr "нет времени"
+
+msgid "off"
+msgstr "выкл"
+
+msgid "on"
+msgstr "вкл"
+
+msgid "part"
+msgstr "деталь"
+
+msgid "rotate"
+msgstr "вращение"
+
+msgid "top contributor: —"
+msgstr "главный вклад: —"
+
+msgid "unspecified"
+msgstr "не указан"
+
+msgid "← Back to runs"
+msgstr "← К списку заездов"
+
+msgid " (baked)"
+msgstr " (запечённый)"
+
+msgid " (copy)"
+msgstr " (копия)"
+
+msgid "%.2f m"
+msgstr "%.2f м"
+
+msgid "%.2f × %.2f × %.2f m"
+msgstr "%.2f × %.2f × %.2f м"
+
+msgid "%d%% (%.2fx — %.1fx slower)"
+msgstr "%d%% (%.2fx — в %.1f раза)"
+
+msgid "%s spawn is already on the map — only 1 allowed"
+msgstr "Спавн %s уже есть на карте — можно поставить только 1"
+
+msgid "%s step %d of door #%d"
+msgstr "%s шаг %d двери №%d"
+
+msgid "%s team spawn is already on the map — only 1 allowed"
+msgstr "Спавн команды %s уже есть на карте — можно поставить только 1"
+
+msgid "Add Checkpoint %d (%s) to door #%d"
+msgstr "Добавление Чекпоинта %d (%s) двери №%d"
+
+msgid "Add circle"
+msgstr "Добавить круг"
+
+msgid "Add square"
+msgstr "Добавить квадрат"
+
+msgid "Added Checkpoint %d (%s) for door #%d"
+msgstr "Добавлен Чекпоинт %d (%s) для двери №%d"
+
+msgid "Added checkpoints (%d) to Pattern Door #%d"
+msgstr "Добавлено чекпоинтов (%d) к Паттерн-двери №%d"
+
+msgid "Added checkpoints to Pattern Doors: %d"
+msgstr "Добавлено чекпоинтов к Паттерн-дверям: %d"
+
+msgid "Aim at an object to measure its dimensions"
+msgstr "Наведите прицел на объект для замера габаритов"
+
+msgid "Aim camera at layer and highlight"
+msgstr "Навести прицел на слой и подсветить"
+
+msgid "Aim light"
+msgstr "Наведение света"
+
+msgid "Airlock #%d"
+msgstr "Шлюз №%d"
+
+msgid "Airlock #%d settings"
+msgstr "Параметры шлюза №%d"
+
+msgid "Airlock #%d settings saved (delay %.1f s, closed %.1f s)"
+msgstr "Параметры шлюза №%d сохранены (задерж. %.1f с, закрыт %.1f с)"
+
+msgid "All frames are hidden (enable \"Show frames\" below)"
+msgstr "Все рамки скрыты (включите «Показывать рамки» ниже)"
+
+msgid "Allowed role:"
+msgstr "Доступ для роли:"
+
+msgid "Arena size set: %s"
+msgstr "Размер арены установлен: %s"
+
+msgid "Attempt #%d trajectory (best)"
+msgstr "Траектория попытки #%d (рекорд)"
+
+msgid "Attempt deleted"
+msgstr "Попытка удалена"
+
+msgid "Bake"
+msgstr "Запекание"
+
+msgid "Bake (%d) for +FPS"
+msgstr "Запечь (%d) для +FPS"
+
+msgid "Bake canceled: object would exceed polygon limit (limit 5M, current %d)"
+msgstr "Запекание отменено: объект превысит лимит полигонов (лимит 5 млн, сейчас %d)"
+
+msgid "Bake group"
+msgstr "Запечь группу"
+
+msgid "Baked"
+msgstr "Запечённое"
+
+msgid "Baked object"
+msgstr "Запечённый объект"
+
+msgid "Baked objects: %d"
+msgstr "Запечено объектов: %d"
+
+msgid "Baked objects: %d (%d parts)"
+msgstr "Запечено объектов: %d (%d деталей)"
+
+msgid "Baking objects"
+msgstr "Запекание объектов"
+
+msgid "Ball / Sphere"
+msgstr "Шар / Сфера"
+
+msgid "Best: %.3f s"
+msgstr "Рекорд: %.3f с"
+
+msgid "Blue (chaser)"
+msgstr "Синяя (догоняющий)"
+
+msgid "Blue line"
+msgstr "Синяя линия"
+
+msgid "Box / Cube"
+msgstr "Бокс / Куб"
+
+msgid "Box: face balls — resize, side handle — move. Enter / [%s] — done, [%s] — cancel, [%s] — delete inside box"
+msgstr "Рамка: шарики на гранях — размер, косточка сбоку — перемещение. Enter / [%s] — готово, [%s] — отмена, [%s] — удалить всё в рамке"
+
+msgid "Building and placing (%d / %d)..."
+msgstr "Сборка и размещение (%d / %d)..."
+
+msgid "Building editor interface..."
+msgstr "Построение интерфейса редактора..."
+
+msgid "Building merged object..."
+msgstr "Сборка монолитного объекта..."
+
+msgid "Building objects (%d / %d)..."
+msgstr "Сборка объектов (%d / %d)..."
+
+msgid "Cannot delete the only run!"
+msgstr "Нельзя удалить единственный заезд!"
+
+msgid "Cannot fly: an object is too close, the drone would get stuck"
+msgstr "Полёт невозможен: рядом объект, дрон застрянет"
+
+msgid "Cannot fly: point is in the goal/ball zone or outside the arena"
+msgstr "Полёт невозможен: точка в зоне ворот/мяча или вне арены"
+
+msgid "Cannot fly: point is under the map"
+msgstr "Полёт невозможен: точка под картой"
+
+msgid "Cannot paste here: goal/ball zone or arena boundary"
+msgstr "Сюда вставить нельзя: зона ворот/мяча или граница арены"
+
+msgid "Cannot start run: start point is inside an obstacle!"
+msgstr "Нельзя начать заезд: точка старта внутри препятствия!"
+
+msgid "Cannot start run: start point is outside the arena or too close to the floor!"
+msgstr "Нельзя начать заезд: точка старта вне арены или слишком близко к полу!"
+
+msgid "Cannot start run: start point is under the map or too close to the floor!"
+msgstr "Нельзя начать заезд: точка старта под картой или слишком близко к полу!"
+
+msgid "Checkpoint %d added to Pattern Door #%d"
+msgstr "Чекпоинт %d добавлен к Паттерн-двери №%d"
+
+msgid "Click 1 — start · Ctrl+LMB — measure multiple"
+msgstr "Клик 1 — старт · Ctrl+ЛКМ — замер нескольких"
+
+msgid "Clipboard is empty"
+msgstr "Буфер пуст"
+
+msgid "Close cooldown after pass (sec):"
+msgstr "Кулдаун закрытия после пролёта (сек):"
+
+msgid "Close ✖"
+msgstr "Закрыть ✖"
+
+msgid "Conversion canceled: "
+msgstr "Конвертация отменена: "
+
+msgid "Convert baked objects"
+msgstr "Конвертация запечённых"
+
+msgid "Converted to parts: %d"
+msgstr "Конвертировано в детали: %d"
+
+msgid "Copied objects: %d"
+msgstr "Скопировано объектов: %d"
+
+msgid "Created Checkpoint %d for Pattern Door #%d"
+msgstr "Создан Чекпоинт %d для Паттерн-двери №%d"
+
+msgid "Created new run: %s"
+msgstr "Создан новый заезд: %s"
+
+msgid "Created pattern link #%d (Door and Checkpoint 1)"
+msgstr "Создана паттерновая связка №%d (Дверь и Чекпоинт 1)"
+
+msgid "Created signal link #%d (Door and Frame)"
+msgstr "Создана сигнальная связка №%d (Дверь и Рамка)"
+
+msgid "Creating new map..."
+msgstr "Создание новой карты..."
+
+msgid "Current best: %.3f s"
+msgstr "Текущий рекорд: %.3f с"
+
+msgid "Custom cutout"
+msgstr "Фигурный вырез"
+
+msgid "Cut complete! Polygons optimized: %d object(s)"
+msgstr "Вырезано! Полигоны оптимизированы: %d объект(ов)"
+
+msgid "Cutout (%s)"
+msgstr "Вырез (%s)"
+
+msgid "Cylinder rotates only around the vertical Y axis (tilt disabled)"
+msgstr "Цилиндр вращается только вокруг вертикальной оси Y (наклон запрещён)"
+
+msgid "Decals"
+msgstr "Наклейки"
+
+msgid "Deformation"
+msgstr "Деформация"
+
+msgid "Deformation complete"
+msgstr "Деформация готова"
+
+msgid "Deformation is unavailable for the 3D map bounds zone"
+msgstr "Деформация недоступна для 3D-зоны границ карты"
+
+msgid "Deformation is unavailable for the spawn platform"
+msgstr "Деформация недоступна для платформы спавна"
+
+msgid "Deformation off"
+msgstr "Деформация выкл"
+
+msgid "Deformation: %d / %d"
+msgstr "Деформация: %d / %d"
+
+msgid "Delay before closing after frame (sec):"
+msgstr "Через сколько закрывается после рамки (сек):"
+
+msgid "Delay before closing after touch (sec):"
+msgstr "Через сколько закрывается после касания (сек):"
+
+msgid "Delay before reopening (sec):"
+msgstr "Через сколько открывается обратно (сек):"
+
+msgid "Delete (eraser)"
+msgstr "Удаление (ластик)"
+
+msgid "Delete object"
+msgstr "Удаление объекта"
+
+msgid "Delete step %d"
+msgstr "Удалить шаг %d"
+
+msgid "Delete step %d of door #%d"
+msgstr "Удаление шага %d двери №%d"
+
+msgid "Direct · click to lock"
+msgstr "Напрямую · нажмите для фиксации"
+
+msgid "Door #%d (Checkpoints: %d) ▶"
+msgstr "Дверь №%d (Чекпоинтов: %d) ▶"
+
+msgid "Door #%d close delay: %.1f s"
+msgstr "Время до закрытия двери №%d: %.1f с"
+
+msgid "Door #%d frames visibility: %s"
+msgstr "Видимость рамок двери №%d: %s"
+
+msgid "Door #%d line visibility: %s"
+msgstr "Видимость линии двери №%d: %s"
+
+msgid "Door #%d timeout: %.1f s"
+msgstr "Таймаут двери №%d: %.1f с"
+
+msgid "Error: silhouette contains no mesh"
+msgstr "Ошибка: силуэт не содержит меша"
+
+msgid "Extra duel spawn skipped (only 1 per player allowed)"
+msgstr "Лишний спавн дуэли пропущен (можно только по 1 на игрока)"
+
+msgid "FINISH! Time: %s (+%.3f s)"
+msgstr "ФИНИШ! Время: %s (+%.3f с)"
+
+msgid "Failed to create silhouette"
+msgstr "Не удалось создать силуэт"
+
+msgid "Find"
+msgstr "Найти"
+
+msgid "Finish B selected. Transform box active (scale / move / rotate)"
+msgstr "Финиш B выбран. Рамка трансформации активна (масштаб / перемещение / вращение)"
+
+msgid "Finish shape changed: %s"
+msgstr "Форма финиша изменена: %s"
+
+msgid "Flight: [%s] or Esc — return to editor"
+msgstr "Полёт: [%s] или Esc — вернуться в редактор"
+
+msgid "Gizmo axes: "
+msgstr "Оси гизмо: "
+
+msgid "Glass cannot be enabled for this object"
+msgstr "Для этого объекта нельзя включить стекло"
+
+msgid "Glass cannot be painted in the Paint Shop — adjust color and opacity in the right panel"
+msgstr "Стекло нельзя раскрашивать в «Цехе покраски» — настройте цвет и прозрачность в панели справа"
+
+msgid "Glass objects (%d) skipped — glass cannot be painted in the Paint Shop"
+msgstr "Стеклянные объекты (%d) пропущены — стекло не раскрашивается в Цехе"
+
+msgid "Glass: off"
+msgstr "Стекло: выкл"
+
+msgid "Glass: on"
+msgstr "Стекло: вкл"
+
+msgid "Group"
+msgstr "Группа"
+
+msgid "Hide / show layer (90% transparency)"
+msgstr "Скрыть / показать слой (90% прозрачности)"
+
+msgid "Hide layer"
+msgstr "Скрытие слоя"
+
+msgid "Hide step %d"
+msgstr "Скрыть шаг %d"
+
+msgid "Hole diameter: %.2f m"
+msgstr "Диаметр отверстия: %.2f м"
+
+msgid "Hole mode: OFF"
+msgstr "Режим отверстий: ВЫКЛ"
+
+msgid "Hole mode: ON (LMB — punch, Wheel — size)"
+msgstr "Режим отверстий: ВКЛ (ЛКМ — пробить, Колесо — размер)"
+
+msgid "Hole punched!"
+msgstr "Отверстие пробито!"
+
+msgid "How many seconds the door stays open after passing all frames"
+msgstr "Сколько секунд дверь остаётся открытой после прохождения всех рамок"
+
+msgid "Initializing drone physics and systems..."
+msgstr "Инициализация физики и систем дрона..."
+
+msgid "LMB — 1 object · Ctrl+LMB / H — multiple"
+msgstr "ЛКМ — 1 объект · Ctrl+ЛКМ / H — несколько"
+
+msgid "LMB — shared target point, RMB — cancel"
+msgstr "ЛКМ — общая точка цели, ПКМ — отмена"
+
+msgid "LOADING MAP INTO EDITOR"
+msgstr "ЗАГРУЗКА КАРТЫ В РЕДАКТОР"
+
+msgid "LOWER THROTTLE TO START"
+msgstr "ОПУСТИТЕ ГАЗ ВНИЗ ДЛЯ СТАРТА"
+
+msgid "Lattice: drag node with LMB, wheel while dragging — depth, U — exit"
+msgstr "Клетка: ЛКМ по узлу — тянуть, колесо при перетаскивании — глубина, U — выйти"
+
+msgid "Length (blue)"
+msgstr "Длина (синяя)"
+
+msgid "Library texture"
+msgstr "Текстура из библиотеки"
+
+msgid "Light at shape"
+msgstr "Свет у фигуры"
+
+msgid "Light direction"
+msgstr "Направление света"
+
+msgid "Light settings"
+msgstr "Параметры света"
+
+msgid "Light source limit: %d"
+msgstr "Лимит источников света: %d"
+
+msgid "Loading drone model"
+msgstr "Загрузка модели дрона"
+
+msgid "Locked · click to start a new measurement"
+msgstr "Зафиксировано · клик начнёт новый замер"
+
+msgid "Make the object emissive first"
+msgstr "Сначала сделайте объект светящимся"
+
+msgid "Make unique"
+msgstr "Сделать уникальным"
+
+msgid "Map budget exhausted: paste will not fit"
+msgstr "Бюджет карты исчерпан: вставка не поместится"
+
+msgid "Map is full: cannot unbake"
+msgstr "Карта переполнена: разобрать нельзя"
+
+msgid "Map overloaded: load %d%%, limit %d%%. Object not added — remove excess or replace heavy objects. %s"
+msgstr "Карта перегружена: нагрузка %d%%, предел %d%%. Объект не добавлен — удалите лишнее или замените тяжёлые объекты. %s"
+
+msgid "Medium (15%)"
+msgstr "Средняя (15%)"
+
+msgid "Minimum radius: %d m"
+msgstr "Минимальный радиус: %d м"
+
+msgid "Move selection"
+msgstr "Сдвиг выделенного"
+
+msgid "NEW RECORD: %s!"
+msgstr "НОВЫЙ РЕКОРД: %s!"
+
+msgid "Narrow (65%)"
+msgstr "Узкая (65%)"
+
+msgid "New map"
+msgstr "Новая карта"
+
+msgid "No baked objects"
+msgstr "Нет запечённых объектов"
+
+msgid "No baked objects to convert"
+msgstr "Нет запечённых объектов для конвертации"
+
+msgid "No groups in selection"
+msgstr "В выделении нет групп"
+
+msgid "No objects selected"
+msgstr "Нет выделенных объектов"
+
+msgid "No pattern doors on this map yet.\\nSelect \"Pattern door\" in the build menu."
+msgstr "На карте пока нет паттерновых дверей.\\nВыберите «Паттерн дверь» в меню стройки."
+
+msgid "No surface under cursor"
+msgstr "Под курсором нет поверхности"
+
+msgid "Nothing"
+msgstr "Ничего"
+
+msgid "Object: %s"
+msgstr "Объект: %s"
+
+msgid "Offset light"
+msgstr "Свет в сторону"
+
+msgid "Optimizing and baking geometry..."
+msgstr "Оптимизация и запекание геометрии..."
+
+msgid "Optimizing map objects..."
+msgstr "Оптимизация объектов карты..."
+
+msgid "Orange (runner)"
+msgstr "Оранжевая (убегающий)"
+
+msgid "PATTERN DOORS"
+msgstr "ПАТТЕРНОВЫЕ ДВЕРИ"
+
+msgid "PREPARING EDITOR"
+msgstr "ПОДГОТОВКА РЕДАКТОРА"
+
+msgid "Packing parts (%d pcs)..."
+msgstr "Упаковка деталей (%d шт.)..."
+
+msgid "Paint"
+msgstr "Покраска"
+
+msgid "Painting %d objects..."
+msgstr "Покраска %d объектов..."
+
+msgid "Part made unique"
+msgstr "Деталь сделана уникальной"
+
+msgid "Part not created: "
+msgstr "Деталь не создана: "
+
+msgid "Part not found"
+msgstr "Деталь не найдена"
+
+msgid "Pattern door #%d"
+msgstr "Паттерн-дверь №%d"
+
+msgid "Pipe wall thickness"
+msgstr "Толщина стенки трубы"
+
+msgid "Pipe wall thickness: %d%%"
+msgstr "Толщина стенки трубы: %d%%"
+
+msgid "Place: "
+msgstr "Постановка: "
+
+msgid "Placing objects (%d / %d)..."
+msgstr "Размещение объектов (%d / %d)..."
+
+msgid "Placing structure on map"
+msgstr "Установка структуры на карту"
+
+msgid "Plasma opacity #%d: %d%%"
+msgstr "Прозрачность плазмы №%d: %d%%"
+
+msgid "Plasma opacity (%):"
+msgstr "Степень прозрачности плазмы (%):"
+
+msgid "Plasma opacity:"
+msgstr "Прозрачность плазмы:"
+
+msgid "Point A (Start) selected. Move it with the gizmo arrows"
+msgstr "Точка А (Старт) выбрана. Перемещайте стрелками гизмо"
+
+msgid "Point A (Start) set!"
+msgstr "Точка А (Старт) установлена!"
+
+msgid "Point A: (%.1f, %.1f, %.1f)\\nPoint B: (%.1f, %.1f, %.1f)"
+msgstr "Точка А: (%.1f, %.1f, %.1f)\\nТочка B: (%.1f, %.1f, %.1f)"
+
+msgid "Point B (Finish) set!"
+msgstr "Точка B (Финиш) установлена!"
+
+msgid "Polygon limit (%d): detail cannot increase further"
+msgstr "Лимит полигонов (%d): детализация не растёт"
+
+msgid "Preparing flight"
+msgstr "Подготовка к полёту"
+
+msgid "Preparing objects (0 / %d)..."
+msgstr "Подготовка объектов (0 / %d)..."
+
+msgid "Preparing tools and preview..."
+msgstr "Подготовка инструментов и превью..."
+
+msgid "Processing geometry (%d/%d)..."
+msgstr "Обработка геометрии (%d/%d)..."
+
+msgid "Processing geometry..."
+msgstr "Обработка геометрии..."
+
+msgid "Punching hole"
+msgstr "Пробивка отверстия"
+
+msgid "READY: raise throttle to start!"
+msgstr "ГОТОВ: дайте газ для старта!"
+
+msgid "RUN IN PROGRESS!"
+msgstr "ЗАЕЗД ИДЁТ!"
+
+msgid "Reading and unpacking map"
+msgstr "Чтение и распаковка карты"
+
+msgid "Reading map file..."
+msgstr "Чтение файла карты..."
+
+msgid "Red line"
+msgstr "Красная линия"
+
+msgid "Rename group"
+msgstr "Переименование группы"
+
+msgid "Reset texture"
+msgstr "Сброс текстуры"
+
+msgid "Role door #%d"
+msgstr "Ролевая дверь №%d"
+
+msgid "Role door #%d settings"
+msgstr "Параметры ролевой двери №%d"
+
+msgid "Role door #%d: %s, cooldown %.1f s"
+msgstr "Ролевая дверь №%d: %s, кулдаун %.1f с"
+
+msgid "Rotate selection"
+msgstr "Поворот выделенного"
+
+msgid "Run deleted"
+msgstr "Заезд удалён"
+
+msgid "SPRINT: %s"
+msgstr "СПРИНТ: %s"
+
+msgid "Saved your own copy of the map (without the original signature)"
+msgstr "Сохранена ваша копия карты (без чужой подписи)"
+
+msgid "Sculpt"
+msgstr "Пластика"
+
+msgid "Sculpt is unavailable for sprint markers!"
+msgstr "Пластика для маркеров спринта недоступна!"
+
+msgid "Sculpt is unavailable for the 3D map bounds zone"
+msgstr "Пластика недоступна для 3D-зоны границ карты"
+
+msgid "Sculpt is unavailable for the spawn platform"
+msgstr "Пластика недоступна для платформы спавна"
+
+msgid "Select a part instance"
+msgstr "Выделите экземпляр детали"
+
+msgid "Select a point"
+msgstr "Выберите точку"
+
+msgid "Select an object"
+msgstr "Выберите объект"
+
+msgid "Select an object (Select tool, Ctrl+LMB)"
+msgstr "Выделите объект (инструмент Выделение, Ctrl+ЛКМ)"
+
+msgid "Select an object first"
+msgstr "Сначала выделите объект"
+
+msgid "Select an object for the Paint Shop first"
+msgstr "Сначала выделите объект для «Цеха покраски»"
+
+msgid "Select at least 2 objects"
+msgstr "Выделите минимум 2 объекта"
+
+msgid "Select light sources in \"Spot\" mode"
+msgstr "Выделите источники света в режиме «Направленный»"
+
+msgid "Select shapes"
+msgstr "Выделите фигуры"
+
+msgid "Selected %d objects (%d parts total). Click to bake them into a single mesh (Ctrl+B) and relieve the GPU."
+msgstr "Выделено %d объектов (всего %d деталей). Нажмите, чтобы запечь их в монолит (Ctrl+B) и разгрузить видеокарту."
+
+msgid "Selected %d separate parts. Click to bake them into a single mesh (Ctrl+B) and relieve the GPU."
+msgstr "Выделено %d отдельных деталей. Нажмите, чтобы запечь их в монолит (Ctrl+B) и разгрузить видеокарту."
+
+msgid "Selected objects: %d"
+msgstr "Выделено объектов: %d"
+
+msgid "Selected: %d pcs"
+msgstr "Выделено: %d шт."
+
+msgid "Selection zone: "
+msgstr "Зона выделения: "
+
+msgid "Show connecting line"
+msgstr "Показывать соединяющую линию"
+
+msgid "Show frames"
+msgstr "Показывать рамки"
+
+msgid "Show more"
+msgstr "Показать ещё"
+
+msgid "Show step %d"
+msgstr "Показать шаг %d"
+
+msgid "Showing best trajectory"
+msgstr "Отображается рекордная траектория"
+
+msgid "Shrinking sphere is configured in Esc → Arena (single map zone)"
+msgstr "Сужающийся шар настраивается в Esc → Арена (единая зона карты)"
+
+msgid "Shrinking sphere zone"
+msgstr "Зона сужения сферы"
+
+msgid "Shrinking zone: %d m → min. %d m"
+msgstr "Зона сужения: %d м → мин. %d м"
+
+msgid "Signal link #%d (Door and Frame)"
+msgstr "Сигнальная связка №%d (Дверь и Рамка)"
+
+msgid "Signal link #%d settings"
+msgstr "Параметры сигнальной связки №%d"
+
+msgid "Signal link #%d settings saved"
+msgstr "Параметры сигнальной связки №%d сохранены"
+
+msgid "Silhouette does not intersect any object to cut!"
+msgstr "Силуэт не пересекает ни один объект для вырезания!"
+
+msgid "Silhouette mode: "
+msgstr "Режим силуэта: "
+
+msgid "Silhouette ready: move (V), rotate (B), scale (Ctrl+T), then press Enter"
+msgstr "Силуэт готов: двигайте (V), вращайте (B), масштабируйте (Ctrl+T), затем нажмите Enter"
+
+msgid "Spawn platform cannot be deformed or scaled — only move and rotate are allowed"
+msgstr "Платформу спавна нельзя деформировать или масштабировать — можно только перемещать и поворачивать"
+
+msgid "Speed %d"
+msgstr "Скорость %d"
+
+msgid "Speed: %d%% (%.1fx slow-mo)"
+msgstr "Скорость: %d%% (Замедление в %.1f раза)"
+
+msgid "Speed: 100% (Normal)"
+msgstr "Скорость: 100% (Норма)"
+
+msgid "Sprint points cannot be deformed"
+msgstr "Точки спринта нельзя деформировать"
+
+msgid "Sprint points cannot be deleted"
+msgstr "Точки спринта нельзя удалить"
+
+msgid "Starting radius: %d m"
+msgstr "Стартовый радиус: %d м"
+
+msgid "Step %d"
+msgstr "Шаг %d"
+
+msgid "Step %d deleted. Checkpoints renumbered"
+msgstr "Шаг %d удалён. Чекпоинты перенумерованы"
+
+msgid "Template cutout"
+msgstr "Вырезание шаблоном"
+
+msgid "Texture applied (%d). Skipped painted: %d — enable the \"Over paint\" toggle"
+msgstr "Текстура применена (%d). Пропущено раскрашенных: %d — включите тумблер «Поверх покраски»"
+
+msgid "The main 3D zone cannot be copied (only one zone per map is allowed)"
+msgstr "Главную 3D-зону нельзя копировать (на карте может быть только одна зона)"
+
+msgid "The main 3D zone cannot be deleted (disable it in the \"Arena\" tab)"
+msgstr "Главную 3D-зону нельзя удалить (отключите её во вкладке «Арена»)"
+
+msgid "The shrinking sphere is perfectly round — rotation is not needed"
+msgstr "Сужающийся шар идеально круглый — вращение не требуется"
+
+msgid "Thick (35%)"
+msgstr "Толстая (35%)"
+
+msgid "Thin (5%)"
+msgstr "Тонкая (5%)"
+
+msgid "This arena element cannot be scaled"
+msgstr "Этот элемент арены нельзя масштабировать"
+
+msgid "This attempt has no saved trajectory"
+msgstr "У этой попытки нет сохранённой траектории"
+
+msgid "This is not a part instance"
+msgstr "Это не экземпляр детали"
+
+msgid "This object cannot be sculpted"
+msgstr "Этот объект нельзя лепить"
+
+msgid "This object is already painted. To apply a texture over the paint/photo, enable the \"Over paint\" toggle."
+msgstr "Объект уже раскрашен. Чтобы наложить текстуру поверх рисунка/фото, включите тумблер «Поверх покраски»."
+
+msgid "This object is not valid for this map type (Duel only)"
+msgstr "Этот объект не подходит для данного типа карты (только для Дуэли)"
+
+msgid "This object is not valid for this map type (Freeze Tag only)"
+msgstr "Этот объект не подходит для данного типа карты (только для Заморозки)"
+
+msgid "Through hole"
+msgstr "Сквозное отверстие"
+
+msgid "Time closed (sec):"
+msgstr "Сколько времени закрыт (сек):"
+
+msgid "Time until close (sec):"
+msgstr "Время до закрытия (сек):"
+
+msgid "Timeout (sec):"
+msgstr "Таймаут (сек):"
+
+msgid "Too many objects (%d) for the Paint Shop. Select up to 8 objects or use the palette!"
+msgstr "Слишком много объектов (%d) для «Цеха покраски». Выделите до 8 объектов или используйте палитру!"
+
+msgid "Too many objects on the map"
+msgstr "Слишком много объектов на карте"
+
+msgid "Turn off J mode to change gizmo axes"
+msgstr "Выключите режим J, чтобы менять оси гизмо"
+
+msgid "Unbake"
+msgstr "Распекание"
+
+msgid "Unbaked objects: %d"
+msgstr "Распечено объектов: %d"
+
+msgid "Unbaking objects (%d / %d)..."
+msgstr "Разбор объектов (%d / %d)..."
+
+msgid "Unbaking objects (0 / %d)..."
+msgstr "Разбор объектов (0 / %d)..."
+
+msgid "Unbaking structure"
+msgstr "Распекание структуры"
+
+msgid "Wall thickness (% of radius):"
+msgstr "Толщина стенки (% от радиуса):"
+
+msgid "Width (red)"
+msgstr "Ширина (красная)"
+
+msgid "Zone starting radius"
+msgstr "Стартовый радиус зоны"
+
+msgid "[%s] / Esc — return to editor"
+msgstr "[%s] / Esc — вернуться в редактор"
+
+msgid "[R] — restart | [ [ / ] ] or [ - / = ] — time scale | [Esc] — exit"
+msgstr "[R] — рестарт | [ [ / ] ] или [ - / = ] — скорость времени | [Esc] — выход"
+
+msgid "move (V)"
+msgstr "перемещение (V)"
+
+msgid "object"
+msgstr "объект"
+
+msgid "part is empty"
+msgstr "деталь пуста"
+
+msgid "rotate (B)"
+msgstr "вращение (B)"
+
+msgid "world"
+msgstr "мир"
+
+msgid "◀ All pattern doors"
+msgstr "◀ Все паттерн-двери"
+
+msgctxt "ed_copy_name"
+msgid "Copy"
+msgstr "Копия"
+
+msgctxt "ed_layer_unbake"
+msgid "Unbake"
+msgstr "Распечь"
+
+msgctxt "ed_role_color"
+msgid "Blue"
+msgstr "Синяя"
+
+msgctxt "ed_role_color"
+msgid "Orange"
+msgstr "Оранжевая"
+
+msgctxt "ed_shape"
+msgid "circle"
+msgstr "круг"
+
+msgctxt "ed_shape"
+msgid "square"
+msgstr "квадрат"
+
+msgctxt "ed_spawn_of"
+msgid "Player 1"
+msgstr "Игрока 1"
+
+msgctxt "ed_spawn_of"
+msgid "Player 2"
+msgstr "Игрока 2"
+
+msgctxt "ed_sprint_run"
+msgid "Run"
+msgstr "Заезд"
+
+msgctxt "ed_team_of"
+msgid "Blue"
+msgstr "Синих"
+
+msgctxt "ed_team_of"
+msgid "Orange"
+msgstr "Оранжевых"
+
+msgctxt "ed_toggle"
+msgid "Off"
+msgstr "Выкл"
+
+msgctxt "ed_toggle"
+msgid "On"
+msgstr "Вкл"
+
+msgctxt "ed_undo"
+msgid "Clear map"
+msgstr "Очистка карты"
+
+msgctxt "ed_undo"
+msgid "Delete selection"
+msgstr "Удаление выделенного"
+
+msgctxt "ed_undo"
+msgid "Paint selection"
+msgstr "Покраска выделенного"
+
+msgctxt "ed_undo"
+msgid "Paste"
+msgstr "Вставка"
+
+msgctxt "ed_undo_group"
+msgid "Group"
+msgstr "Группировка"
+
+msgctxt "ed_undo_move"
+msgid "Move"
+msgstr "Перемещение"
+
+msgctxt "ed_undo_rename"
+msgid "Rename"
+msgstr "Переименование"
+
+msgctxt "ed_undo_ungroup"
+msgid "Ungroup"
+msgstr "Разгруппировка"
+
+msgctxt "ed_undo_vis"
+msgid "Hide"
+msgstr "Скрытие"
+
+msgctxt "ed_undo_vis"
+msgid "Show"
+msgstr "Показ"

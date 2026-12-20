@@ -1,0 +1,847 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: obi94\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "\nLog: "
+msgstr "\nЛог: "
+
+msgid " · [Backspace] Reset drone"
+msgstr " · [Backspace] Сброс дрона"
+
+msgid "%s CENTER (0,0): %d m"
+msgstr "%s ЦЕНТР (0,0): %d м"
+
+msgid "+0 units"
+msgstr "+0 ед."
+
+msgid "-0 pts"
+msgstr "-0 очков"
+
+msgid "/// FREEZE TAG \\\\\\"
+msgstr "/// ЗАМОРОЗКА \\\\\\"
+
+msgid "/// HEAD START — FLY! \\\\\\"
+msgstr "/// ФОРА — УЛЕТАЙТЕ \\\\\\"
+
+msgid "/// HUNT IN \\\\\\"
+msgstr "/// ОХОТА ЧЕРЕЗ \\\\\\"
+
+msgid "/// ROUND %d START \\\\\\"
+msgstr "/// СТАРТ РАУНДА %d \\\\\\"
+
+msgid "/// START IN \\\\\\"
+msgstr "/// СТАРТ ЧЕРЕЗ \\\\\\"
+
+msgid "0 units"
+msgstr "0 ед."
+
+msgid "1 GK limit"
+msgstr "Лимит 1 вратарь"
+
+msgid "1 goalkeeper allowed within 6.5 m of the goal.\nWith 2+ defenders steal shrinks (0.55 m);\nextra defender gets a foul after 3 s (steal disabled 3.5 s + pushback)."
+msgstr "В 6.5 м от ворот играет 1 вратарь.\nПри 2+ защитниках отбор сжимается (0.55 м);\nлишний за 3 с получает фол (отбор отключён 3.5 с + отталкивание)."
+
+msgid "1ST PERSON [V]"
+msgstr "1-Е ЛИЦО [V]"
+
+msgid "3RD PERSON [V]"
+msgstr "3-Е ЛИЦО [V]"
+
+msgid "4-SEC RULE! EXIT ZONE (%.1f s)"
+msgstr "ПРАВИЛО 4 СЕК! ВЫЙДИТЕ (%.1f с)"
+
+msgid "4-second rule"
+msgstr "Правило 4 секунд"
+
+msgid "Action confirm"
+msgstr "Подтверждение действия"
+
+msgid "After %d rounds (%d : %d)"
+msgstr "Итоги %d раундов (%d : %d)"
+
+msgid "All hunters were eliminated"
+msgstr "Все охотники выбыли"
+
+msgid "All runners are frozen"
+msgstr "Все убегающие заморожены"
+
+msgid "All runners were caught"
+msgstr "Все убегающие пойманы"
+
+msgid "All runners were eliminated"
+msgstr "Все убегающие выбыли"
+
+msgid "Ally %d"
+msgstr "Союзник %d"
+
+msgid "Ally-1"
+msgstr "Союзник-1"
+
+msgid "Ally-2 (high)"
+msgstr "Союзник-2 (высоко)"
+
+msgid "Avatar hash mismatch."
+msgstr "Несовпадение хэша аватарки."
+
+msgid "Avg FPS: %.1f | 1%% low FPS: %.1f | Frame: %.2f ms (p95 %.2f / max %.2f)\n"
+msgstr "Avg FPS: %.1f | 1%% low FPS: %.1f | Кадр: %.2f мс (p95 %.2f / макс %.2f)\n"
+
+msgid "Axis %d: %+.2f  "
+msgstr "Ось %d: %+.2f  "
+
+msgid "BALL"
+msgstr "МЯЧ"
+
+msgid "BALL ->"
+msgstr "МЯЧ ->"
+
+msgid "BALL INTERCEPTED!"
+msgstr "МЯЧ ПЕРЕХВАЧЕН!"
+
+msgid "BALL KNOCKED OUT!"
+msgstr "МЯЧ ВЫБИТ!"
+
+msgid "BEING UNFREEZED"
+msgstr "ВАС РАЗМОРАЖИВАЮТ"
+
+msgid "BLUE GOAL"
+msgstr "ВОРОТА СИНИХ"
+
+msgid "Back / cancel / delete"
+msgstr "Назад / отмена / удаление"
+
+msgid "Ball bounce"
+msgstr "Отскок мяча"
+
+msgid "Ball dropped"
+msgstr "Мяч выпал"
+
+msgid "Ball got stuck and was returned to play"
+msgstr "Мяч застрял и возвращён в игру"
+
+msgid "Ball knockout (pop)"
+msgstr "Выбивание мяча (хлопок)"
+
+msgid "Ball lost"
+msgstr "Мяч отобрали"
+
+msgid "Ball owner changed"
+msgstr "Смена владельца мяча"
+
+msgid "Ball pickup"
+msgstr "Подбор мяча"
+
+msgid "Ball receive"
+msgstr "Приём мяча"
+
+msgid "Ball stolen"
+msgstr "Отбор мяча"
+
+msgid "Ball throw"
+msgstr "Бросок мяча"
+
+msgid "Ball throw / pass"
+msgstr "Бросок / пас мяча"
+
+msgid "Ball: Blue side"
+msgstr "Мяч: К синим"
+
+msgid "Ball: Center"
+msgstr "Мяч: Центр"
+
+msgid "Ball: Orange side"
+msgstr "Мяч: К оранжевым"
+
+msgid "Blue becomes Orange, and vice versa."
+msgstr "Те, кто были синими, станут оранжевыми, и наоборот."
+
+msgid "Blue team"
+msgstr "Синяя команда"
+
+msgid "Bot"
+msgstr "Бот"
+
+msgid "Bot %d"
+msgstr "Бот %d"
+
+msgid "Bot_%d"
+msgstr "Бот_%d"
+
+msgid "Button click"
+msgstr "Клик по кнопке"
+
+msgid "Button hover"
+msgstr "Наведение на кнопку"
+
+msgid "CHECKPOINT"
+msgstr "ЧЕКПОИНТ"
+
+msgid "COLLECTING BLUE ENERGY: 0.0s / 5.0s"
+msgstr "СБОР СИНЕЙ ЭНЕРГИИ: 0.0с / 5.0с"
+
+msgid "CPU proc %.2f ms · phys %.2f ms | Draw: %d (max %d) · Poly: %d · Objects: %d\n"
+msgstr "CPU proc %.2f мс · phys %.2f мс | Draw: %d (макс %d) · Poly: %d · Объектов: %d\n"
+
+msgid "CRASH REPLAY"
+msgstr "ПОВТОР АВАРИИ"
+
+msgid "Camera response:"
+msgstr "Отклик камеры:"
+
+msgid "Camera tilt: %d°"
+msgstr "Угол камеры: %d°"
+
+msgid "Chase and tag the runner drones"
+msgstr "Догоняйте и касайтесь убегающих дронов"
+
+msgid "Chase and tag the runners"
+msgstr "Догоняйте и касайтесь убегающих"
+
+msgid "Controller: %s [id %d]"
+msgstr "Пульт: %s [id %d]"
+
+msgid "Controller: NOT FOUND — connect a controller (ESC → Settings → Controller)"
+msgstr "Пульт: НЕ НАЙДЕН — подключите пульт (ESC → Настройки → Пульт)"
+
+msgid "Corrupted image bytes."
+msgstr "Повреждённые байты изображения."
+
+msgid "Countdown 3–2–1"
+msgstr "Отсчёт 3–2–1"
+
+msgid "DANGER"
+msgstr "ОПАСНОСТЬ"
+
+msgid "DIAGNOSTICS"
+msgstr "ДИАГНОСТИКА"
+
+msgid "DISPLAY & VIDEO SETTINGS"
+msgstr "НАСТРОЙКИ ЭКРАНА И ВИДЕО"
+
+msgid "Delivered to own base:"
+msgstr "Доставлено на свою базу:"
+
+msgid "Display mode:"
+msgstr "Режим отображения:"
+
+msgid "Door despawn (open)"
+msgstr "Диспавн (открытие) двери"
+
+msgid "Door entry denied"
+msgstr "Отказ прохода через дверь"
+
+msgid "Door spawn (close)"
+msgstr "Спавн (закрытие) двери"
+
+msgid "Drone crash"
+msgstr "Авария дрона"
+
+msgid "Drone deaths:"
+msgstr "Смертей дрона:"
+
+msgid "Drone explosion"
+msgstr "Взрыв дрона"
+
+msgid "Drone flyby"
+msgstr "Пролёт дрона рядом"
+
+msgid "Drone motor arm"
+msgstr "Арм моторов дрона"
+
+msgid "Drone motors loop"
+msgstr "Звук моторов дрона"
+
+msgid "Drone respawn"
+msgstr "Возрождение дрона"
+
+msgid "Drone returned to base"
+msgstr "Дрон возвращён на базу"
+
+msgid "Duel touch / kill"
+msgstr "Касание / килл в дуэли"
+
+msgid "Empty avatar bytes."
+msgstr "Пустые байты аватарки."
+
+msgid "Esc — menu / exit"
+msgstr "Esc — меню / выход"
+
+msgid "Esports"
+msgstr "Киберспорт"
+
+msgid "Evade and rescue allies (2.8m / flyby 3.8m)"
+msgstr "Уклоняйтесь и спасайте союзников (2.8м / пролёт 3.8м)"
+
+msgid "FINAL SCORE:\nBLUE: 0  |  ORANGE: 0"
+msgstr "ИТОГОВЫЙ СЧЕТ:\nСИНЯЯ: 0  |  ОРАНЖЕВАЯ: 0"
+
+msgid "FPS %d · %.1f ms"
+msgstr "FPS %d · %.1f мс"
+
+msgid "FPS 0 · 0.0 ms"
+msgstr "FPS 0 · 0.0 мс"
+
+msgid "FPS limit:"
+msgstr "Лимит FPS:"
+
+msgid "FREE BALL"
+msgstr "СВОБОДНЫЙ МЯЧ"
+
+msgid "FREE FLIGHT!"
+msgstr "СВОБОДНЫЙ ПОЛЁТ!"
+
+msgid "Failed to compress avatar under the 16 KB network limit."
+msgstr "Не удалось сжать аватарку до сетевого лимита 16 КБ."
+
+msgid "Failed to crop to square."
+msgstr "Ошибка приведения к квадрату."
+
+msgid "Failed to load file."
+msgstr "Не удалось загрузить файл."
+
+msgid "Failed to process image."
+msgstr "Не удалось обработать изображение."
+
+msgid "Failed to save avatar (code %d)."
+msgstr "Не удалось сохранить аватарку (код %d)."
+
+msgid "File is corrupted or not a valid PNG/JPG/WEBP."
+msgstr "Файл повреждён или не является корректным PNG/JPG/WEBP."
+
+msgid "File is too large (%.1f MB). Maximum is 2.0 MB."
+msgstr "Файл слишком большой (%.1f МБ). Максимум 2.0 МБ."
+
+msgid "Frame: %.1f ms · Physics %.1f ms"
+msgstr "Кадр: %.1f мс · Физика %.1f мс"
+
+msgid "Freeze"
+msgstr "Заморозка"
+
+msgid "GK 1/1"
+msgstr "ВРАТАРЬ 1/1"
+
+msgid "GK 1/1 • STEAL SHRUNK (%d in zone)"
+msgstr "ВРАТАРЬ 1/1 • ОТБОР СЖАТ (%d в зоне)"
+
+msgid "GOAL BOX (%d) • STEAL SHRUNK (0.55 m)"
+msgstr "ШТРАФНАЯ (%d) • ОТБОР СЖАТ (0.55 м)"
+
+msgid "GOAL BOX FOUL • STEAL DISABLED (%.1f s)"
+msgstr "ФОЛ ВРАТАРСКОЙ • ОТБОР ОТКЛЮЧЁН (%.1f с)"
+
+msgid "GOAL BOX OVERLOAD! EXIT (%.1f s)"
+msgstr "ПЕРЕГРУЗ ВРАТАРСКОЙ! ВЫЙДИТЕ (%.1f с)"
+
+msgid "GOAL BOX • PAUSED (BALL NEAR)"
+msgstr "ШТРАФНАЯ • ПАУЗА (МЯЧ РЯДОМ)"
+
+msgid "GOAL REPLAY"
+msgstr "ПОВТОР ГОЛА"
+
+msgid "GOAL!"
+msgstr "ГОЛ!"
+
+msgid "GOAL! %s team scored!"
+msgstr "ГОЛ! %s команда забила мяч!"
+
+msgid "GPU BENCH (F9): %s\nSampling: %.1f / %.0f s (left %.1f s) · ~%.0f FPS · draw %d"
+msgstr "ЗАМЕР GPU (F9): %s\nИдёт сбор: %.1f / %.0f с (осталось %.1f с) · ~%.0f FPS · draw %d"
+
+msgid "GPU BENCH (F9): %s\nWarmup %.2f s..."
+msgstr "ЗАМЕР GPU (F9): %s\nРазогрев %.2f с..."
+
+msgid "GPU BENCH DONE: %s\n"
+msgstr "ЗАМЕР GPU ГОТОВ: %s\n"
+
+msgid "GPU bench cancelled (F9)"
+msgstr "Замер GPU отменён (F9)"
+
+msgid "GPU: %s [%s]"
+msgstr "Видео: %s [%s]"
+
+msgid "Gate / frame touch"
+msgstr "Касание рамки / шлюза"
+
+msgid "Goal pocket entry cooldown (%.1f s)!"
+msgstr "Кулдаун на вход в карман ворот (%.1f с)!"
+
+msgid "Goal pocket time limit reached! Returning to base."
+msgstr "Лимит времени в кармане ворот исчерпан! Возврат на базу."
+
+msgid "Goal scored"
+msgstr "Забитый гол"
+
+msgid "Goal scored by %s team (%s)!"
+msgstr "Гол забила команда %s (%s)!"
+
+msgid "HOT BALL! Throw it or score in the goal!"
+msgstr "ГОРЯЧИЙ МЯЧ! Брось мяч или доставь в ворота!"
+
+msgid "HP: %d%% · Speed: %d km/h"
+msgstr "HP: %d%% · Скорость: %d км/ч"
+
+msgid "HP: %d%% · Throttle: %d%% · Speed: %.1f m/s (%d km/h)"
+msgstr "HP: %d%% · Газ: %d%% · Скорость: %.1f м/с (%d км/ч)"
+
+msgid "HUNT START"
+msgstr "СТАРТ ОХОТЫ"
+
+msgid "HUNTERS ARE OUT!"
+msgstr "ОХОТНИКИ ВЫШЛИ!"
+
+msgid "HUNTERS WIN"
+msgstr "ПОБЕДА ОХОТНИКОВ"
+
+msgid "Hit / drone damage"
+msgstr "Удар / урон дрона"
+
+msgid "Host disconnected from the game"
+msgstr "Хост отключился от игры"
+
+msgid "Host disconnected. Match stats remain on screen."
+msgstr "Хост отключился. Статистика матча сохранена на экране."
+
+msgid "Hunter-1"
+msgstr "Охотник-1"
+
+msgid "IN BLUE GOAL"
+msgstr "В ВОРОТА СИНИХ"
+
+msgid "IN ORANGE GOAL"
+msgstr "В ВОРОТА ОРАНЖЕВЫХ"
+
+msgid "Ice catch / freeze"
+msgstr "Ледяной захват / заморозка"
+
+msgid "Image is too large (%dx%d). Maximum is %dx%d px."
+msgstr "Изображение слишком большое (%dx%d). Максимум %dx%d px."
+
+msgid "Image is too small (%dx%d). Minimum is %dx%d px."
+msgstr "Изображение слишком маленькое (%dx%d). Минимум %dx%d px."
+
+msgid "Invalid image size (%dx%d)."
+msgstr "Недопустимый размер изображения (%dx%d)."
+
+msgid "Invalid network avatar resolution (%dx%d)."
+msgstr "Недопустимое разрешение сетевой аватарки (%dx%d)."
+
+msgid "LEAVE THE GOAL POCKET! (%.1f s)"
+msgstr "ПОКИНЬТЕ КАРМАН ВОРОТ! (%.1f с)"
+
+msgid "Latency: V-Sync %s · Limit %s · Low Latency %s · Display %.0f Hz"
+msgstr "Отклик: V-Sync %s · Лимит %s · Low Latency %s · Экран %.0f Гц"
+
+msgid "Lobby chat ping"
+msgstr "Уведомление чата в лобби"
+
+msgid "Low"
+msgstr "Низкие"
+
+msgid "Low latency (disable camera interpolation)"
+msgstr "Низкая задержка (без интерполяции камеры)"
+
+msgid "MAILBOX→ON (no GPU support)"
+msgstr "MAILBOX→ON (нет в GPU)"
+
+msgid "MATCH ENDED!"
+msgstr "МАТЧ ЗАВЕРШЁН!"
+
+msgid "MATCH START"
+msgstr "НАЧАЛО МАТЧА"
+
+msgid "MATCH STARTED"
+msgstr "МАТЧ НАЧАЛСЯ"
+
+msgid "MATCH STARTED! Good luck!"
+msgstr "МАТЧ НАЧАЛСЯ! Удачи!"
+
+msgid "Match chat ping"
+msgstr "Уведомление чата в матче"
+
+msgid "Match defeat"
+msgstr "Поражение в матче"
+
+msgid "Match victory"
+msgstr "Победа в матче"
+
+msgid "Match whistle"
+msgstr "Свисток матча"
+
+msgid "Memory: RAM %.0f MB (engine) · VRAM %.0f MB (scene)"
+msgstr "Память: RAM %.0f МБ (движок) · VRAM %.0f МБ (сцена)"
+
+msgid "My sphere"
+msgstr "Моя сфера"
+
+msgid "NOW YOU ARE BLUE"
+msgstr "ТЕПЕРЬ ВЫ — СИНИЕ"
+
+msgid "NOW YOU ARE ORANGE"
+msgstr "ТЕПЕРЬ ВЫ — ОРАНЖЕВЫЕ"
+
+msgid "Network limit of 16 KB exceeded (%d B)."
+msgstr "Превышен сетевой лимит 16 КБ (%d Б)."
+
+msgid "Next ally (LMB)"
+msgstr "Следующий союзник (ЛКМ)"
+
+msgid "No active scene"
+msgstr "Нет активной сцены"
+
+msgid "Nodes: %d | RAM: %.1f MB | VRAM: %.1f MB | %dx%d (scale %.2f, %s, V-Sync %s, lim %s)"
+msgstr "Узлов: %d | RAM: %.1f МБ | VRAM: %.1f МБ | %dx%d (scale %.2f, %s, V-Sync %s, lim %s)"
+
+msgid "ONLINE FREEZE TAG!"
+msgstr "СЕТЕВАЯ ЗАМОРОЗКА!"
+
+msgid "ONLINE MATCH STARTED!"
+msgstr "СЕТЕВОЙ МАТЧ НАЧАЛСЯ!"
+
+msgid "ONLINE MATCH!"
+msgstr "СЕТЕВОЙ МАТЧ!"
+
+msgid "OPPONENT CRASHED • RESPAWN: %d s"
+msgstr "СОПЕРНИК РАЗБИЛСЯ • РЕСПАВН: %d с"
+
+msgid "OPPONENT CRASHED • WAITING FOR RESPAWN"
+msgstr "СОПЕРНИК РАЗБИЛСЯ • ОЖИДАНИЕ РЕСПАВНА"
+
+msgid "ORANGE GOAL"
+msgstr "ВОРОТА ОРАНЖ"
+
+msgid "OVERTIME! Golden goal!"
+msgstr "ОВЕРТАЙМ! Золотой гол!"
+
+msgid "Off — lowest latency and highest FPS (recommended, especially at 60 Hz).\nFast (Mailbox) — smooth without tearing at 120+ FPS if supported by GPU (some GPUs/iGPUs fall back to regular V-Sync).\nOn — regular V-Sync, caps FPS to refresh rate and adds +16..33 ms latency at 60 Hz."
+msgstr "Выкл — минимальная задержка и максимальный FPS (рекомендуется, особенно на 60 Гц).\nБыстрый (Mailbox) — плавно без разрывов при 120+ FPS, если поддерживается видеокартой (на части GPU/встроек откатывается в обычный V-Sync).\nВкл — обычный V-Sync, ограничивает FPS до частоты экрана и добавляет +16..33 мс задержки на 60 Гц."
+
+msgid "Opponent %d"
+msgstr "Соперник %d"
+
+msgid "Opponent team is empty"
+msgstr "Команда соперника опустела"
+
+msgid "Orange team"
+msgstr "Оранжевая команда"
+
+msgid "Overtime signal"
+msgstr "Сигнал овертайма"
+
+msgid "PASS COOLDOWN (%.1f s)"
+msgstr "КУЛДАУН ПАСА (%.1f с)"
+
+msgid "PASS OPEN [%s] (%.1f s)"
+msgstr "ПАС ОТКРЫТ [%s] (%.1f с)"
+
+msgid "PASS OPEN — a teammate must touch you"
+msgstr "ПАС ОТКРЫТ — союзник должен коснуться вас"
+
+msgid "PLAYER MATCH STATS"
+msgstr "СТАТИСТИКА ИГРОКА ЗА МАТЧ"
+
+msgid "POST-GOAL PAUSE — %.0f s"
+msgstr "ПАУЗА ПОСЛЕ ГОЛА — %.0f с"
+
+msgid "PRE-MATCH COUNTDOWN — %.0f s"
+msgstr "ПРЕДМАТЧЕВЫЙ ОТСЧЁТ — %.0f с"
+
+msgid "Pass to teammate"
+msgstr "Пас союзнику"
+
+msgid "Passing is not available in this mode"
+msgstr "Пас недоступен в этом режиме"
+
+msgid "Potato"
+msgstr "Картошка"
+
+msgid "Previous ally (RMB)"
+msgstr "Предыдущий союзник (ПКМ)"
+
+msgid "RAM %.0f MB"
+msgstr "RAM %.0f МБ"
+
+msgid "RESCUING: %s"
+msgstr "СПАСЕНИЕ: %s"
+
+msgid "ROLE SWAP"
+msgstr "СМЕНА РОЛЕЙ"
+
+msgid "ROUND %d / %d"
+msgstr "РАУНД %d / %d"
+
+msgid "ROUND %d / %d • ROLE SWAP"
+msgstr "РАУНД %d / %d • СМЕНА РОЛЕЙ"
+
+msgid "ROUND %d RESULT"
+msgstr "ИТОГ РАУНДА %d"
+
+msgid "ROUND %d/%d"
+msgstr "РАУНД %d/%d"
+
+msgid "ROUND 1/6"
+msgstr "РАУНД 1/6"
+
+msgid "RUNNERS WIN"
+msgstr "ПОБЕДА УБЕГАЮЩИХ"
+
+msgid "Raided from opponents:"
+msgstr "Украдено у соперников (рейд):"
+
+msgid "Raw axes 0..7: %s"
+msgstr "Сырые оси 0..7: %s"
+
+msgid "Removes +8.3 ms drone camera interpolation delay (does not change FPS, felt on stick response).\nApplies immediately without restart."
+msgstr "Убирает +8.3 мс задержки интерполяции камеры дрона (не меняет число FPS, ощущается на отклике стиков).\nПрименяется сразу без перезапуска игры."
+
+msgid "Respawn in: %d s"
+msgstr "Возрождение через: %d сек"
+
+msgid "Role swap"
+msgstr "Смена ролей"
+
+msgid "Round time expired — runners survived"
+msgstr "Время раунда вышло — убегающие выстояли"
+
+msgid "Runner catch (hunter)"
+msgstr "Поимка бегуна (охотник)"
+
+msgid "S1 Empty arena (test_arena)"
+msgstr "S1 Пустая арена (test_arena)"
+
+msgid "S2 Dense map (%s)"
+msgstr "S2 Плотная карта (%s)"
+
+msgid "S3 Bot match (%d bots)"
+msgstr "S3 Матч с ботами (%d ботов)"
+
+msgid "S4 Editor (%s)"
+msgstr "S4 Редактор (%s)"
+
+msgid "SCORER: "
+msgstr "АВТОР: "
+
+msgid "SIDE SWAP"
+msgstr "СМЕНА СТОРОН"
+
+msgid "Scene: %s"
+msgstr "Сцена: %s"
+
+msgid "Scene: Render objects %d (incl. UI) · Draw calls %d · Scale %d%%"
+msgstr "Сцена: Элементов рендера %d (вкл. UI) · Draw calls %d · Масштаб %d%%"
+
+msgid "Scores kept · Bases swapped! Attack the opposite goal."
+msgstr "Очки сохранены · Базы поменялись! Атакуйте противоположные ворота."
+
+msgid "Screen resolution:"
+msgstr "Разрешение экрана:"
+
+msgid "Signal \"GO!\""
+msgstr "Сигнал «GO!»"
+
+msgid "Soft mode: with 2+ defenders within 7.0 m of the goal,\nthe steal radius shrinks to 0.55 m,\nno fouls or pushbacks."
+msgstr "Мягкий режим: при 2+ защитниках в 7.0 м от ворот\nрадиус отбора сжимается до 0.55 м,\nбез фолов и отталкиваний."
+
+msgid "Source image is not loaded."
+msgstr "Исходное изображение не загружено."
+
+msgid "Spike logger (F11) ON"
+msgstr "Логгер спайков (F11) ВКЛ"
+
+msgid "Spikes: %d · max: %.1f ms"
+msgstr "Спайков: %d · макс: %.1f мс"
+
+msgid "Stage 3 Preview | F6: Freeze self | F7: Freeze Ally-1 | F8: Die (spectator)"
+msgstr "Stage 3 Preview | F6: Заморозить себя | F7: Заморозить Союзника-1 | F8: Смерть (зритель)"
+
+msgid "Start new round [SPACE]"
+msgstr "Начать новый раунд [SPACE]"
+
+msgid "Status: %s"
+msgstr "Статус: %s"
+
+msgid "Steal shrink"
+msgstr "Сжатие отбора"
+
+msgid "Sticks: Thr %+.2f · Yaw %+.2f · Pit %+.2f · Rol %+.2f"
+msgstr "Стики: Газ %+.2f · Рыск %+.2f · Танг %+.2f · Крен %+.2f"
+
+msgid "Successful raids:"
+msgstr "Успешных рейдовых вылазок:"
+
+msgid "Sync (V-Sync):"
+msgstr "Синхронизация (V-Sync):"
+
+msgid "System info — F3 or H"
+msgstr "Системные данные — F3 или H"
+
+msgid "THE HUNT BEGINS!"
+msgstr "ОХОТА НАЧАЛАСЬ!"
+
+msgid "Teleport / ball reset"
+msgstr "Телепорт / сброс мяча"
+
+msgid "Total energy spheres collected:"
+msgstr "Всего собрано сфер энергии:"
+
+msgid "UI / network error"
+msgstr "Ошибка интерфейса / сети"
+
+msgid "UNFREEZE"
+msgstr "РАЗМОРОЗКА"
+
+msgid "UNFREEZE 0%"
+msgstr "РАЗМОРОЗКА 0%"
+
+msgid "Unfreeze"
+msgstr "Разморозка"
+
+msgid "Unfreeze / ice shatter"
+msgstr "Освобождение / раскол льда"
+
+msgid "Unfreeze checkpoint tick"
+msgstr "Отметка разморозки (чекпоинт)"
+
+msgid "Unsupported format (.%s). Allowed: PNG, JPG, JPEG, WEBP."
+msgstr "Неподдерживаемый формат (.%s). Разрешены PNG, JPG, JPEG, WEBP."
+
+msgid "VRAM %.0f MB"
+msgstr "видео %.0f МБ"
+
+msgid "WARMUP  •  READY: %d/%d  •  %d S"
+msgstr "РАЗМИНКА  •  ГОТОВЫ: %d/%d  •  %d С"
+
+msgid "WARMUP — %.0f s. Check your controls!"
+msgstr "РАЗМИНКА — %.0f с. Проверьте управление!"
+
+msgid "WARNING: SIDES SWAP IN 30 SECONDS!"
+msgstr "ВНИМАНИЕ: ЧЕРЕЗ 30 СЕКУНД СТОРОНЫ ПОМЕНЯЮТСЯ!"
+
+msgid "YOU ARE A HUNTER"
+msgstr "ВЫ — ОХОТНИК"
+
+msgid "YOU ARE A RUNNER"
+msgstr "ВЫ — УБЕГАЮЩИЙ"
+
+msgid "YOU ARE HUNTER"
+msgstr "ТЫ - ОХОТНИК"
+
+msgid "YOU ARE PREY"
+msgstr "ТЫ - ДОБЫЧА"
+
+msgid "YOUR ROLE"
+msgstr "ВАША РОЛЬ"
+
+msgid "You cannot stay within 5.5 m of the goal for more than 4 s even alone\n(paused when the ball is within 10 m).\nFoul: pushback and 2.5 s steal disable."
+msgstr "В 5.5 м от ворот нельзя стоять дольше 4 с даже одному\n(пауза, если мяч ближе 10 м).\nФол: отталкивание и запрет отбора 2.5 с."
+
+msgid "You cannot switch teams during a match!"
+msgstr "Нельзя менять команду во время матча!"
+
+msgid "You have %.0f s head start — scatter and rescue allies"
+msgstr "У вас %.0f с форы — разлетайтесь и спасайте союзников"
+
+msgid "[!] MOTORS OFF: lower throttle down (Throttle %d%%)\n[Throttle listens to Axis %d = %+.2f, Inv: %s] | %s"
+msgstr "[!] ДВИГАТЕЛИ ВЫКЛ: опустите газ вниз (Газ %d%%)\n[Газ слушает Ось %d = %+.2f, Инв: %s] | %s"
+
+msgid "[F / RMB / Space] — skip"
+msgstr "[F / ПКМ / Пробел] — пропустить"
+
+msgid "[F3] Compact · [F4] Hide · [F11] Spike log · [ESC] Menu"
+msgstr "[F3] Упрощённо · [F4] Скрыть · [F11] Лог спайков · [ESC] Меню"
+
+msgid "[F4] Detailed info · [F3 / H] Hide · [ESC] Menu"
+msgstr "[F4] Подробная информация · [F3 / H] Скрыть · [ESC] Меню"
+
+msgid "[OFF] DISARMED — lower throttle below 15%"
+msgstr "[OFF] DISARMED — опусти газ ниже 15%"
+
+msgid "[OK] READY TO LAUNCH: raise throttle to start (Throttle %d%%)\n[Throttle listens to Axis %d = %+.2f] | %s"
+msgstr "[OK] ГОТОВ К ВЗЛЕТУ: поднимите газ для старта (Газ %d%%)\n[Газ слушает Ось %d = %+.2f] | %s"
+
+msgid "[READY] raise throttle above 20%"
+msgstr "[READY] подними газ выше 20%"
+
+msgid "log: "
+msgstr "лог: "
+
+msgid "map"
+msgstr "карта"
+
+msgid "nodes %d · draw %d · poly %d\nphys objects %d · phys %.1f ms · %s"
+msgstr "узлов %d · draw %d · poly %d\nphys-объектов %d · phys %.1f мс · %s"
+
+msgid "pairs %d"
+msgstr "пар %d"
+
+msgid "unlimited"
+msgstr "без лимита"
+
+msgid "⏱ LAST RESPAWN THIS ROUND IN %d S"
+msgstr "⏱ ПОСЛЕДНЕЕ ВОЗРОЖДЕНИЕ В РАУНДЕ ЧЕРЕЗ %d С"
+
+msgid "⏱ RESPAWN %dS"
+msgstr "⏱ РЕСПАВН %dС"
+
+msgid "⏱ RESPAWN %dS (LAST)"
+msgstr "⏱ РЕСПАВН %dС (ПОСЛЕДНИЙ)"
+
+msgid "⚠ LAST LIFE THIS ROUND"
+msgstr "⚠ ПОСЛЕДНЯЯ ЖИЗНЬ В РАУНДЕ"
+
+msgid "⚠ Mailbox not supported by GPU (falling back to V-Sync ON)\nFor lowest latency select V-Sync: Off"
+msgstr "⚠ Mailbox не поддерживается GPU (откат на V-Sync ON)\nДля мин. задержки выберите V-Sync: Выкл"
+
+msgid "⚠ Standard V-Sync at %.0f Hz (+16..33 ms latency)\nFor lowest latency select V-Sync: Off"
+msgstr "⚠ Обычный V-Sync на %.0f Гц (+16..33 мс задержки)\nДля мин. задержки выберите V-Sync: Выкл"
+
+msgid "⚡ FLYBY +%d%%"
+msgstr "⚡ ПРОЛЁТ +%d%%"
+
+msgid "⚡ FLYBY +%d%% UNFREEZE!"
+msgstr "⚡ ПРОЛЁТ +%d%% К РАЗМОРОЗКЕ!"
+
+msgid "✓ CHECKPOINT %d%%"
+msgstr "✓ ЧЕКПОИНТ %d%%"
+
+msgid "✓ UNFREEZE CHECKPOINT %d%% LOCKED"
+msgstr "✓ ЧЕКПОИНТ РАЗМОРОЗКИ %d%% ЗАФИКСИРОВАН"
+
+msgid "✕ OUT"
+msgstr "✕ ВЫБЫЛ"
+
+msgid "✕ OUT (LIMIT)"
+msgstr "✕ ВЫБЫЛ (ЛИМИТ)"
+
+msgid "✕ RESPAWN LIMIT REACHED — OUT FOR THIS ROUND"
+msgstr "✕ ЛИМИТ ВОЗРОЖДЕНИЙ ИСЧЕРПАН — ВЫБЫЛ ДО КОНЦА РАУНДА"
+
+msgid "❄ CAUGHT: %s"
+msgstr "❄ ПОЙМАН: %s"
+
+msgid "❄ FROZEN"
+msgstr "❄ ЗАМОРОЖЕН"
+
+msgid "❄ FROZEN!"
+msgstr "❄ ЗАМОРОЖЕН!"
+
+msgid "🔥 ANTI-CAMPING: ICE IS MELTING!"
+msgstr "🔥 АНТИ-КЕМПИНГ: ЛЁД СФЕРЫ ТАЕТ!"
+
+msgid "🔥 ANTI-CAMPING: ICE MELTING"
+msgstr "🔥 АНТИ-КЕМПИНГ: ЛЁД ТАЕТ"
+
+msgid "🛡 INVULN SHIELD: %.1fs"
+msgstr "🛡 ЩИТ НЕУЯЗВИМОСТИ: %.1fс"
+
+msgid "🛡 INVULN SHIELD: 1.0s"
+msgstr "🛡 ЩИТ НЕУЯЗВИМОСТИ: 1.0с"
+
+msgid "🛡 SHIELD"
+msgstr "🛡 ЩИТ"
+
+msgid "🛡 SHIELD %.1fs"
+msgstr "🛡 ЩИТ %.1fс"

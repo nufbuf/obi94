@@ -1,0 +1,236 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://drone.gd" id="1_3fk4l"]
+[ext_resource type="Script" path="res://scripts/ui/rate_curve_preview.gd" id="2_1aepb"]
+[ext_resource type="Script" path="res://scripts/ui/stick_visualizer.gd" id="3_aug4s"]
+[ext_resource type="Script" path="res://scripts/drone_trail.gd" id="4_trail"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_drone"]
+height = 0.064
+radius = 0.16
+
+[sub_resource type="StandardMaterial3D" id="Mat_Purple"]
+albedo_color = Color(0.6, 0.3, 0.85, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_Red"]
+albedo_color = Color(0.85, 0.25, 0.25, 1)
+
+[node name="PlayerDrone" type="CharacterBody3D" unique_id=1980865867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+collision_layer = 2
+collision_mask = 1
+motion_mode = 1
+script = ExtResource("1_3fk4l")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=441277318]
+shape = SubResource("CylinderShape3D_drone")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=720118290]
+size = Vector3(0.8, 0.1, 0.8)
+
+[node name="DroneTrail" type="GPUParticles3D" parent="." unique_id=987654321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
+script = ExtResource("4_trail")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1983482328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+near = 0.01
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=2024941779]
+
+[node name="Label" type="Label" parent="HUD" unique_id=772388793]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 650.0
+offset_bottom = 120.0
+text = ""
+
+[node name="CalibrationWizard" type="Control" parent="HUD" unique_id=1402285370]
+unique_name_in_owner = true
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dimmer" type="ColorRect" parent="HUD/CalibrationWizard" unique_id=1844356824]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.06, 0.09, 0.95)
+
+[node name="CenterContainer" type="CenterContainer" parent="HUD/CalibrationWizard" unique_id=458365986]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="HUD/CalibrationWizard/CenterContainer" unique_id=54160851]
+custom_minimum_size = Vector2(720, 520)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="HUD/CalibrationWizard/CenterContainer/Panel" unique_id=1135498912]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="WizardTitle" type="Label" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox" unique_id=1177184321]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "STICK CALIBRATION (LIFTOFF)"
+horizontal_alignment = 1
+
+[node name="LblWizardStep" type="Label" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox" unique_id=727721217]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.3, 0.85, 1, 1)
+text = "Step 1 of 4: Move LEFT STICK UP"
+horizontal_alignment = 1
+
+[node name="LblWizardDesc" type="Label" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox" unique_id=399212680]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.75, 0.75, 0.75, 1)
+text = "Deflect the stick fully and hold"
+horizontal_alignment = 1
+
+[node name="StickVisualizer" type="Control" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox" unique_id=767426322]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(680, 260)
+layout_mode = 2
+script = ExtResource("3_aug4s")
+
+[node name="LblWizardStatus" type="Label" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox" unique_id=833889591]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.2, 0.95, 0.4, 1)
+text = "Waiting for signal..."
+horizontal_alignment = 1
+
+[node name="WizardButtons" type="HBoxContainer" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox" unique_id=720951784]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="BtnWizardCancel" type="Button" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox/WizardButtons" unique_id=2137917335]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 36)
+layout_mode = 2
+text = "Cancel"
+
+[node name="BtnWizardSkip" type="Button" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox/WizardButtons" unique_id=1591886856]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 36)
+layout_mode = 2
+text = "Skip"
+
+[node name="BtnWizardAction" type="Button" parent="HUD/CalibrationWizard/CenterContainer/Panel/VBox/WizardButtons" unique_id=2109240723]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 36)
+layout_mode = 2
+text = "Start calibration"
+
+[node name="DamageFlash" type="ColorRect" parent="HUD" unique_id=773344111]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.85, 0.1, 0.1, 0)
+
+[node name="HealthBarUI" type="HBoxContainer" parent="HUD" unique_id=773344112]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -280.0
+offset_top = 24.0
+offset_right = -24.0
+offset_bottom = 54.0
+grow_horizontal = 0
+theme_override_constants/separation = 10
+alignment = 2
+
+[node name="LblHP" type="Label" parent="HUD/HealthBarUI" unique_id=773344113]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.3, 0.95, 0.4, 1)
+text = "100 HP"
+vertical_alignment = 1
+
+[node name="HPBar" type="ProgressBar" parent="HUD/HealthBarUI" unique_id=773344114]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 16)
+layout_mode = 2
+size_flags_vertical = 4
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="DeathScreen" type="Control" parent="HUD" unique_id=773344115]
+unique_name_in_owner = true
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DeathBg" type="ColorRect" parent="HUD/DeathScreen" unique_id=773344116]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.035, 0.035, 0.039, 0.85)
+
+[node name="CenterContainer" type="CenterContainer" parent="HUD/DeathScreen" unique_id=773344117]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="HUD/DeathScreen/CenterContainer" unique_id=773344118]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="LblDeathTitle" type="Label" parent="HUD/DeathScreen/CenterContainer/VBox" unique_id=773344119]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_colors/font_color = Color(1, 0.231, 0.188, 1)
+text = "DRONE DESTROYED"
+horizontal_alignment = 1
+
+[node name="LblDeathTimer" type="Label" parent="HUD/DeathScreen/CenterContainer/VBox" unique_id=773344120]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.784, 1, 0.102, 1)
+text = "Respawning in: 5 sec"
+horizontal_alignment = 1
+
+[node name="TeamSelectScreen" type="Control" parent="HUD" unique_id=773344125]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+

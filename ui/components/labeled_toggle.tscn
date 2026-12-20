@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/components/labeled_toggle.gd" id="1_lt"]
+
+[node name="LabeledToggle" type="HBoxContainer"]
+custom_minimum_size = Vector2(0, 44)
+theme_override_constants/separation = 16
+script = ExtResource("1_lt")
+
+[node name="TitleLabel" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "PARAMETER"
+vertical_alignment = 1
+
+[node name="ToggleFrame" type="PanelContainer" parent="."]
+custom_minimum_size = Vector2(112, 40)
+layout_mode = 2
+
+[node name="Segments" type="HBoxContainer" parent="ToggleFrame"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="OnButton" type="Button" parent="ToggleFrame/Segments"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "ON"
+
+[node name="OffButton" type="Button" parent="ToggleFrame/Segments"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "OFF"
