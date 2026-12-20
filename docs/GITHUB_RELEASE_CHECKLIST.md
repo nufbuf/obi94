@@ -43,7 +43,7 @@
 - [x] Test user maps and temporary templates removed from `custom_maps/` and `templates/`.
 - [x] Reference drone photos (`blue_drone*.jpg`, `orange_drone*.jpg` + `.import`), `OPT_PROGRESS.md`, `OPT2_PROGRESS.md`, and `concat_code_obi94.py` removed.
 - [x] `.gitignore` includes `scratch/`, `tools/__pycache__/`, and `.obi_cache/` (without ignoring `*.uid`).
-- [ ] Review `git status` before the release commit — ensure no temporary logs, caches, personal files, or large unused binaries are tracked.
+- [x] Review `git status` before the release commit — ensure no temporary logs, caches, personal files, or large unused binaries are tracked.
 
 ---
 
@@ -60,8 +60,8 @@
 
 ## 5. GitHub Publication and First Release
 
-- [ ] Create the public GitHub repository (license auto-detected from `LICENSE` → AGPL-3.0).
-- [ ] Set repository description, topics (`godot`, `fpv`, `drone`, `simulator`, `gdscript`), and social preview banner (`docs/brand/banner.png`).
-- [ ] Push the main branch.
-- [ ] Create a release tag (e.g., `v0.1.0`) and publish a **GitHub Release** with `obi94.exe` (or `.zip`) attached.
-- [ ] Include a link to `CREDITS.md`, the Windows x86_64 requirement, and quick-start instructions in the release notes.
+- [x] Create the public GitHub repository (license auto-detected from `LICENSE` → AGPL-3.0).
+- [x] Set repository description, topics (`godot`, `fpv`, `drone`, `simulator`, `gdscript`), and social preview banner (`docs/brand/banner.png`, uploaded manually in Settings → General → Social preview).
+- [x] Push the main branch.
+- [x] Create a release tag (e.g., `v0.1.0`) and publish a **GitHub Release** with `obi94.exe` (or `.zip`) attached.
+- [x] Include a link to `CREDITS.md`, the Windows x86_64 requirement, and quick-start instructions in the release notes.

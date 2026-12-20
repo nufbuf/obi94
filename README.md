@@ -12,6 +12,18 @@ Interface languages: **English** (default) and **Russian** (switchable in Settin
 
 ---
 
+## About this project
+
+I'm an FPV pilot, not a programmer. I was looking for an FPV game that is fun to play **in a team and in duels**, not just racing. The existing games with FPV-football and similar ideas didn't satisfy me, so I decided to try building my own prototype **with the help of AI**.
+
+It is far from perfect. In places it is rough, sloppy and laggy, and it has its own problems. I never aimed to make a perfect product. I only wanted to show that a game like this **can be made, and that it is fun**.
+
+If another team — building on this code or starting from scratch — makes their own version with mini-games, more modes and so on, I'll be glad about it: a professional team will do it far better than I can. That is exactly why the whole project is open source (AGPL-3.0). Fork it, learn from it, take ideas from it.
+
+> **Status: early prototype (v0.1.0).** Expect bugs and rough edges. Bug reports and ideas are welcome in the Issues tab.
+
+---
+
 ## Game Modes
 
 - **Football (1v1 / 2v2 / 4v4 / 5v5)** — team arena mode with a ball, goals, passing, steals, overtime, and bots.
