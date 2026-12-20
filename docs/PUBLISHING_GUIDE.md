@@ -13,7 +13,7 @@ A short step-by-step guide in Russian for the project owner is at the end of thi
 | GitHub Releases | `https://github.com/nufbuf/obi94/releases` | Live (`v0.1.0`) |
 | Discord | `https://discord.gg/jQpv8Ht8ax` | Live |
 | itch.io | `https://obi94.itch.io/obi94` | Live |
-| mod.io | `https://mod.io/g/obi944` | Created (Hidden — click **Publish** when ready) |
+| mod.io | `https://mod.io/g/obi944` | Pending review (Publish submitted) |
 
 ---
 

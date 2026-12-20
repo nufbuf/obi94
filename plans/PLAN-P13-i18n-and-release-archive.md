@@ -184,3 +184,18 @@
   3. Постоянная ссылка (без срока, без лимита): https://discord.gg/jQpv8Ht8ax — добавлена в `README.md` (раздел «Community»).
 - **Не сделано (по желанию):** кнопка Discord в главном меню игры; удалить стандартные каналы «основной»/«Основной»; права ролей проверены только частично.
 - Подтверждено человеком («ок»).
+
+
+### Этап 5.2. Страница itch.io и план публикации карт/модов на mod.io (Статус 4 — 2026-12-20)
+- **Модель:** `Orchestrator Neon (Medium)` | **Спор:** да
+- **Выполнено:**
+  1. Проведён спор 3 ролей (*Релиз-продюсер itch.io*, *Архитектор моддинга mod.io*, *Риск-инженер*); решения зафиксированы в `plans/PLAN-P13-i18n-and-release.md` (`## Решения по публикации`).
+  2. Подготовлен гайд и чек-лист `docs/PUBLISHING_GUIDE.md` (EN тексты для itch.io и mod.io, список лицензий для архива, правила безопасности, пошаговая инструкция на русском).
+  3. Проверена совместимость системы подписи `OBI2` (`Author ID`, `Map Code`, `obi_container.gd`, `author_crypto.gd`, `trust_store.gd`, `custom_map_io.gd:import_file`) с `mod.io`: подпись и коды хранятся локально внутри `.obimap` и не конфликтуют с `mod.io` — правки кода не потребовались.
+  4. Собран чистый релизный архив `build/obi94-v0.1.0-win64.zip` (72.7 MB, 13 файлов: `obi94.exe`, `libwebrtc_native.windows.template_release.x86_64.dll`, `LICENSE`, `CREDITS.md`, `licenses/` с 9 файлами лицензий шрифтов и WebRTC; без `build/maps/` и `.TMP`). SHA-256: `BAD868B799A7893DCDFC55B7928E63E22045C98492AC04648CC3F3E703831D7C`.
+  5. Подготовлены обложка `docs/brand/itch_cover_630x500.png` (из баннера пользователя) и 4 обязательных изображения в `docs/brand/modio/` (`logo`, `icon`, `preview`, `box_art`).
+  6. Создана и **опубликована** страница на **itch.io**: https://obi94.itch.io/obi94 (`Public`, `Prototype`, `$0 or donate`, AI disclosure заполнен, 4 скриншота + обложка + `obi94-v0.1.0-win64.zip`).
+  7. Создана страница игры на **mod.io**: https://mod.io/g/obi944 (все 4 картинки, Summary, ссылки, `Levels`, `Tools and website`, без API-ключей в репо); отправлена на модерацию (`Game Status: Pending`).
+  8. Ссылки на **Discord**, **itch.io** и **mod.io** добавлены в `README.md` (раздел `Community`) и запушены на GitHub (коммит `e3f4ed5`).
+- **Бэклог (на будущий отдельный план, если понадобится API mod.io):** политика `unsigned`/`invalid` в `import_file`, проверка размера JSON в `read_map()`, проверка возврата `TextureLib.validate()`, фильтр `.obipart`/`.obipack` в `workshop_screen.gd`, текст лицензии `Lumina`, условия Google Flow для `AGPL-3.0`, метаданные иконки/версии в `export_presets.cfg`.
+- Подтверждено человеком («ок»).

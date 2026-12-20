@@ -36,6 +36,14 @@ Additional features: online matches via **ENet / WebRTC**, demo recording and pl
 
 ---
 
+## Showcase Video
+
+[![obi94 Gameplay Showcase](https://img.youtube.com/vi/zoBqPfIB0io/hqdefault.jpg)](https://youtu.be/zoBqPfIB0io)
+
+[Watch on YouTube (2:44)](https://youtu.be/zoBqPfIB0io) — Duels, Football, Freeze Tag, Free Flight, Map Editor & Replays.
+
+---
+
 ## Screenshots
 
 | | |
