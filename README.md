@@ -80,6 +80,12 @@ godot --headless --export-release "Windows Desktop" build/obi94.exe
 
 ---
 
+## Community
+
+- Discord: https://discord.gg/jQpv8Ht8ax
+- itch.io: https://obi94.itch.io/obi94
+- mod.io: https://mod.io/g/obi944
+
 ## Documentation
 
 - [CONTRIBUTING.md](CONTRIBUTING.md) — branch workflow, GDScript 4.7 style guide, validation commands, and asset licensing rules.
